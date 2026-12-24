@@ -32,7 +32,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
 - `mined/`:从上游题库挖题的筛选报告和原始数据
-- `bounty/`:悬赏规则核实报告
+- `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
 
