@@ -50,7 +50,7 @@ ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多�
 
 ## 规则
 
-- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents)。
+- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents);Erdős 题还必须通读 erdosproblems.com 的题目页和论坛讨论页,打开里面提到的每个仓库(代码搜索搜不全,1039 就是这样漏掉的)。
 - 只有编译通过、无 `sorry`、公理检查干净,才算完成。
 - 可以推送到本仓库。但有些悬赏(如 BrainChain)规定先公开就作废,这类证明先问仓库主人再推送。
 - 向别人的仓库提 PR/issue、向悬赏平台提交、付费、注册账号,都先征得仓库主人同意。
