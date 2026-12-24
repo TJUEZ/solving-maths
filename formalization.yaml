@@ -1,0 +1,87 @@
+version: "v0.4"
+
+project:
+  name: "Discs in the lemniscate of z^n - 1 (Erdős Problem 1039, roots of unity)"
+  description: >-
+    Proves that every open disc contained in the lemniscate {w : |w^n - 1| < 1}, n >= 1, has radius at
+    most pi/(2n). This is the upper bound of Erdős, Herzog and Piranian recorded with Erdős Problem 1039,
+    which asks whether every monic polynomial of degree n with all roots in the closed unit disc has a
+    disc of radius at least c/n in the set where its modulus is less than 1. The bound shows that the
+    order 1/n would be best possible. The problem itself is open and is not addressed. The audience is
+    researchers in complex analysis who study polynomial lemniscates.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["math.CV"]
+  msc2020: ["30C10", "30C15"]
+
+sources:
+  - title: "Metric properties of polynomials"
+    authors:
+      - "Paul Erdős"
+      - "Fritz Herzog"
+      - "George Piranian"
+    id: "https://doi.org/10.1007/BF02790232"
+    type: "article"
+    location: "Journal d'Analyse Mathématique 6 (1958), 125-148"
+    relationship: "independently-proves"
+    note: >-
+      Credited with the bound by formal-conjectures and erdosproblems.com. The paper itself was not read,
+      so the proof here may or may not be the one it gives.
+    author_endorsement: "n/a"
+  - title: "Erdős Problem 1039"
+    id: "https://www.erdosproblems.com/1039"
+    type: "web page"
+    relationship: "background"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/5f2098d5aa4410777edbbc2d49b5b8671eec7835/FormalConjectures/ErdosProblems/1039.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the definition `ρ` and the statement `erdos_1039.variants.roots_of_unity`, copied without
+      the `@[category]` attribute. The proof there is `sorry`.
+  - id: "https://github.com/rjwalters/lean-genius/blob/HEAD/proofs/Proofs/Erdos1039Problem.lean"
+    relationship: "independent"
+    note: "Uses this bound as an axiom (`benchmark_upper`) in a different encoding. Read in part, not compiled."
+
+status:
+  scope: >-
+    Proves the bound for discs in the lemniscate of z^n - 1 and its restatement for `ρ`. The lower bounds
+    recorded with Erdős Problem 1039 and the problem itself are not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent selected the target, found the argument, and wrote and compiled the Lean proof. The
+        maintainer directed the project and did not write the Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    `disc_radius_le` is added to the upstream statement to state the bound without `sSup`. No other known
+    divergence from the formal-conjectures statement. The 1958 paper was not consulted.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: "No human mathematical review. Statements were compared with formal-conjectures by Lean and as text."
+
+alignment:
+  namespace: "Erdos1039"
+  statements:
+    - source: "[EHP58] as cited on erdosproblems.com/1039"
+      lean: "Erdos1039.erdos_1039.variants.roots_of_unity"
+      module: "Erdos1039Solution"
+      status: "proved"
+
+acknowledgements: "Mathlib; the Formal Conjectures authors for the statement."

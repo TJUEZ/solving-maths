@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Erdos1039Challenge",
+  "solution_module": "Erdos1039Solution",
+  "theorem_names": [
+    "Erdos1039.disc_radius_le",
+    "Erdos1039.erdos_1039.variants.roots_of_unity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
