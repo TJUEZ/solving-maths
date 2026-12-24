@@ -1,5 +1,9 @@
 # Second round: more solved-but-`sorry` statements from formal-conjectures
 
+> **Correction (2026-12-24):** SSW3 is not first. `lefttosolve2/open-math-agents`,
+> `proofs/opg-monochromatic-reachability-vs-rainbow-triangles.R1.H1.lean` (credit gdyan2022) already proves the
+> three-colour, two-colours-per-vertex case. Its theorem names differ, so the name search missed it.
+
 Date: 2026-12-24. Nothing here has been committed, pushed or posted.
 Upstream `main` at the time of checking: 5f2098d5aa4410777edbbc2d49b5b8671eec7835.
 

@@ -11,7 +11,7 @@
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
-| Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **未发现** |
+| Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
 | Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **未发现**(lean-genius 把它当公理用,没有证明) |
 | 自回避行走:整格上连接常数的极限存在 | [SAWLimit](lean436/SAWLimit.lean) | 此语句未发现;同一数学内容有另一种写法的证明(PR #7077) |
 | Sands–Sauer–Woodrow:两色情形 | [SSW2](lean436/SSW2.lean) | 可由已登记的 Shen 定理(PR #11361)直接推出 |
@@ -50,7 +50,7 @@ ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多�
 
 ## 规则
 
-- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名和定理名)。
+- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents)。
 - 只有编译通过、无 `sorry`、公理检查干净,才算完成。
 - 可以推送到本仓库。但有些悬赏(如 BrainChain)规定先公开就作废,这类证明先问仓库主人再推送。
 - 向别人的仓库提 PR/issue、向悬赏平台提交、付费、注册账号,都先征得仓库主人同意。
