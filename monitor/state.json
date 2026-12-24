@@ -1,0 +1,7062 @@
+{
+"brainchain": {
+"3-x-3-semi-magic-square-of-distinct-positive": false,
+"3x3-magic-square-of-distinct-squares": false,
+"a-fourth-amicable-pair-from-thabit-ibn-qurra": false,
+"agrawal-conjecture-on-the-aks-congruence": false,
+"alaoglu-erdos-conjecture-on-colossally": false,
+"algebraic-normality": false,
+"almost-perfect-numbers-that-are-not-powers": false,
+"amicable-pairs-of-opposite-parity": false,
+"an-explicit-steiner-system-with-t-5-and": false,
+"andrews-curtis": false,
+"andrica-conjecture-on-gaps-between-square": false,
+"are-there-infinitely-many-amicable-pairs": false,
+"are-there-infinitely-many-composite-fermat": false,
+"are-there-infinitely-many-fermat-primes": false,
+"are-there-infinitely-many-wilson-primes": false,
+"are-there-only-finitely-many-stern-primes": false,
+"babai-conjecture-on-diameters-of-finite": false,
+"babai-seress-conjecture-on-the-diameter-of": false,
+"bateman-horn-conjecture-on-simultaneous": false,
+"betrothed-numbers-of-the-same-parity": false,
+"bing-borsuk-conjecture-on-homogeneous-anrs": false,
+"boyd-conjecture-that-the-set-of-mahler": false,
+"boyd-strict-hierarchy-conjecture-for-mahler": false,
+"brocard-conjecture": false,
+"buchi-problem-on-sequences-of-squares": false,
+"cap-set-8": false,
+"cerny-conjecture": false,
+"chowla-conjecture": false,
+"cohen-lenstra-heuristics-for-imaginary": false,
+"cohen-lenstra-heuristics-for-real-quadratic": false,
+"collatz-conjecture": false,
+"converse-of-tunnell-theorem-for-even": false,
+"converse-of-tunnell-theorem-for-odd": false,
+"conway-99-graph": false,
+"counting-elliptic-curves-of-rank-at-least-r": false,
+"density-of-hyperbolicity-for-quadratic": false,
+"density-of-hyperbolicity-in-the-mandelbrot": false,
+"dickson-conjecture": false,
+"difference-bases": false,
+"dirichlet-divisor-problem": false,
+"do-coprime-amicable-numbers-exist": false,
+"do-quasiperfect-numbers-exist": false,
+"does-the-boundary-of-the-mandelbrot-set-have": false,
+"einsiedler-everest-ward-conjecture-elliptic": false,
+"elliott-halberstam-conjecture": false,
+"elliptic-curves-of-rank-at-least-21-are-rare": false,
+"erdos-1003": false,
+"erdos-1004": false,
+"erdos-1029": false,
+"erdos-1035": false,
+"erdos-1049": false,
+"erdos-1052": false,
+"erdos-107": false,
+"erdos-11": false,
+"erdos-1137": false,
+"erdos-1142": false,
+"erdos-1160": false,
+"erdos-1167": false,
+"erdos-1210": false,
+"erdos-128": false,
+"erdos-141": false,
+"erdos-153": false,
+"erdos-159": false,
+"erdos-162": false,
+"erdos-17": false,
+"erdos-203": false,
+"erdos-233": false,
+"erdos-236": false,
+"erdos-238": false,
+"erdos-242": false,
+"erdos-249": false,
+"erdos-25": false,
+"erdos-251": false,
+"erdos-273": false,
+"erdos-276": false,
+"erdos-28": false,
+"erdos-282": false,
+"erdos-288": false,
+"erdos-30": false,
+"erdos-307": false,
+"erdos-311": false,
+"erdos-312": false,
+"erdos-313": false,
+"erdos-32": false,
+"erdos-324": false,
+"erdos-345": false,
+"erdos-366": false,
+"erdos-368": false,
+"erdos-375": false,
+"erdos-386": false,
+"erdos-388": false,
+"erdos-39": false,
+"erdos-398": false,
+"erdos-41": false,
+"erdos-423": false,
+"erdos-461": false,
+"erdos-5": false,
+"erdos-50": false,
+"erdos-51": false,
+"erdos-545": false,
+"erdos-564": false,
+"erdos-572": false,
+"erdos-583": false,
+"erdos-598": false,
+"erdos-61": false,
+"erdos-64": false,
+"erdos-647": false,
+"erdos-660": false,
+"erdos-672": false,
+"erdos-677": false,
+"erdos-681": false,
+"erdos-683": false,
+"erdos-7": false,
+"erdos-726": false,
+"erdos-727": false,
+"erdos-734": false,
+"erdos-773": false,
+"erdos-810": false,
+"erdos-82": false,
+"erdos-850": false,
+"erdos-86": false,
+"erdos-873": false,
+"erdos-886": false,
+"erdos-89": false,
+"erdos-91": false,
+"erdos-931": false,
+"erdos-932": false,
+"erdos-933": false,
+"erdos-942": false,
+"erdos-949": false,
+"erdos-951": false,
+"erdos-962": false,
+"erdos-979": false,
+"erdos-99": false,
+"erdos-moser": false,
+"eswarathasan-levine-conjecture-on-harmonic": false,
+"euler-brick-in-four-dimensions": false,
+"every-diophantine-triple-extends-uniquely-to": false,
+"exact-value-of-landau-constant": false,
+"existence-of-a-wall-sun-sun-prime": false,
+"firoozbakht-conjecture-on-prime-roots": false,
+"gauss-circle-problem-error-term-r-1-2-o-1": false,
+"goldbach-conjecture": false,
+"goodman-coefficient-conjecture-for-p-valent": false,
+"goormaghtigh-conjecture-on-numbers-that-are": false,
+"graceful-trees": false,
+"graham-pebbling-conjecture-for-cartesian": false,
+"graph-reconstruction": false,
+"green-12": false,
+"green-16": false,
+"green-18": false,
+"green-2": false,
+"green-28": false,
+"green-29": false,
+"green-32": false,
+"green-33": false,
+"green-39": false,
+"green-43": false,
+"green-45": false,
+"green-50": false,
+"green-58": false,
+"green-59": false,
+"green-60": false,
+"green-62": false,
+"green-66": false,
+"green-68": false,
+"green-69": false,
+"green-70": false,
+"green-72": false,
+"green-75": false,
+"green-76": false,
+"green-86": false,
+"grigorchuk-gap-conjecture-for-growth-of": false,
+"grimm-conjecture-weak-form": false,
+"gyarfas-sumner-conjecture": false,
+"hadamard-conjecture": false,
+"half-of-elliptic-curves-have-rank-0-and-half": false,
+"hasse-weil-conjecture-for-elliptic-curves": false,
+"infinitely-many-balanced-primes-of-every": false,
+"infinitely-many-betrothed-quasi-amicable": false,
+"infinitely-many-cousin-primes": false,
+"infinitely-many-decimal-repunit-primes": false,
+"infinitely-many-emirps": false,
+"infinitely-many-factorial-primes": false,
+"infinitely-many-fibonacci-primes": false,
+"infinitely-many-harmonic-primes-eswarathasan": false,
+"infinitely-many-hyperperfect-numbers": false,
+"infinitely-many-keith-numbers": false,
+"infinitely-many-pell-primes": false,
+"infinitely-many-perfect-numbers": false,
+"infinitely-many-pierpont-primes": false,
+"infinitely-many-prime-triplets": false,
+"infinitely-many-primes-of-the-form-32-n-1": false,
+"infinitely-many-primorial-primes": false,
+"infinitely-many-primorial-primes-p-1": false,
+"infinitely-many-proth-primes": false,
+"infinitely-many-regular-primes": false,
+"infinitely-many-sexy-primes-prime-pairs-p-p": false,
+"infinitely-many-smith-brothers": false,
+"infinitely-many-sophie-germain-primes": false,
+"infinitely-many-thabit-primes-32-n-1": false,
+"infinitely-many-wall-sun-sun-primes-in-every": false,
+"infinitely-many-wieferich-primes": false,
+"infinitely-many-wolstenholme-primes": false,
+"infinitely-many-woodall-primes": false,
+"inscribed-square": false,
+"inverse-galois-problem-over-the-rationals": false,
+"irrationality-of-the-euler-mascheroni": false,
+"is-every-hausdorff-toronto-space-discrete": false,
+"is-pi-normal-in-base-10": false,
+"is-some-fermat-number-not-squarefree": false,
+"is-some-friendly-number-club-infinite": false,
+"kiltinen-young-refined-lemoine-conjecture": false,
+"kummer-vandiver-conjecture": false,
+"landau-problem-infinitely-many-primes-of-the": false,
+"legendre-conjecture": false,
+"lehmer-conjecture-on-the-ramanujan-tau": false,
+"lehmer-problem-on-the-mahler-measure": false,
+"lehmer-totient-problem": false,
+"linear-arboricity-conjecture": false,
+"littlewood-conjecture": false,
+"local-connectivity-of-the-mandelbrot-and": false,
+"local-uniformization-in-positive": false,
+"lonely-runner": false,
+"lovasz-conjecture-on-vertex-transitive": false,
+"mahler-3-2-problem-no-z-numbers": false,
+"matmul-4x4-rank-47": false,
+"mccranie-conjecture-on-hyperperfect-numbers": false,
+"mersenne-primes": false,
+"meyniel-conjecture": false,
+"mlc-local-connectivity-of-the-mandelbrot-set": false,
+"montgomery-pair-correlation-conjecture": false,
+"nonexistence-of-2-5-perfect-numbers-iterated": false,
+"odd-perfect-numbers": false,
+"one-third-two-thirds": false,
+"only-finitely-many-elliptic-curves-of-rank": false,
+"p-adic-littlewood-conjecture-de-mathan": false,
+"perfect-cuboid-problem-perfect-euler-brick": false,
+"polignac-conjecture-generalized-twin-primes": false,
+"ramsey-5-5": false,
+"rational-diophantine-septuple": false,
+"rational-distance-problem-for-the-unit": false,
+"rectangular-peg-problem-every-jordan-curve": false,
+"resolution-of-singularities-in-positive": false,
+"rowland-prime-generating-sequence-produces": false,
+"rudin-conjecture-on-squares-in-arithmetic": false,
+"rule-30": false,
+"selfridge-conjecture-on-prime-factors-of": false,
+"shanks-conjecture-on-maximal-prime-gaps": false,
+"shannon-capacity-c7-5": false,
+"sheehan-conjecture": false,
+"sierpinski-5-n-conjecture-on-egyptian": false,
+"singmaster-conjecture": false,
+"square-root-sum-problem-in-polynomial-time": false,
+"strong-rudin-conjecture-24n-1-has-the-most": false,
+"sum-of-three-cubes": false,
+"sums-of-two-fifth-powers-in-two-ways-taxicab": false,
+"tarski-exponential-function-problem": false,
+"transcendence-of-1-n-for-every-n-2": false,
+"transcendence-of-catalan-constant": false,
+"transcendence-of-the-gompertz-constant": false,
+"twin-primes": false,
+"two-fifth-powers-in-two-ways-taxicab-5-2-2": false,
+"unbounded-ranks-of-elliptic-curves-over-the": false,
+"unconditional-chebyshev-bias-modulo-4": false,
+"union-closed-sets": false,
+"weighing-matrix-conjecture": false,
+"wilf-conjecture-on-numerical-semigroups": false,
+"zero-area-of-the-boundary-of-every-multibrot": false
+},
+"erdos": {
+"1": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"10": {
+"state": "open",
+"tags": "number theory, additive basis, primes"
+},
+"100": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1000": {
+"state": "proved (Lean)",
+"tags": "number theory, diophantine approximation"
+},
+"1001": {
+"state": "solved (Lean)",
+"tags": "number theory, diophantine approximation"
+},
+"1002": {
+"state": "open",
+"tags": "analysis, diophantine approximation"
+},
+"1003": {
+"state": "open",
+"tags": "number theory"
+},
+"1004": {
+"state": "open",
+"tags": "number theory"
+},
+"1005": {
+"state": "solved",
+"tags": "number theory"
+},
+"1006": {
+"state": "disproved",
+"tags": "graph theory, cycles"
+},
+"1007": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"1008": {
+"state": "proved (Lean)",
+"tags": "graph theory, cycles"
+},
+"1009": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"101": {
+"state": "open",
+"tags": "geometry"
+},
+"1010": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"1011": {
+"state": "open",
+"tags": "graph theory"
+},
+"1012": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"1013": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"1014": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"1015": {
+"state": "solved",
+"tags": "graph theory, ramsey theory"
+},
+"1016": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"1017": {
+"state": "open (Lean)",
+"tags": "graph theory"
+},
+"1018": {
+"state": "solved (Lean)",
+"tags": "graph theory, planar graphs"
+},
+"1019": {
+"state": "proved (Lean)",
+"tags": "graph theory, planar graphs"
+},
+"102": {
+"state": "open",
+"tags": "geometry"
+},
+"1020": {
+"state": "falsifiable",
+"tags": "graph theory, hypergraphs"
+},
+"1021": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"1022": {
+"state": "proved (Lean)",
+"tags": "combinatorics, hypergraphs"
+},
+"1023": {
+"state": "solved (Lean)",
+"tags": "combinatorics"
+},
+"1024": {
+"state": "solved",
+"tags": "graph theory, hypergraphs"
+},
+"1025": {
+"state": "solved (Lean)",
+"tags": "combinatorics"
+},
+"1026": {
+"state": "solved (Lean)",
+"tags": "combinatorics"
+},
+"1027": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"1028": {
+"state": "solved (Lean)",
+"tags": "graph theory, discrepancy"
+},
+"1029": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"103": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1030": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"1031": {
+"state": "proved",
+"tags": "graph theory"
+},
+"1032": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"1033": {
+"state": "open (Lean)",
+"tags": "graph theory"
+},
+"1034": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"1035": {
+"state": "open",
+"tags": "graph theory"
+},
+"1036": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"1037": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"1038": {
+"state": "open",
+"tags": "analysis"
+},
+"1039": {
+"state": "open",
+"tags": "analysis, polynomials"
+},
+"104": {
+"state": "open",
+"tags": "geometry"
+},
+"1040": {
+"state": "open",
+"tags": "analysis"
+},
+"1041": {
+"state": "falsifiable (Lean)",
+"tags": "analysis, polynomials"
+},
+"1042": {
+"state": "proved",
+"tags": "analysis"
+},
+"1043": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"1044": {
+"state": "solved (Lean)",
+"tags": "analysis"
+},
+"1045": {
+"state": "open",
+"tags": "analysis"
+},
+"1046": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"1047": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"1048": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"1049": {
+"state": "open",
+"tags": "irrationality"
+},
+"105": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"1050": {
+"state": "proved (Lean)",
+"tags": "irrationality"
+},
+"1051": {
+"state": "proved (Lean)",
+"tags": "irrationality"
+},
+"1052": {
+"state": "open",
+"tags": "number theory"
+},
+"1053": {
+"state": "open",
+"tags": "number theory"
+},
+"1054": {
+"state": "open (Lean)",
+"tags": "number theory, divisors"
+},
+"1055": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1056": {
+"state": "open",
+"tags": "number theory"
+},
+"1057": {
+"state": "open",
+"tags": "number theory"
+},
+"1058": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1059": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"106": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"1060": {
+"state": "open",
+"tags": "number theory"
+},
+"1061": {
+"state": "open",
+"tags": "number theory"
+},
+"1062": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"1063": {
+"state": "open",
+"tags": "number theory"
+},
+"1064": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1065": {
+"state": "open",
+"tags": "number theory"
+},
+"1066": {
+"state": "open",
+"tags": "graph theory, planar graphs"
+},
+"1067": {
+"state": "disproved (Lean)",
+"tags": "graph theory, set theory"
+},
+"1068": {
+"state": "open",
+"tags": "graph theory, set theory, chromatic number"
+},
+"1069": {
+"state": "solved (Lean)",
+"tags": "geometry"
+},
+"107": {
+"state": "falsifiable",
+"tags": "geometry, convex"
+},
+"1070": {
+"state": "open",
+"tags": "geometry"
+},
+"1071": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"1072": {
+"state": "open",
+"tags": "number theory"
+},
+"1073": {
+"state": "open",
+"tags": "number theory"
+},
+"1074": {
+"state": "open",
+"tags": "number theory"
+},
+"1075": {
+"state": "open",
+"tags": "hypergraphs"
+},
+"1076": {
+"state": "proved",
+"tags": "hypergraphs"
+},
+"1077": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"1078": {
+"state": "proved",
+"tags": "graph theory"
+},
+"1079": {
+"state": "solved (Lean)",
+"tags": "graph theory, turan number"
+},
+"108": {
+"state": "disproved",
+"tags": "graph theory, chromatic number, cycles"
+},
+"1080": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"1081": {
+"state": "disproved",
+"tags": "number theory, powerful"
+},
+"1082": {
+"state": "falsifiable",
+"tags": "geometry, distances"
+},
+"1083": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1084": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1085": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1086": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1087": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1088": {
+"state": "open",
+"tags": "geometry"
+},
+"1089": {
+"state": "solved (Lean)",
+"tags": "geometry, distances"
+},
+"109": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"1090": {
+"state": "proved (Lean)",
+"tags": "geometry, ramsey theory"
+},
+"1091": {
+"state": "solved",
+"tags": "chromatic number, graph theory"
+},
+"1092": {
+"state": "disproved (Lean)",
+"tags": "chromatic number, graph theory"
+},
+"1093": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"1094": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"1095": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"1096": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1097": {
+"state": "open (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"1098": {
+"state": "proved (Lean)",
+"tags": "group theory"
+},
+"1099": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"11": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"110": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"1100": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"1101": {
+"state": "open",
+"tags": "number theory"
+},
+"1102": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"1103": {
+"state": "open",
+"tags": "number theory"
+},
+"1104": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"1105": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"1106": {
+"state": "open",
+"tags": "number theory"
+},
+"1107": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"1108": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"1109": {
+"state": "open",
+"tags": "number theory"
+},
+"111": {
+"state": "open (Lean)",
+"tags": "graph theory, chromatic number, set theory"
+},
+"1110": {
+"state": "open",
+"tags": "number theory"
+},
+"1111": {
+"state": "open (Lean)",
+"tags": "graph theory"
+},
+"1112": {
+"state": "open (Lean)",
+"tags": "additive combinatorics"
+},
+"1113": {
+"state": "open",
+"tags": "number theory, covering systems"
+},
+"1114": {
+"state": "proved (Lean)",
+"tags": "analysis, polynomials"
+},
+"1115": {
+"state": "solved",
+"tags": "analysis"
+},
+"1116": {
+"state": "solved (Lean)",
+"tags": "analysis"
+},
+"1117": {
+"state": "open",
+"tags": "analysis"
+},
+"1118": {
+"state": "solved (Lean)",
+"tags": "analysis"
+},
+"1119": {
+"state": "independent",
+"tags": "analysis, set theory"
+},
+"112": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"1120": {
+"state": "open",
+"tags": "analysis"
+},
+"1121": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"1122": {
+"state": "open",
+"tags": "number theory"
+},
+"1123": {
+"state": "independent",
+"tags": "algebra"
+},
+"1124": {
+"state": "proved",
+"tags": "geometry"
+},
+"1125": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"1126": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"1127": {
+"state": "independent",
+"tags": "geometry, distances, set theory"
+},
+"1128": {
+"state": "disproved (Lean)",
+"tags": "set theory, ramsey theory, hypergraphs"
+},
+"1129": {
+"state": "proved (Lean)",
+"tags": "analysis, polynomials"
+},
+"113": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"1130": {
+"state": "proved",
+"tags": "analysis, polynomials"
+},
+"1131": {
+"state": "open",
+"tags": "analysis, polynomials"
+},
+"1132": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials"
+},
+"1133": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials"
+},
+"1134": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"1135": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"1136": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1137": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1138": {
+"state": "disproved (Lean)",
+"tags": "number theory, primes"
+},
+"1139": {
+"state": "open (Lean)",
+"tags": "number theory, primes"
+},
+"114": {
+"state": "falsifiable",
+"tags": "polynomials, analysis"
+},
+"1140": {
+"state": "disproved",
+"tags": "number theory"
+},
+"1141": {
+"state": "disproved (Lean)",
+"tags": "number theory, primes"
+},
+"1142": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1143": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1144": {
+"state": "open (Lean)",
+"tags": "number theory, probability"
+},
+"1145": {
+"state": "open",
+"tags": "additive combinatorics, additive basis"
+},
+"1146": {
+"state": "open",
+"tags": "number theory"
+},
+"1147": {
+"state": "disproved (Lean)",
+"tags": "irrational, additive basis"
+},
+"1148": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1149": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"115": {
+"state": "proved (Lean)",
+"tags": "polynomials, analysis"
+},
+"1150": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials"
+},
+"1151": {
+"state": "open",
+"tags": "analysis, polynomials"
+},
+"1152": {
+"state": "open",
+"tags": "analysis, polynomials"
+},
+"1153": {
+"state": "proved",
+"tags": "analysis, polynomials"
+},
+"1154": {
+"state": "not disprovable",
+"tags": "analysis"
+},
+"1155": {
+"state": "open",
+"tags": "graph theory"
+},
+"1156": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"1157": {
+"state": "open",
+"tags": "hypergraphs, turan number"
+},
+"1158": {
+"state": "open",
+"tags": "hypergraphs, turan number"
+},
+"1159": {
+"state": "open",
+"tags": "combinatorics"
+},
+"116": {
+"state": "proved (Lean)",
+"tags": "polynomials, analysis"
+},
+"1160": {
+"state": "falsifiable",
+"tags": "group theory"
+},
+"1161": {
+"state": "solved (Lean)",
+"tags": "group theory"
+},
+"1162": {
+"state": "open",
+"tags": "group theory"
+},
+"1163": {
+"state": "open",
+"tags": "group theory"
+},
+"1164": {
+"state": "proved",
+"tags": "probability"
+},
+"1165": {
+"state": "solved",
+"tags": "probability"
+},
+"1166": {
+"state": "proved",
+"tags": "probability"
+},
+"1167": {
+"state": "open",
+"tags": "set theory, ramsey theory"
+},
+"1168": {
+"state": "not disprovable",
+"tags": "set theory, ramsey theory"
+},
+"1169": {
+"state": "not disprovable",
+"tags": "set theory, ramsey theory"
+},
+"117": {
+"state": "open",
+"tags": "group theory"
+},
+"1170": {
+"state": "open",
+"tags": "set theory, ramsey theory"
+},
+"1171": {
+"state": "not disprovable",
+"tags": "set theory, ramsey theory"
+},
+"1172": {
+"state": "open",
+"tags": "set theory, ramsey theory"
+},
+"1173": {
+"state": "open (Lean)",
+"tags": "set theory, combinatorics"
+},
+"1174": {
+"state": "not disprovable",
+"tags": "set theory, ramsey theory"
+},
+"1175": {
+"state": "open",
+"tags": "set theory, chromatic number"
+},
+"1176": {
+"state": "not disprovable",
+"tags": "set theory, ramsey theory"
+},
+"1177": {
+"state": "open",
+"tags": "set theory, chromatic number, hypergraphs"
+},
+"1178": {
+"state": "open",
+"tags": "graph theory, hypergraphs"
+},
+"1179": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics, probability"
+},
+"118": {
+"state": "disproved (Lean)",
+"tags": "set theory, ramsey theory"
+},
+"1180": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1181": {
+"state": "open",
+"tags": "number theory"
+},
+"1182": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"1183": {
+"state": "open",
+"tags": "combinatorics, ramsey theory"
+},
+"1184": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1185": {
+"state": "solved (Lean)",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"1186": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"1187": {
+"state": "solved (Lean)",
+"tags": "number theory, primes, additive combinatorics, arithmetic progressions"
+},
+"1188": {
+"state": "open (Lean)",
+"tags": "number theory, covering systems"
+},
+"1189": {
+"state": "open",
+"tags": "number theory, covering systems"
+},
+"119": {
+"state": "solved (Lean)",
+"tags": "analysis, polynomials"
+},
+"1190": {
+"state": "solved (Lean)",
+"tags": "number theory, covering systems"
+},
+"1191": {
+"state": "open",
+"tags": "additive combinatorics, sidon sets"
+},
+"1192": {
+"state": "open",
+"tags": "additive combinatorics, additive basis"
+},
+"1193": {
+"state": "solved (Lean)",
+"tags": "additive combinatorics"
+},
+"1194": {
+"state": "open",
+"tags": "additive combinatorics, additive basis, sidon sets"
+},
+"1195": {
+"state": "solved (Lean)",
+"tags": "number theory, analysis"
+},
+"1196": {
+"state": "proved (Lean)",
+"tags": "number theory, primitive sets"
+},
+"1197": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"1198": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics, ramsey theory"
+},
+"1199": {
+"state": "open",
+"tags": "additive combinatorics, ramsey theory"
+},
+"12": {
+"state": "open",
+"tags": "number theory"
+},
+"120": {
+"state": "open",
+"tags": "combinatorics"
+},
+"1200": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"1201": {
+"state": "open (Lean)",
+"tags": "number theory, primes"
+},
+"1202": {
+"state": "solved (Lean)",
+"tags": "number theory, primes"
+},
+"1203": {
+"state": "open",
+"tags": "number theory"
+},
+"1204": {
+"state": "open",
+"tags": "number theory"
+},
+"1205": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"1206": {
+"state": "open",
+"tags": "number theory, sidon sets"
+},
+"1207": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1208": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"1209": {
+"state": "open",
+"tags": "number theory"
+},
+"121": {
+"state": "disproved (Lean)",
+"tags": "number theory, squares"
+},
+"1210": {
+"state": "open",
+"tags": "number theory"
+},
+"1211": {
+"state": "solved (Lean)",
+"tags": "number theory, ramsey theory"
+},
+"1212": {
+"state": "open (Lean)",
+"tags": "number theory, primes"
+},
+"1213": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"1214": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"1215": {
+"state": "disproved",
+"tags": "analysis"
+},
+"1216": {
+"state": "disproved",
+"tags": "graph theory, ramsey theory"
+},
+"1217": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors, primitive sets"
+},
+"1218": {
+"state": "open",
+"tags": "ramsey theory, set theory"
+},
+"1219": {
+"state": "proved (Lean)",
+"tags": "ramsey theory, set theory"
+},
+"122": {
+"state": "open",
+"tags": "number theory"
+},
+"1220": {
+"state": "open (Lean)",
+"tags": "ramsey theory, set theory"
+},
+"1221": {
+"state": "open",
+"tags": "analysis, distribution"
+},
+"123": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"124": {
+"state": "open",
+"tags": "number theory, base representations, complete sequences"
+},
+"125": {
+"state": "disproved (Lean)",
+"tags": "number theory, base representations"
+},
+"126": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"127": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"128": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"129": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"13": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"130": {
+"state": "open (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"131": {
+"state": "disproved",
+"tags": "number theory"
+},
+"132": {
+"state": "open (Lean)",
+"tags": "distances"
+},
+"133": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"134": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"135": {
+"state": "disproved (Lean)",
+"tags": "distances, geometry"
+},
+"136": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"137": {
+"state": "verifiable",
+"tags": "number theory, powerful"
+},
+"138": {
+"state": "open (Lean)",
+"tags": "additive combinatorics"
+},
+"139": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"14": {
+"state": "solved (Lean)",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"140": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"141": {
+"state": "open",
+"tags": "additive combinatorics, primes, arithmetic progressions"
+},
+"142": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"143": {
+"state": "solved",
+"tags": "primitive sets"
+},
+"144": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"145": {
+"state": "open",
+"tags": "number theory"
+},
+"146": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"147": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"148": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"149": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"15": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"150": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"151": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"152": {
+"state": "proved (Lean)",
+"tags": "sidon sets"
+},
+"153": {
+"state": "open",
+"tags": "sidon sets"
+},
+"154": {
+"state": "proved (Lean)",
+"tags": "sidon sets"
+},
+"155": {
+"state": "open",
+"tags": "additive combinatorics, sidon sets"
+},
+"156": {
+"state": "open (Lean)",
+"tags": "sidon sets"
+},
+"157": {
+"state": "proved (Lean)",
+"tags": "sidon sets"
+},
+"158": {
+"state": "open",
+"tags": "sidon sets"
+},
+"159": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"16": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive basis, primes"
+},
+"160": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"161": {
+"state": "open",
+"tags": "combinatorics, ramsey theory, discrepancy, hypergraphs"
+},
+"162": {
+"state": "open",
+"tags": "combinatorics, ramsey theory, discrepancy"
+},
+"163": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"164": {
+"state": "proved (Lean)",
+"tags": "number theory, primitive sets"
+},
+"165": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"166": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"167": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"168": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"169": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"17": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"170": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"171": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics, combinatorics"
+},
+"172": {
+"state": "open (Lean)",
+"tags": "additive combinatorics, ramsey theory"
+},
+"173": {
+"state": "open (Lean)",
+"tags": "geometry, ramsey theory"
+},
+"174": {
+"state": "open",
+"tags": "geometry, ramsey theory"
+},
+"175": {
+"state": "proved (Lean)",
+"tags": "number theory, binomial coefficients"
+},
+"176": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions, discrepancy"
+},
+"177": {
+"state": "open",
+"tags": "discrepancy, arithmetic progressions"
+},
+"178": {
+"state": "proved (Lean)",
+"tags": "discrepancy"
+},
+"179": {
+"state": "proved",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"18": {
+"state": "open",
+"tags": "number theory, divisors, factorials"
+},
+"180": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"181": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"182": {
+"state": "proved",
+"tags": "graph theory"
+},
+"183": {
+"state": "solved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"184": {
+"state": "open (Lean)",
+"tags": "graph theory, cycles"
+},
+"185": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"186": {
+"state": "solved",
+"tags": "additive combinatorics"
+},
+"187": {
+"state": "open",
+"tags": "additive combinatorics, ramsey theory, arithmetic progressions"
+},
+"188": {
+"state": "open",
+"tags": "geometry, ramsey theory"
+},
+"189": {
+"state": "disproved (Lean)",
+"tags": "geometry, ramsey theory"
+},
+"19": {
+"state": "decidable",
+"tags": "graph theory, chromatic number"
+},
+"190": {
+"state": "solved (Lean)",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"191": {
+"state": "proved (Lean)",
+"tags": "combinatorics, ramsey theory"
+},
+"192": {
+"state": "solved (Lean)",
+"tags": "arithmetic progressions, combinatorics"
+},
+"193": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"194": {
+"state": "disproved (Lean)",
+"tags": "arithmetic progressions"
+},
+"195": {
+"state": "open",
+"tags": "arithmetic progressions"
+},
+"196": {
+"state": "disproved (Lean)",
+"tags": "arithmetic progressions"
+},
+"197": {
+"state": "open",
+"tags": "arithmetic progressions"
+},
+"198": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics, sidon sets, arithmetic progressions"
+},
+"199": {
+"state": "disproved (Lean)",
+"tags": "arithmetic progressions"
+},
+"2": {
+"state": "disproved (Lean)",
+"tags": "number theory, covering systems"
+},
+"20": {
+"state": "open",
+"tags": "combinatorics"
+},
+"200": {
+"state": "open",
+"tags": "primes, arithmetic progressions"
+},
+"201": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"202": {
+"state": "solved (Lean)",
+"tags": "covering systems"
+},
+"203": {
+"state": "open",
+"tags": "primes, covering systems"
+},
+"204": {
+"state": "disproved (Lean)",
+"tags": "covering systems, divisors"
+},
+"205": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"206": {
+"state": "disproved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"207": {
+"state": "proved",
+"tags": "combinatorics, hypergraphs"
+},
+"208": {
+"state": "open",
+"tags": "number theory"
+},
+"209": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"21": {
+"state": "proved (Lean)",
+"tags": "combinatorics, intersecting family"
+},
+"210": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"211": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"212": {
+"state": "disproved",
+"tags": "geometry, distances"
+},
+"213": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"214": {
+"state": "proved (Lean)",
+"tags": "geometry, distances, ramsey theory"
+},
+"215": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"216": {
+"state": "disproved",
+"tags": "geometry, convex"
+},
+"217": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"218": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"219": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics, primes, arithmetic progressions"
+},
+"22": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"220": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"221": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis"
+},
+"222": {
+"state": "open",
+"tags": "number theory, squares"
+},
+"223": {
+"state": "solved",
+"tags": "geometry, distances"
+},
+"224": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"225": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"226": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"227": {
+"state": "disproved",
+"tags": "analysis"
+},
+"228": {
+"state": "proved (Lean)",
+"tags": "analysis, polynomials"
+},
+"229": {
+"state": "proved (Lean)",
+"tags": "analysis, iterated functions"
+},
+"23": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"230": {
+"state": "disproved (Lean)",
+"tags": "analysis, polynomials"
+},
+"231": {
+"state": "disproved (Lean)",
+"tags": "combinatorics"
+},
+"232": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"233": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"234": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"235": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"236": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"237": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"238": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"239": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"24": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"240": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"241": {
+"state": "open",
+"tags": "additive combinatorics, sidon sets"
+},
+"242": {
+"state": "falsifiable",
+"tags": "number theory, unit fractions"
+},
+"243": {
+"state": "open",
+"tags": "number theory, irrationality"
+},
+"244": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"245": {
+"state": "proved",
+"tags": "additive combinatorics"
+},
+"246": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"247": {
+"state": "open",
+"tags": "number theory, irrationality"
+},
+"248": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"249": {
+"state": "open",
+"tags": "number theory, irrationality"
+},
+"25": {
+"state": "open",
+"tags": "number theory"
+},
+"250": {
+"state": "proved (Lean)",
+"tags": "number theory, irrationality"
+},
+"251": {
+"state": "open",
+"tags": "number theory, irrationality"
+},
+"252": {
+"state": "open (Lean)",
+"tags": "number theory, irrationality"
+},
+"253": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"254": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"255": {
+"state": "proved (Lean)",
+"tags": "discrepancy"
+},
+"256": {
+"state": "open",
+"tags": "analysis"
+},
+"257": {
+"state": "open",
+"tags": "irrationality"
+},
+"258": {
+"state": "proved (Lean)",
+"tags": "irrationality"
+},
+"259": {
+"state": "proved (Lean)",
+"tags": "irrationality"
+},
+"26": {
+"state": "disproved (Lean)",
+"tags": "number theory, divisors"
+},
+"260": {
+"state": "open (Lean)",
+"tags": "irrationality"
+},
+"261": {
+"state": "open",
+"tags": "number theory"
+},
+"262": {
+"state": "solved (Lean)",
+"tags": "irrationality"
+},
+"263": {
+"state": "open",
+"tags": "irrationality"
+},
+"264": {
+"state": "open",
+"tags": "irrationality"
+},
+"265": {
+"state": "open",
+"tags": "irrationality"
+},
+"266": {
+"state": "disproved (Lean)",
+"tags": "irrationality"
+},
+"267": {
+"state": "open (Lean)",
+"tags": "irrationality"
+},
+"268": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"269": {
+"state": "open",
+"tags": "irrationality"
+},
+"27": {
+"state": "disproved",
+"tags": "number theory, covering systems"
+},
+"270": {
+"state": "disproved (Lean)",
+"tags": "irrationality"
+},
+"271": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"272": {
+"state": "open",
+"tags": "additive combinatorics, arithmetic progressions"
+},
+"273": {
+"state": "open",
+"tags": "number theory, covering systems"
+},
+"274": {
+"state": "open",
+"tags": "group theory, covering systems"
+},
+"275": {
+"state": "proved (Lean)",
+"tags": "number theory, covering systems"
+},
+"276": {
+"state": "open",
+"tags": "number theory, covering systems"
+},
+"277": {
+"state": "proved (Lean)",
+"tags": "number theory, covering systems"
+},
+"278": {
+"state": "open",
+"tags": "number theory, covering systems"
+},
+"279": {
+"state": "open",
+"tags": "number theory, covering systems, primes"
+},
+"28": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"280": {
+"state": "disproved (Lean)",
+"tags": "number theory, covering systems"
+},
+"281": {
+"state": "proved (Lean)",
+"tags": "number theory, covering systems"
+},
+"282": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"283": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"284": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"285": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"286": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"287": {
+"state": "falsifiable",
+"tags": "number theory, unit fractions"
+},
+"288": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"289": {
+"state": "open (Lean)",
+"tags": "number theory, unit fractions"
+},
+"29": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis"
+},
+"290": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"291": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"292": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"293": {
+"state": "solved",
+"tags": "number theory, unit fractions"
+},
+"294": {
+"state": "proved",
+"tags": "number theory, unit fractions"
+},
+"295": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"296": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"297": {
+"state": "solved",
+"tags": "number theory, unit fractions"
+},
+"298": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"299": {
+"state": "disproved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"3": {
+"state": "open (Lean)",
+"tags": "number theory, additive combinatorics, arithmetic progressions"
+},
+"30": {
+"state": "open",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"300": {
+"state": "solved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"301": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"302": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"303": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"304": {
+"state": "proved",
+"tags": "number theory, unit fractions"
+},
+"305": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"306": {
+"state": "open (Lean)",
+"tags": "number theory, unit fractions"
+},
+"307": {
+"state": "verifiable",
+"tags": "number theory, unit fractions"
+},
+"308": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"309": {
+"state": "disproved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"31": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis"
+},
+"310": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"311": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"312": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"313": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"314": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"315": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"316": {
+"state": "disproved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"317": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"318": {
+"state": "solved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"319": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"32": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"320": {
+"state": "solved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"321": {
+"state": "solved",
+"tags": "number theory, unit fractions"
+},
+"322": {
+"state": "open",
+"tags": "number theory, powers"
+},
+"323": {
+"state": "open",
+"tags": "number theory, powers"
+},
+"324": {
+"state": "open",
+"tags": "number theory, powers, sidon sets"
+},
+"325": {
+"state": "open",
+"tags": "number theory, powers"
+},
+"326": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"327": {
+"state": "open",
+"tags": "number theory, unit fractions"
+},
+"328": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"329": {
+"state": "open",
+"tags": "number theory, sidon sets"
+},
+"33": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"330": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis"
+},
+"331": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"332": {
+"state": "open",
+"tags": "number theory"
+},
+"333": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive basis"
+},
+"334": {
+"state": "open",
+"tags": "number theory"
+},
+"335": {
+"state": "open",
+"tags": "number theory, additive combinatorics"
+},
+"336": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"337": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics, additive basis"
+},
+"338": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"339": {
+"state": "proved",
+"tags": "number theory, additive basis"
+},
+"34": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"340": {
+"state": "open",
+"tags": "number theory, additive combinatorics, sidon sets"
+},
+"341": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"342": {
+"state": "open",
+"tags": "number theory"
+},
+"343": {
+"state": "proved (Lean)",
+"tags": "number theory, complete sequences"
+},
+"344": {
+"state": "proved (Lean)",
+"tags": "number theory, complete sequences"
+},
+"345": {
+"state": "open",
+"tags": "number theory, complete sequences"
+},
+"346": {
+"state": "solved",
+"tags": "number theory, complete sequences"
+},
+"347": {
+"state": "proved (Lean)",
+"tags": "number theory, complete sequences"
+},
+"348": {
+"state": "open",
+"tags": "number theory, complete sequences"
+},
+"349": {
+"state": "open",
+"tags": "number theory, complete sequences"
+},
+"35": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis"
+},
+"350": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"351": {
+"state": "proved (Lean)",
+"tags": "number theory, complete sequences"
+},
+"352": {
+"state": "open",
+"tags": "geometry"
+},
+"353": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"354": {
+"state": "open",
+"tags": "number theory, complete sequences"
+},
+"355": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"356": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"357": {
+"state": "open",
+"tags": "number theory"
+},
+"358": {
+"state": "proved (Lean)",
+"tags": "number theory, additive basis, primes"
+},
+"359": {
+"state": "open",
+"tags": "number theory"
+},
+"36": {
+"state": "open",
+"tags": "number theory, additive combinatorics"
+},
+"360": {
+"state": "solved",
+"tags": "number theory"
+},
+"361": {
+"state": "open",
+"tags": "number theory"
+},
+"362": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"363": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"364": {
+"state": "verifiable",
+"tags": "number theory, powerful"
+},
+"365": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"366": {
+"state": "verifiable",
+"tags": "number theory, powerful"
+},
+"367": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"368": {
+"state": "open",
+"tags": "number theory"
+},
+"369": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"37": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"370": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"371": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"372": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"373": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"374": {
+"state": "open",
+"tags": "number theory"
+},
+"375": {
+"state": "falsifiable",
+"tags": "number theory, primes"
+},
+"376": {
+"state": "open",
+"tags": "number theory, binomial coefficients, base representations"
+},
+"377": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"378": {
+"state": "proved",
+"tags": "number theory, binomial coefficients"
+},
+"379": {
+"state": "proved (Lean)",
+"tags": "number theory, binomial coefficients"
+},
+"38": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"380": {
+"state": "proved",
+"tags": "number theory"
+},
+"381": {
+"state": "disproved (Lean)",
+"tags": "number theory, divisors"
+},
+"382": {
+"state": "open",
+"tags": "number theory"
+},
+"383": {
+"state": "open",
+"tags": "number theory"
+},
+"384": {
+"state": "proved (Lean)",
+"tags": "number theory, binomial coefficients"
+},
+"385": {
+"state": "open",
+"tags": "number theory"
+},
+"386": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"387": {
+"state": "solved",
+"tags": "number theory, binomial coefficients"
+},
+"388": {
+"state": "open",
+"tags": "number theory"
+},
+"389": {
+"state": "open",
+"tags": "number theory"
+},
+"39": {
+"state": "open",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"390": {
+"state": "open (Lean)",
+"tags": "number theory, factorials"
+},
+"391": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"392": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"393": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"394": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"395": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"396": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"397": {
+"state": "disproved (Lean)",
+"tags": "number theory, binomial coefficients"
+},
+"398": {
+"state": "falsifiable (Lean)",
+"tags": "number theory, factorials"
+},
+"399": {
+"state": "disproved (Lean)",
+"tags": "number theory, factorials"
+},
+"4": {
+"state": "proved",
+"tags": "number theory, primes"
+},
+"40": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"400": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"401": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"402": {
+"state": "proved",
+"tags": "number theory"
+},
+"403": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"404": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"405": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"406": {
+"state": "open",
+"tags": "number theory, base representations"
+},
+"407": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"408": {
+"state": "open (Lean)",
+"tags": "number theory, iterated functions"
+},
+"409": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"41": {
+"state": "open",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"410": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"411": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"412": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"413": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"414": {
+"state": "open",
+"tags": "number theory, iterated functions"
+},
+"415": {
+"state": "open",
+"tags": "number theory"
+},
+"416": {
+"state": "open",
+"tags": "number theory"
+},
+"417": {
+"state": "open",
+"tags": "number theory"
+},
+"418": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"419": {
+"state": "solved (Lean)",
+"tags": "number theory, factorials"
+},
+"42": {
+"state": "solved (Lean)",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"420": {
+"state": "open",
+"tags": "number theory"
+},
+"421": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"422": {
+"state": "open",
+"tags": "number theory"
+},
+"423": {
+"state": "open",
+"tags": "number theory"
+},
+"424": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"425": {
+"state": "open",
+"tags": "number theory, sidon sets"
+},
+"426": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"427": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"428": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"429": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"43": {
+"state": "disproved (Lean)",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"430": {
+"state": "open",
+"tags": "number theory"
+},
+"431": {
+"state": "open (Lean)",
+"tags": "number theory, primes"
+},
+"432": {
+"state": "open",
+"tags": "number theory"
+},
+"433": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"434": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"435": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"436": {
+"state": "open",
+"tags": "number theory"
+},
+"437": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"438": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"439": {
+"state": "proved",
+"tags": "number theory, ramsey theory"
+},
+"44": {
+"state": "open",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"440": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"441": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"442": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"443": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"444": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"445": {
+"state": "open",
+"tags": "number theory"
+},
+"446": {
+"state": "solved (Lean)",
+"tags": "number theory, divisors"
+},
+"447": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"448": {
+"state": "disproved (Lean)",
+"tags": "number theory, divisors"
+},
+"449": {
+"state": "disproved",
+"tags": "number theory, divisors"
+},
+"45": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions, ramsey theory"
+},
+"450": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"451": {
+"state": "open",
+"tags": "number theory"
+},
+"452": {
+"state": "open",
+"tags": "number theory"
+},
+"453": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"454": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"455": {
+"state": "open",
+"tags": "number theory"
+},
+"456": {
+"state": "open",
+"tags": "number theory"
+},
+"457": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"458": {
+"state": "falsifiable",
+"tags": "number theory, primes"
+},
+"459": {
+"state": "solved (Lean)",
+"tags": "number theory, primes"
+},
+"46": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions, ramsey theory"
+},
+"460": {
+"state": "open",
+"tags": "number theory"
+},
+"461": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"462": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"463": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"464": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"465": {
+"state": "proved",
+"tags": "number theory"
+},
+"466": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"467": {
+"state": "open",
+"tags": "number theory"
+},
+"468": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"469": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"47": {
+"state": "proved (Lean)",
+"tags": "number theory, unit fractions"
+},
+"470": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"471": {
+"state": "proved",
+"tags": "number theory"
+},
+"472": {
+"state": "open",
+"tags": "number theory"
+},
+"473": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"474": {
+"state": "not provable",
+"tags": "set theory, ramsey theory"
+},
+"475": {
+"state": "decidable",
+"tags": "number theory, additive combinatorics"
+},
+"476": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"477": {
+"state": "solved (Lean)",
+"tags": "number theory, sidon sets"
+},
+"478": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"479": {
+"state": "open",
+"tags": "number theory"
+},
+"48": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"480": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"481": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"482": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"483": {
+"state": "open",
+"tags": "number theory, additive combinatorics, ramsey theory"
+},
+"484": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics, ramsey theory"
+},
+"485": {
+"state": "proved (Lean)",
+"tags": "analysis, polynomials"
+},
+"486": {
+"state": "open (Lean)",
+"tags": "number theory, primitive sets"
+},
+"487": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"488": {
+"state": "falsifiable",
+"tags": "number theory"
+},
+"489": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"49": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"490": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"491": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"492": {
+"state": "disproved",
+"tags": "number theory"
+},
+"493": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"494": {
+"state": "proved",
+"tags": "analysis, additive combinatorics"
+},
+"495": {
+"state": "open",
+"tags": "diophantine approximation, number theory"
+},
+"496": {
+"state": "proved",
+"tags": "number theory, diophantine approximation"
+},
+"497": {
+"state": "solved (Lean)",
+"tags": "combinatorics"
+},
+"498": {
+"state": "proved (Lean)",
+"tags": "combinatorics, analysis"
+},
+"499": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"5": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"50": {
+"state": "open",
+"tags": "number theory"
+},
+"500": {
+"state": "open",
+"tags": "graph theory, hypergraphs, turan number"
+},
+"501": {
+"state": "not disprovable",
+"tags": "combinatorics, set theory"
+},
+"502": {
+"state": "solved (Lean)",
+"tags": "geometry, distances"
+},
+"503": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"504": {
+"state": "solved",
+"tags": "geometry"
+},
+"505": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"506": {
+"state": "decidable",
+"tags": "geometry"
+},
+"507": {
+"state": "open",
+"tags": "geometry"
+},
+"508": {
+"state": "open",
+"tags": "geometry, ramsey theory"
+},
+"509": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials"
+},
+"51": {
+"state": "open",
+"tags": "number theory"
+},
+"510": {
+"state": "open (Lean)",
+"tags": "analysis"
+},
+"511": {
+"state": "disproved",
+"tags": "analysis"
+},
+"512": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"513": {
+"state": "open",
+"tags": "analysis"
+},
+"514": {
+"state": "open",
+"tags": "analysis"
+},
+"515": {
+"state": "proved",
+"tags": "analysis"
+},
+"516": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"517": {
+"state": "open",
+"tags": "analysis"
+},
+"518": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"519": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"52": {
+"state": "open (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"520": {
+"state": "open (Lean)",
+"tags": "number theory, probability"
+},
+"521": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials, probability"
+},
+"522": {
+"state": "open (Lean)",
+"tags": "analysis, polynomials, probability"
+},
+"523": {
+"state": "proved",
+"tags": "analysis, probability, polynomials"
+},
+"524": {
+"state": "open (Lean)",
+"tags": "analysis, probability, polynomials"
+},
+"525": {
+"state": "proved (Lean)",
+"tags": "analysis, probability, polynomials"
+},
+"526": {
+"state": "solved",
+"tags": "probability, geometry"
+},
+"527": {
+"state": "proved",
+"tags": "analysis, probability"
+},
+"528": {
+"state": "open",
+"tags": "geometry"
+},
+"529": {
+"state": "open",
+"tags": "geometry, probability"
+},
+"53": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"530": {
+"state": "open",
+"tags": "number theory, sidon sets"
+},
+"531": {
+"state": "open",
+"tags": "number theory, ramsey theory"
+},
+"532": {
+"state": "proved (Lean)",
+"tags": "number theory, ramsey theory"
+},
+"533": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"534": {
+"state": "solved (Lean)",
+"tags": "number theory, intersecting family"
+},
+"535": {
+"state": "open",
+"tags": "number theory"
+},
+"536": {
+"state": "open",
+"tags": "number theory"
+},
+"537": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"538": {
+"state": "open",
+"tags": "number theory"
+},
+"539": {
+"state": "open",
+"tags": "number theory, additive combinatorics"
+},
+"54": {
+"state": "solved",
+"tags": "number theory, ramsey theory"
+},
+"540": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"541": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"542": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"543": {
+"state": "disproved",
+"tags": "number theory, group theory"
+},
+"544": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"545": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"546": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"547": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"548": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"549": {
+"state": "disproved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"55": {
+"state": "solved",
+"tags": "number theory, ramsey theory"
+},
+"550": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"551": {
+"state": "decidable",
+"tags": "graph theory, ramsey theory"
+},
+"552": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"553": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"554": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"555": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"556": {
+"state": "decidable",
+"tags": "graph theory, ramsey theory"
+},
+"557": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"558": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"559": {
+"state": "disproved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"56": {
+"state": "disproved (Lean)",
+"tags": "number theory, intersecting family"
+},
+"560": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"561": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"562": {
+"state": "open",
+"tags": "graph theory, ramsey theory, hypergraphs"
+},
+"563": {
+"state": "open",
+"tags": "graph theory, ramsey theory, hypergraphs"
+},
+"564": {
+"state": "open",
+"tags": "graph theory, ramsey theory, hypergraphs"
+},
+"565": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"566": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"567": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"568": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"569": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"57": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"570": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"571": {
+"state": "proved (Lean)",
+"tags": "graph theory, turan number"
+},
+"572": {
+"state": "open",
+"tags": "graph theory, turan number, cycles"
+},
+"573": {
+"state": "open (Lean)",
+"tags": "graph theory, turan number"
+},
+"574": {
+"state": "disproved",
+"tags": "graph theory, turan number"
+},
+"575": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"576": {
+"state": "open",
+"tags": "graph theory, turan number"
+},
+"577": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"578": {
+"state": "proved",
+"tags": "graph theory"
+},
+"579": {
+"state": "open",
+"tags": "graph theory, turan number"
+},
+"58": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"580": {
+"state": "decidable",
+"tags": "graph theory"
+},
+"581": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"582": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"583": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"584": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"585": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"586": {
+"state": "disproved (Lean)",
+"tags": "number theory, covering systems"
+},
+"587": {
+"state": "solved",
+"tags": "number theory"
+},
+"588": {
+"state": "open (Lean)",
+"tags": "geometry"
+},
+"589": {
+"state": "open",
+"tags": "geometry"
+},
+"59": {
+"state": "disproved (Lean)",
+"tags": "graph theory, turan number"
+},
+"590": {
+"state": "proved (Lean)",
+"tags": "set theory, ramsey theory"
+},
+"591": {
+"state": "proved",
+"tags": "set theory, ramsey theory"
+},
+"592": {
+"state": "open",
+"tags": "set theory, ramsey theory"
+},
+"593": {
+"state": "open (Lean)",
+"tags": "set theory, graph theory, hypergraphs, chromatic number"
+},
+"594": {
+"state": "proved (Lean)",
+"tags": "graph theory, set theory"
+},
+"595": {
+"state": "not disprovable",
+"tags": "graph theory, set theory"
+},
+"596": {
+"state": "open",
+"tags": "graph theory, ramsey theory, set theory"
+},
+"597": {
+"state": "open",
+"tags": "graph theory, ramsey theory, set theory"
+},
+"598": {
+"state": "open",
+"tags": "set theory, ramsey theory"
+},
+"599": {
+"state": "proved",
+"tags": "graph theory, set theory"
+},
+"6": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"60": {
+"state": "open (Lean)",
+"tags": "graph theory, cycles"
+},
+"600": {
+"state": "open",
+"tags": "graph theory"
+},
+"601": {
+"state": "not provable",
+"tags": "graph theory, set theory"
+},
+"602": {
+"state": "open",
+"tags": "combinatorics, set theory"
+},
+"603": {
+"state": "solved",
+"tags": "combinatorics, set theory"
+},
+"604": {
+"state": "open (Lean)",
+"tags": "geometry, distances"
+},
+"605": {
+"state": "proved",
+"tags": "geometry, distances"
+},
+"606": {
+"state": "solved",
+"tags": "geometry"
+},
+"607": {
+"state": "proved",
+"tags": "geometry"
+},
+"608": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"609": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"61": {
+"state": "open",
+"tags": "graph theory"
+},
+"610": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"611": {
+"state": "open",
+"tags": "graph theory"
+},
+"612": {
+"state": "open",
+"tags": "graph theory"
+},
+"613": {
+"state": "disproved (Lean)",
+"tags": "graph theory, ramsey"
+},
+"614": {
+"state": "open",
+"tags": "graph theory"
+},
+"615": {
+"state": "disproved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"616": {
+"state": "open",
+"tags": "graph theory"
+},
+"617": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"618": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"619": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"62": {
+"state": "open",
+"tags": "graph theory"
+},
+"620": {
+"state": "open (Lean)",
+"tags": "graph theory"
+},
+"621": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"622": {
+"state": "proved",
+"tags": "graph theory"
+},
+"623": {
+"state": "independent",
+"tags": "set theory"
+},
+"624": {
+"state": "open (Lean)",
+"tags": "combinatorics"
+},
+"625": {
+"state": "solved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"626": {
+"state": "open",
+"tags": "graph theory, chromatic number, cycles"
+},
+"627": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"628": {
+"state": "falsifiable",
+"tags": "graph theory, chromatic number"
+},
+"629": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"63": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"630": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"631": {
+"state": "proved",
+"tags": "graph theory, chromatic number"
+},
+"632": {
+"state": "disproved",
+"tags": "graph theory, chromatic number"
+},
+"633": {
+"state": "solved",
+"tags": "geometry"
+},
+"634": {
+"state": "open",
+"tags": "geometry"
+},
+"635": {
+"state": "open",
+"tags": "number theory"
+},
+"636": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"637": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"638": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"639": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"64": {
+"state": "falsifiable",
+"tags": "graph theory, cycles"
+},
+"640": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"641": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"642": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"643": {
+"state": "open (Lean)",
+"tags": "graph theory, hypergraphs"
+},
+"644": {
+"state": "open",
+"tags": "combinatorics"
+},
+"645": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics, ramsey theory, arithmetic progressions"
+},
+"646": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"647": {
+"state": "verifiable",
+"tags": "number theory"
+},
+"648": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"649": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"65": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"650": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"651": {
+"state": "disproved (Lean)",
+"tags": "geometry, convex"
+},
+"652": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"653": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"654": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"655": {
+"state": "open (Lean)",
+"tags": "geometry, distances"
+},
+"656": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"657": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"658": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"659": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"66": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"660": {
+"state": "open",
+"tags": "geometry, distances, convex"
+},
+"661": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"662": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"663": {
+"state": "open",
+"tags": "number theory"
+},
+"664": {
+"state": "disproved (Lean)",
+"tags": "combinatorics"
+},
+"665": {
+"state": "open",
+"tags": "combinatorics"
+},
+"666": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"667": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"668": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"669": {
+"state": "open",
+"tags": "geometry"
+},
+"67": {
+"state": "proved",
+"tags": "discrepancy"
+},
+"670": {
+"state": "open (Lean)",
+"tags": "geometry, distances"
+},
+"671": {
+"state": "open",
+"tags": "analysis"
+},
+"672": {
+"state": "verifiable",
+"tags": "number theory"
+},
+"673": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"674": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"675": {
+"state": "open",
+"tags": "number theory"
+},
+"676": {
+"state": "open",
+"tags": "number theory"
+},
+"677": {
+"state": "falsifiable",
+"tags": "number theory"
+},
+"678": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"679": {
+"state": "open",
+"tags": "number theory"
+},
+"68": {
+"state": "open",
+"tags": "number theory, irrationality"
+},
+"680": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"681": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"682": {
+"state": "proved (Lean)",
+"tags": "number theory, primes"
+},
+"683": {
+"state": "open",
+"tags": "number theory, primes, binomial coefficients"
+},
+"684": {
+"state": "open",
+"tags": "number theory, primes, binomial coefficients"
+},
+"685": {
+"state": "open",
+"tags": "number theory, primes, binomial coefficients"
+},
+"686": {
+"state": "open",
+"tags": "number theory"
+},
+"687": {
+"state": "open",
+"tags": "number theory"
+},
+"688": {
+"state": "open",
+"tags": "number theory"
+},
+"689": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"69": {
+"state": "proved",
+"tags": "number theory, irrationality"
+},
+"690": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"691": {
+"state": "open",
+"tags": "number theory"
+},
+"692": {
+"state": "disproved (Lean)",
+"tags": "number theory, divisors"
+},
+"693": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"694": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"695": {
+"state": "open",
+"tags": "number theory"
+},
+"696": {
+"state": "solved (Lean)",
+"tags": "number theory, divisors"
+},
+"697": {
+"state": "proved",
+"tags": "number theory, divisors"
+},
+"698": {
+"state": "proved (Lean)",
+"tags": "number theory, binomial coefficients"
+},
+"699": {
+"state": "falsifiable",
+"tags": "number theory, binomial coefficients"
+},
+"7": {
+"state": "verifiable",
+"tags": "number theory, covering systems"
+},
+"70": {
+"state": "open",
+"tags": "graph theory, ramsey theory, set theory"
+},
+"700": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"701": {
+"state": "falsifiable (Lean)",
+"tags": "combinatorics, intersecting family"
+},
+"702": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"703": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"704": {
+"state": "open",
+"tags": "graph theory, geometry, chromatic number"
+},
+"705": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"706": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"707": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics, sidon sets"
+},
+"708": {
+"state": "open",
+"tags": "number theory"
+},
+"709": {
+"state": "open",
+"tags": "number theory"
+},
+"71": {
+"state": "proved (Lean)",
+"tags": "graph theory, cycles"
+},
+"710": {
+"state": "open",
+"tags": "number theory"
+},
+"711": {
+"state": "open",
+"tags": "number theory"
+},
+"712": {
+"state": "open",
+"tags": "graph theory, turan number, hypergraphs"
+},
+"713": {
+"state": "open",
+"tags": "graph theory, turan number"
+},
+"714": {
+"state": "open",
+"tags": "graph theory, turan number"
+},
+"715": {
+"state": "proved",
+"tags": "graph theory"
+},
+"716": {
+"state": "proved (Lean)",
+"tags": "graph theory, hypergraphs"
+},
+"717": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"718": {
+"state": "proved",
+"tags": "graph theory"
+},
+"719": {
+"state": "open",
+"tags": "graph theory, hypergraphs"
+},
+"72": {
+"state": "proved (Lean)",
+"tags": "graph theory, cycles"
+},
+"720": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"721": {
+"state": "solved",
+"tags": "number theory, additive combinatorics, ramsey theory"
+},
+"722": {
+"state": "proved",
+"tags": "combinatorics"
+},
+"723": {
+"state": "falsifiable",
+"tags": "combinatorics"
+},
+"724": {
+"state": "open",
+"tags": "combinatorics"
+},
+"725": {
+"state": "open (Lean)",
+"tags": "combinatorics"
+},
+"726": {
+"state": "open",
+"tags": "number theory"
+},
+"727": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"728": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"729": {
+"state": "proved (Lean)",
+"tags": "number theory, factorials"
+},
+"73": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"730": {
+"state": "solved (Lean)",
+"tags": "number theory, binomial coefficients, base representations"
+},
+"731": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"732": {
+"state": "proved",
+"tags": "combinatorics"
+},
+"733": {
+"state": "proved (Lean)",
+"tags": "combinatorics, geometry"
+},
+"734": {
+"state": "open",
+"tags": "combinatorics"
+},
+"735": {
+"state": "solved (Lean)",
+"tags": "geometry"
+},
+"736": {
+"state": "not provable",
+"tags": "graph theory, chromatic number"
+},
+"737": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"738": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"739": {
+"state": "not provable",
+"tags": "graph theory, chromatic number"
+},
+"74": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"740": {
+"state": "not provable (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"741": {
+"state": "solved (Lean)",
+"tags": "additive combinatorics"
+},
+"742": {
+"state": "decidable (Lean)",
+"tags": "graph theory"
+},
+"743": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"744": {
+"state": "disproved",
+"tags": "graph theory, chromatic number"
+},
+"745": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"746": {
+"state": "proved",
+"tags": "graph theory"
+},
+"747": {
+"state": "solved (Lean)",
+"tags": "combinatorics, hypergraphs"
+},
+"748": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"749": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"75": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"750": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"751": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"752": {
+"state": "proved",
+"tags": "graph theory, cycles"
+},
+"753": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"754": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"755": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"756": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"757": {
+"state": "open",
+"tags": "geometry, distances, sidon sets"
+},
+"758": {
+"state": "solved",
+"tags": "graph theory, chromatic number"
+},
+"759": {
+"state": "solved",
+"tags": "graph theory, chromatic number"
+},
+"76": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"760": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"761": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"762": {
+"state": "disproved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"763": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"764": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"765": {
+"state": "solved (Lean)",
+"tags": "graph theory, turan number"
+},
+"766": {
+"state": "open",
+"tags": "graph theory, turan number"
+},
+"767": {
+"state": "proved (Lean)",
+"tags": "graph theory, turan number"
+},
+"768": {
+"state": "open",
+"tags": "number theory"
+},
+"769": {
+"state": "open (Lean)",
+"tags": "number theory, geometry"
+},
+"77": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"770": {
+"state": "open",
+"tags": "number theory"
+},
+"771": {
+"state": "proved",
+"tags": "number theory"
+},
+"772": {
+"state": "proved (Lean)",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"773": {
+"state": "open",
+"tags": "number theory, sidon sets, squares"
+},
+"774": {
+"state": "open",
+"tags": "number theory"
+},
+"775": {
+"state": "disproved (Lean)",
+"tags": "graph theory, hypergraphs"
+},
+"776": {
+"state": "open",
+"tags": "combinatorics"
+},
+"777": {
+"state": "solved (Lean)",
+"tags": "graph theory, combinatorics"
+},
+"778": {
+"state": "open",
+"tags": "graph theory"
+},
+"779": {
+"state": "falsifiable",
+"tags": "number theory, primes"
+},
+"78": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"780": {
+"state": "proved (Lean)",
+"tags": "combinatorics, hypergraphs, chromatic number"
+},
+"781": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics"
+},
+"782": {
+"state": "open",
+"tags": "number theory"
+},
+"783": {
+"state": "solved",
+"tags": "number theory"
+},
+"784": {
+"state": "solved",
+"tags": "number theory"
+},
+"785": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"786": {
+"state": "open",
+"tags": "number theory"
+},
+"787": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"788": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"789": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"79": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"790": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"791": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"792": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"793": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"794": {
+"state": "disproved (Lean)",
+"tags": "graph theory, hypergraphs, turan number"
+},
+"795": {
+"state": "proved",
+"tags": "number theory"
+},
+"796": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"797": {
+"state": "proved",
+"tags": "graph theory, chromatic number"
+},
+"798": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"799": {
+"state": "proved",
+"tags": "graph theory, chromatic number"
+},
+"8": {
+"state": "disproved (Lean)",
+"tags": "number theory, covering systems"
+},
+"80": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"800": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"801": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"802": {
+"state": "open",
+"tags": "graph theory"
+},
+"803": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"804": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"805": {
+"state": "open",
+"tags": "graph theory"
+},
+"806": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"807": {
+"state": "disproved",
+"tags": "graph theory"
+},
+"808": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics, graph theory"
+},
+"809": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"81": {
+"state": "proved",
+"tags": "graph theory"
+},
+"810": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"811": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"812": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"813": {
+"state": "open",
+"tags": "graph theory"
+},
+"814": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"815": {
+"state": "disproved",
+"tags": "graph theory"
+},
+"816": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"817": {
+"state": "open (Lean)",
+"tags": "additive combinatorics"
+},
+"818": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"819": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"82": {
+"state": "open",
+"tags": "graph theory"
+},
+"820": {
+"state": "open",
+"tags": "number theory"
+},
+"821": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"822": {
+"state": "proved",
+"tags": "number theory"
+},
+"823": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"824": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"825": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors, unit fractions"
+},
+"826": {
+"state": "open",
+"tags": "number theory"
+},
+"827": {
+"state": "open",
+"tags": "geometry"
+},
+"828": {
+"state": "open",
+"tags": "number theory"
+},
+"829": {
+"state": "open",
+"tags": "number theory"
+},
+"83": {
+"state": "proved (Lean)",
+"tags": "combinatorics"
+},
+"830": {
+"state": "open",
+"tags": "number theory"
+},
+"831": {
+"state": "open",
+"tags": "geometry"
+},
+"832": {
+"state": "disproved",
+"tags": "graph theory, hypergraphs, chromatic number"
+},
+"833": {
+"state": "proved (Lean)",
+"tags": "graph theory, hypergraphs, chromatic number"
+},
+"834": {
+"state": "solved",
+"tags": "graph theory, hypergraphs"
+},
+"835": {
+"state": "verifiable",
+"tags": "graph theory, hypergraphs"
+},
+"836": {
+"state": "open (Lean)",
+"tags": "graph theory, hypergraphs, chromatic number"
+},
+"837": {
+"state": "open",
+"tags": "graph theory, hypergraphs"
+},
+"838": {
+"state": "open",
+"tags": "geometry, convex"
+},
+"839": {
+"state": "open",
+"tags": "number theory"
+},
+"84": {
+"state": "open",
+"tags": "graph theory, cycles"
+},
+"840": {
+"state": "open",
+"tags": "additive combinatorics, sidon sets"
+},
+"841": {
+"state": "solved (Lean)",
+"tags": "number theory"
+},
+"842": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"843": {
+"state": "proved",
+"tags": "number theory"
+},
+"844": {
+"state": "proved (Lean)",
+"tags": "number theory, intersecting family"
+},
+"845": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"846": {
+"state": "disproved (Lean)",
+"tags": "geometry"
+},
+"847": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics"
+},
+"848": {
+"state": "decidable",
+"tags": "number theory"
+},
+"849": {
+"state": "open",
+"tags": "number theory, binomial coefficients"
+},
+"85": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"850": {
+"state": "verifiable",
+"tags": "number theory, primes"
+},
+"851": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"852": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"853": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"854": {
+"state": "open",
+"tags": "number theory"
+},
+"855": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"856": {
+"state": "open",
+"tags": "number theory"
+},
+"857": {
+"state": "proved",
+"tags": "combinatorics"
+},
+"858": {
+"state": "solved (Lean)",
+"tags": "number theory, primitive sets"
+},
+"859": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"86": {
+"state": "open",
+"tags": "graph theory"
+},
+"860": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"861": {
+"state": "solved",
+"tags": "number theory, sidon sets"
+},
+"862": {
+"state": "solved (Lean)",
+"tags": "number theory, sidon sets"
+},
+"863": {
+"state": "proved",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"864": {
+"state": "open",
+"tags": "number theory, sidon sets, additive combinatorics"
+},
+"865": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics"
+},
+"866": {
+"state": "open",
+"tags": "number theory, additive combinatorics"
+},
+"867": {
+"state": "disproved (Lean)",
+"tags": "additive combinatorics"
+},
+"868": {
+"state": "solved (Lean)",
+"tags": "number theory, additive basis"
+},
+"869": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive basis"
+},
+"87": {
+"state": "open",
+"tags": "graph theory, ramsey theory"
+},
+"870": {
+"state": "open",
+"tags": "number theory, additive basis"
+},
+"871": {
+"state": "disproved (Lean)",
+"tags": "number theory, additive basis"
+},
+"872": {
+"state": "open (Lean)",
+"tags": "number theory, primitive sets"
+},
+"873": {
+"state": "open",
+"tags": "number theory"
+},
+"874": {
+"state": "proved",
+"tags": "number theory, additive combinatorics"
+},
+"875": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"876": {
+"state": "open",
+"tags": "additive combinatorics"
+},
+"877": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"878": {
+"state": "open",
+"tags": "number theory"
+},
+"879": {
+"state": "open",
+"tags": "number theory"
+},
+"88": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"880": {
+"state": "proved",
+"tags": "number theory, additive basis"
+},
+"881": {
+"state": "open (Lean)",
+"tags": "number theory, additive basis"
+},
+"882": {
+"state": "solved (Lean)",
+"tags": "number theory, primitive sets"
+},
+"883": {
+"state": "open",
+"tags": "number theory, graph theory"
+},
+"884": {
+"state": "disproved (Lean)",
+"tags": "number theory, divisors"
+},
+"885": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"886": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"887": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"888": {
+"state": "solved (Lean)",
+"tags": "number theory, squares"
+},
+"889": {
+"state": "open",
+"tags": "number theory"
+},
+"89": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"890": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"891": {
+"state": "open",
+"tags": "number theory"
+},
+"892": {
+"state": "open",
+"tags": "number theory, primitive sets"
+},
+"893": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"894": {
+"state": "proved (Lean)",
+"tags": "number theory, ramsey theory"
+},
+"895": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics, graph theory"
+},
+"896": {
+"state": "solved",
+"tags": "number theory"
+},
+"897": {
+"state": "disproved (Lean)",
+"tags": "number theory"
+},
+"898": {
+"state": "proved (Lean)",
+"tags": "geometry"
+},
+"899": {
+"state": "proved (Lean)",
+"tags": "additive combinatorics"
+},
+"9": {
+"state": "open",
+"tags": "number theory, additive basis, primes"
+},
+"90": {
+"state": "disproved (Lean)",
+"tags": "geometry, distances"
+},
+"900": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"901": {
+"state": "open",
+"tags": "combinatorics, hypergraphs"
+},
+"902": {
+"state": "open",
+"tags": "graph theory"
+},
+"903": {
+"state": "proved",
+"tags": "combinatorics"
+},
+"904": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"905": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"906": {
+"state": "open",
+"tags": "analysis, iterated functions"
+},
+"907": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"908": {
+"state": "proved",
+"tags": "analysis"
+},
+"909": {
+"state": "proved",
+"tags": "analysis, topology"
+},
+"91": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"910": {
+"state": "disproved",
+"tags": "topology"
+},
+"911": {
+"state": "open (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"912": {
+"state": "open",
+"tags": "number theory, factorials"
+},
+"913": {
+"state": "open",
+"tags": "number theory"
+},
+"914": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"915": {
+"state": "solved (Lean)",
+"tags": "graph theory"
+},
+"916": {
+"state": "proved (Lean)",
+"tags": "graph theory, cycles"
+},
+"917": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"918": {
+"state": "not disprovable",
+"tags": "graph theory, chromatic number"
+},
+"919": {
+"state": "open",
+"tags": "graph theory, chromatic number"
+},
+"92": {
+"state": "disproved",
+"tags": "geometry, distances"
+},
+"920": {
+"state": "solved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"921": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number, cycles"
+},
+"922": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"923": {
+"state": "proved (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"924": {
+"state": "proved",
+"tags": "graph theory, ramsey theory"
+},
+"925": {
+"state": "disproved",
+"tags": "graph theory, ramsey theory"
+},
+"926": {
+"state": "proved (Lean)",
+"tags": "graph theory"
+},
+"927": {
+"state": "disproved (Lean)",
+"tags": "graph theory"
+},
+"928": {
+"state": "open",
+"tags": "number theory"
+},
+"929": {
+"state": "open",
+"tags": "number theory"
+},
+"93": {
+"state": "proved (Lean)",
+"tags": "geometry, convex, distances"
+},
+"930": {
+"state": "open",
+"tags": "number theory"
+},
+"931": {
+"state": "open",
+"tags": "number theory"
+},
+"932": {
+"state": "open",
+"tags": "number theory"
+},
+"933": {
+"state": "open",
+"tags": "number theory"
+},
+"934": {
+"state": "open",
+"tags": "graph theory"
+},
+"935": {
+"state": "open (Lean)",
+"tags": "number theory, powerful"
+},
+"936": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"937": {
+"state": "proved (Lean)",
+"tags": "number theory, powerful"
+},
+"938": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"939": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"94": {
+"state": "proved (Lean)",
+"tags": "geometry, convex, distances"
+},
+"940": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"941": {
+"state": "proved",
+"tags": "number theory, powerful"
+},
+"942": {
+"state": "open",
+"tags": "number theory, powerful"
+},
+"943": {
+"state": "open (Lean)",
+"tags": "number theory, powerful"
+},
+"944": {
+"state": "open (Lean)",
+"tags": "graph theory, chromatic number"
+},
+"945": {
+"state": "open",
+"tags": "number theory, divisors"
+},
+"946": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"947": {
+"state": "proved (Lean)",
+"tags": "number theory, covering systems"
+},
+"948": {
+"state": "solved (Lean)",
+"tags": "number theory, ramsey theory"
+},
+"949": {
+"state": "open",
+"tags": "ramsey theory"
+},
+"95": {
+"state": "proved (Lean)",
+"tags": "geometry, convex, distances"
+},
+"950": {
+"state": "open",
+"tags": "number theory, primes"
+},
+"951": {
+"state": "open",
+"tags": "number theory"
+},
+"952": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"953": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"954": {
+"state": "open",
+"tags": "number theory"
+},
+"955": {
+"state": "open",
+"tags": "number theory"
+},
+"956": {
+"state": "open",
+"tags": "geometry, distances, convex"
+},
+"957": {
+"state": "proved (Lean)",
+"tags": "geometry, distances"
+},
+"958": {
+"state": "disproved (Lean)",
+"tags": "distances, geometry"
+},
+"959": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"96": {
+"state": "disproved",
+"tags": "geometry, distances, convex"
+},
+"960": {
+"state": "disproved",
+"tags": "geometry"
+},
+"961": {
+"state": "open",
+"tags": "number theory"
+},
+"962": {
+"state": "open",
+"tags": "number theory"
+},
+"963": {
+"state": "open",
+"tags": "number theory"
+},
+"964": {
+"state": "proved (Lean)",
+"tags": "number theory, divisors"
+},
+"965": {
+"state": "disproved (Lean)",
+"tags": "ramsey theory"
+},
+"966": {
+"state": "proved (Lean)",
+"tags": "number theory, additive combinatorics, ramsey theory"
+},
+"967": {
+"state": "disproved (Lean)",
+"tags": "number theory, analysis"
+},
+"968": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"969": {
+"state": "open",
+"tags": "number theory"
+},
+"97": {
+"state": "disproved",
+"tags": "geometry, distances, convex"
+},
+"970": {
+"state": "open (Lean)",
+"tags": "number theory"
+},
+"971": {
+"state": "open",
+"tags": "number theory"
+},
+"972": {
+"state": "open",
+"tags": "number theory"
+},
+"973": {
+"state": "open (Lean)",
+"tags": "analysis"
+},
+"974": {
+"state": "proved (Lean)",
+"tags": "analysis"
+},
+"975": {
+"state": "open",
+"tags": "number theory, divisors, polynomials"
+},
+"976": {
+"state": "open",
+"tags": "number theory"
+},
+"977": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"978": {
+"state": "open",
+"tags": "number theory"
+},
+"979": {
+"state": "open",
+"tags": "number theory"
+},
+"98": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"980": {
+"state": "proved",
+"tags": "number theory"
+},
+"981": {
+"state": "proved (Lean)",
+"tags": "number theory"
+},
+"982": {
+"state": "falsifiable",
+"tags": "geometry, convex, distances"
+},
+"983": {
+"state": "open",
+"tags": "number theory"
+},
+"984": {
+"state": "proved",
+"tags": "arithmetic progressions, additive combinatorics"
+},
+"985": {
+"state": "proved",
+"tags": "number theory"
+},
+"986": {
+"state": "proved (Lean)",
+"tags": "graph theory, ramsey theory"
+},
+"987": {
+"state": "proved (Lean)",
+"tags": "analysis, discrepancy"
+},
+"988": {
+"state": "solved",
+"tags": "discrepancy"
+},
+"989": {
+"state": "solved (Lean)",
+"tags": "discrepancy"
+},
+"99": {
+"state": "open",
+"tags": "geometry, distances"
+},
+"990": {
+"state": "disproved (Lean)",
+"tags": "analysis"
+},
+"991": {
+"state": "proved",
+"tags": "discrepancy"
+},
+"992": {
+"state": "disproved",
+"tags": "discrepancy"
+},
+"993": {
+"state": "falsifiable",
+"tags": "graph theory"
+},
+"994": {
+"state": "disproved (Lean)",
+"tags": "analysis, discrepancy"
+},
+"995": {
+"state": "open (Lean)",
+"tags": "analysis, discrepancy"
+},
+"996": {
+"state": "open",
+"tags": "analysis"
+},
+"997": {
+"state": "proved (Lean)",
+"tags": "analysis, discrepancy, primes"
+},
+"998": {
+"state": "proved",
+"tags": "analysis, diophantine approximation"
+},
+"999": {
+"state": "proved",
+"tags": "number theory, diophantine approximation"
+}
+},
+"plby": [
+"2",
+"6",
+"8",
+"13",
+"16",
+"21",
+"22",
+"24",
+"26",
+"27",
+"29",
+"31",
+"34",
+"35",
+"37",
+"38",
+"42",
+"43",
+"45",
+"46",
+"47",
+"48",
+"49",
+"53",
+"54",
+"55",
+"56",
+"57",
+"58",
+"59",
+"63",
+"71",
+"72",
+"79",
+"83",
+"88",
+"92",
+"93",
+"94",
+"95",
+"105",
+"106",
+"109",
+"110",
+"113",
+"115",
+"116",
+"119",
+"121",
+"123",
+"124",
+"125",
+"127",
+"133",
+"134",
+"135",
+"136",
+"139",
+"140",
+"144",
+"146",
+"147",
+"150",
+"152",
+"154",
+"163",
+"164",
+"166",
+"171",
+"175",
+"178",
+"179",
+"180",
+"182",
+"183",
+"185",
+"186",
+"189",
+"190",
+"191",
+"194",
+"198",
+"199",
+"202",
+"204",
+"205",
+"206",
+"209",
+"210",
+"211",
+"214",
+"215",
+"219",
+"220",
+"221",
+"223",
+"224",
+"225",
+"226",
+"227",
+"228",
+"229",
+"230",
+"231",
+"235",
+"237",
+"239",
+"245",
+"246",
+"248",
+"250",
+"253",
+"255",
+"258",
+"259",
+"260",
+"262",
+"264",
+"266",
+"267",
+"268",
+"270",
+"275",
+"277",
+"280",
+"281",
+"283",
+"284",
+"285",
+"286",
+"290",
+"291",
+"292",
+"294",
+"296",
+"297",
+"298",
+"299",
+"300",
+"303",
+"305",
+"308",
+"309",
+"310",
+"314",
+"315",
+"316",
+"318",
+"320",
+"321",
+"327",
+"328",
+"330",
+"331",
+"333",
+"336",
+"337",
+"339",
+"341",
+"343",
+"344",
+"346",
+"347",
+"350",
+"351",
+"353",
+"355",
+"356",
+"358",
+"362",
+"363",
+"367",
+"368",
+"369",
+"370",
+"372",
+"378",
+"379",
+"384",
+"387",
+"391",
+"392",
+"394",
+"395",
+"397",
+"399",
+"401",
+"402",
+"403",
+"405",
+"407",
+"418",
+"419",
+"424",
+"426",
+"427",
+"429",
+"433",
+"434",
+"435",
+"437",
+"438",
+"439",
+"440",
+"441",
+"442",
+"443",
+"444",
+"446",
+"447",
+"448",
+"449",
+"453",
+"457",
+"459",
+"464",
+"465",
+"466",
+"469",
+"471",
+"473",
+"476",
+"480",
+"481",
+"482",
+"484",
+"485",
+"486",
+"487",
+"489",
+"490",
+"492",
+"493",
+"494",
+"496",
+"497",
+"498",
+"499",
+"501",
+"502",
+"505",
+"506",
+"511",
+"512",
+"515",
+"516",
+"518",
+"519",
+"520",
+"523",
+"525",
+"526",
+"527",
+"532",
+"533",
+"534",
+"537",
+"538",
+"540",
+"541",
+"542",
+"543",
+"546",
+"549",
+"550",
+"553",
+"559",
+"565",
+"570",
+"574",
+"578",
+"581",
+"582",
+"586",
+"587",
+"590",
+"593",
+"594",
+"603",
+"605",
+"606",
+"607",
+"608",
+"613",
+"615",
+"618",
+"619",
+"621",
+"622",
+"630",
+"631",
+"632",
+"636",
+"637",
+"639",
+"641",
+"645",
+"646",
+"648",
+"649",
+"650",
+"651",
+"652",
+"656",
+"658",
+"659",
+"664",
+"666",
+"671",
+"673",
+"674",
+"678",
+"682",
+"690",
+"692",
+"694",
+"697",
+"698",
+"702",
+"703",
+"705",
+"707",
+"715",
+"716",
+"717",
+"718",
+"720",
+"722",
+"728",
+"729",
+"730",
+"732",
+"733",
+"735",
+"737",
+"741",
+"742",
+"744",
+"746",
+"748",
+"751",
+"752",
+"753",
+"754",
+"755",
+"756",
+"758",
+"759",
+"760",
+"762",
+"763",
+"764",
+"765",
+"767",
+"768",
+"771",
+"772",
+"775",
+"777",
+"780",
+"781",
+"783",
+"784",
+"785",
+"788",
+"793",
+"794",
+"795",
+"796",
+"797",
+"798",
+"799",
+"800",
+"801",
+"803",
+"804",
+"806",
+"807",
+"808",
+"814",
+"815",
+"816",
+"818",
+"823",
+"825",
+"832",
+"833",
+"834",
+"842",
+"843",
+"844",
+"845",
+"846",
+"847",
+"848",
+"851",
+"858",
+"861",
+"862",
+"863",
+"865",
+"866",
+"867",
+"868",
+"869",
+"871",
+"874",
+"877",
+"880",
+"882",
+"884",
+"888",
+"894",
+"895",
+"896",
+"897",
+"898",
+"899",
+"900",
+"903",
+"904",
+"905",
+"906",
+"907",
+"908",
+"909",
+"914",
+"915",
+"916",
+"920",
+"921",
+"922",
+"923",
+"924",
+"925",
+"926",
+"927",
+"937",
+"947",
+"948",
+"957",
+"958",
+"960",
+"964",
+"965",
+"966",
+"967",
+"974",
+"977",
+"980",
+"981",
+"984",
+"986",
+"987",
+"988",
+"990",
+"991",
+"992",
+"994",
+"997",
+"998",
+"999",
+"1000",
+"1001",
+"1002",
+"1005",
+"1006",
+"1007",
+"1008",
+"1009",
+"1012",
+"1014",
+"1015",
+"1018",
+"1019",
+"1021",
+"1022",
+"1023",
+"1024",
+"1025",
+"1026",
+"1027",
+"1028",
+"1031",
+"1034",
+"1036",
+"1037",
+"1038",
+"1042",
+"1043",
+"1044",
+"1046",
+"1047",
+"1048",
+"1050",
+"1051",
+"1056",
+"1058",
+"1064",
+"1067",
+"1069",
+"1071",
+"1076",
+"1077",
+"1078",
+"1079",
+"1080",
+"1081",
+"1089",
+"1090",
+"1092",
+"1095",
+"1096",
+"1098",
+"1099",
+"1100",
+"1102",
+"1105",
+"1112",
+"1114",
+"1115",
+"1116",
+"1118",
+"1119",
+"1121",
+"1124",
+"1125",
+"1126",
+"1127",
+"1128",
+"1129",
+"1130",
+"1134",
+"1136",
+"1138",
+"1140",
+"1141",
+"1147",
+"1148",
+"1149",
+"1153",
+"1161",
+"1165",
+"1177",
+"1179",
+"1180",
+"1185",
+"1187",
+"1188",
+"1190",
+"1193",
+"1195",
+"1196",
+"1197",
+"1198",
+"1202",
+"1205",
+"1211",
+"1213",
+"1214",
+"1215",
+"1216",
+"1217"
+],
+"upstream": {
+"1005": [
+6427
+],
+"1006": [
+6279,
+6280
+],
+"1011": [
+1069
+],
+"1012": [
+1070,
+5863,
+10994,
+10892
+],
+"1015": [
+10889,
+10888
+],
+"1016": [
+1073
+],
+"1018": [
+1075,
+10678
+],
+"1019": [
+10679
+],
+"1020": [
+10639
+],
+"1024": [
+6283,
+6284
+],
+"1030": [
+6534
+],
+"1031": [
+6232,
+6233
+],
+"1032": [
+11381
+],
+"1033": [
+10899
+],
+"1039": [
+1088
+],
+"1040": [
+1089
+],
+"1041": [
+6576
+],
+"1044": [
+11186
+],
+"1045": [
+1092,
+11473
+],
+"1049": [
+6527
+],
+"1052": [
+10742
+],
+"1055": [
+11225,
+11224
+],
+"106": [
+337,
+6134
+],
+"1073": [
+10801
+],
+"1074": [
+7449
+],
+"1075": [
+11055
+],
+"1078": [
+6230,
+6231
+],
+"108": [
+11716
+],
+"1083": [
+6905
+],
+"1086": [
+10387
+],
+"1088": [
+10674,
+10672,
+10546
+],
+"1091": [
+1290,
+5870
+],
+"1097": [
+10610,
+10601
+],
+"1101": [
+6734
+],
+"1103": [
+1300
+],
+"1111": [
+1964
+],
+"1112": [
+1965,
+4636
+],
+"1119": [
+6136,
+7543
+],
+"112": [
+10677
+],
+"1120": [
+1968
+],
+"1122": [
+7594
+],
+"1124": [
+6271,
+6272
+],
+"1126": [
+10846
+],
+"1127": [
+11402,
+10142,
+10141
+],
+"1132": [
+1971,
+11087
+],
+"1134": [
+6536
+],
+"114": [
+10573
+],
+"1142": [
+10919
+],
+"1143": [
+1976
+],
+"1144": [
+11148,
+10716
+],
+"1151": [
+1981,
+3978
+],
+"1153": [
+1983
+],
+"1154": [
+10915
+],
+"1155": [
+11479,
+11477
+],
+"1160": [
+1987
+],
+"1162": [
+1990
+],
+"1163": [
+11026
+],
+"1164": [],
+"117": [
+10680,
+10603
+],
+"1170": [
+1994,
+4215
+],
+"1177": [
+7569
+],
+"1188": [
+4808
+],
+"1191": [
+7640
+],
+"1193": [
+10781
+],
+"1198": [
+7593
+],
+"1200": [
+3819
+],
+"1207": [
+6920
+],
+"1215": [
+6269,
+6270
+],
+"1216": [
+6267,
+6268
+],
+"1218": [
+11617
+],
+"122": [
+362,
+6654,
+10974
+],
+"123": [
+6732,
+7427
+],
+"128": [
+11232,
+11084
+],
+"129": [
+368,
+6655
+],
+"130": [
+4800
+],
+"131": [
+10459
+],
+"132": [
+10676
+],
+"135": [
+6657
+],
+"137": [
+11187,
+11182,
+10476,
+10401
+],
+"140": [
+6660
+],
+"142": [
+11042,
+10614,
+10565,
+10467
+],
+"143": [
+10545,
+11718,
+8183,
+10577
+],
+"144": [
+10728
+],
+"145": [
+11046
+],
+"146": [
+4707
+],
+"148": [
+7522
+],
+"15": [
+10930
+],
+"160": [
+6694
+],
+"161": [
+11060
+],
+"165": [
+398
+],
+"169": [
+400
+],
+"174": [
+7517,
+10580
+],
+"176": [
+405,
+4693,
+6758,
+10732
+],
+"177": [
+406,
+6756
+],
+"179": [
+6299,
+6300
+],
+"18": [
+10569
+],
+"182": [
+6295,
+6296
+],
+"184": [
+7519
+],
+"188": [
+7111,
+7112
+],
+"19": [
+2127,
+7641,
+11582
+],
+"190": [
+6187,
+6188
+],
+"1944": [
+10739
+],
+"201": [
+10989
+],
+"207": [
+6768
+],
+"208": [
+11128
+],
+"21": [
+11712,
+11711
+],
+"212": [
+11707,
+11355,
+10812,
+10393
+],
+"216": [
+11717
+],
+"222": [
+428
+],
+"223": [
+429,
+11088,
+11072,
+10841
+],
+"227": [
+10883
+],
+"23": [
+5348,
+5349,
+6873
+],
+"239": [
+5125,
+11723
+],
+"242": [
+11430,
+10339
+],
+"243": [
+6523,
+7290
+],
+"249": [
+6577,
+6579
+],
+"252": [
+5334
+],
+"254": [
+4801
+],
+"255": [
+6148,
+6149
+],
+"256": [
+11018,
+10733
+],
+"257": [
+6528,
+10721
+],
+"262": [
+6152,
+6153
+],
+"263": [
+4677,
+10724,
+10723
+],
+"265": [
+461,
+6839,
+11017
+],
+"267": [
+4802,
+11146,
+11041
+],
+"269": [
+6522,
+6539,
+6706
+],
+"271": [
+463,
+6841
+],
+"276": [
+10958
+],
+"279": [
+4674
+],
+"289": [
+6708
+],
+"291": [
+11138,
+10453
+],
+"292": [
+7059
+],
+"293": [
+476,
+11030
+],
+"294": [
+10460
+],
+"3": [
+11068
+],
+"30": [
+11057
+],
+"301": [
+11078
+],
+"304": [
+9440,
+4870,
+7522
+],
+"307": [
+4259,
+7676
+],
+"321": [
+4444,
+11074
+],
+"324": [
+11124
+],
+"327": [
+490,
+11080
+],
+"328": [
+6540
+],
+"334": [
+494,
+6865
+],
+"338": [
+7620,
+11090
+],
+"339": [
+498,
+6107
+],
+"343": [
+10731
+],
+"347": [
+10620
+],
+"348": [
+6982,
+7540
+],
+"349": [
+4235,
+4470,
+4476,
+4478,
+4483,
+4485,
+6541,
+7572,
+7591,
+7592
+],
+"354": [
+5286,
+6542
+],
+"356": [
+6173,
+6174,
+6880
+],
+"36": [
+7473
+],
+"360": [
+10059
+],
+"364": [
+4600,
+11188,
+11183,
+10847,
+10799,
+10608,
+10538
+],
+"366": [
+11484,
+11483
+],
+"367": [
+11137
+],
+"37": [
+10516
+],
+"373": [
+11038,
+10993,
+10842,
+10390
+],
+"380": [
+6890,
+700
+],
+"381": [
+10739
+],
+"393": [
+10406,
+10405
+],
+"394": [
+4803,
+11230
+],
+"398": [
+10609
+],
+"405": [
+6043,
+7545
+],
+"409": [
+7434
+],
+"41": [
+11095,
+10807
+],
+"415": [
+718
+],
+"416": [
+7518,
+10034
+],
+"423": [
+7622
+],
+"432": [
+10802
+],
+"433": [
+5253
+],
+"436": [
+7667,
+11145,
+10066
+],
+"439": [
+726,
+11594,
+11081
+],
+"449": [
+5210
+],
+"45": [
+3989
+],
+"460": [
+741
+],
+"465": [
+6305,
+6306
+],
+"471": [
+11193
+],
+"474": [
+4213,
+7034
+],
+"486": [
+4689
+],
+"489": [
+4804,
+11485
+],
+"492": [
+7039
+],
+"501": [
+7619
+],
+"504": [
+7504,
+7541
+],
+"505": [
+7521
+],
+"509": [
+11620,
+11619
+],
+"510": [
+7329
+],
+"511": [
+6320,
+6321
+],
+"514": [
+764,
+11616
+],
+"515": [
+765,
+7072
+],
+"518": [
+6327,
+6328,
+7073
+],
+"52": [
+11595
+],
+"521": [
+11192,
+11185
+],
+"523": [
+7074
+],
+"526": [
+6322,
+6323,
+7076
+],
+"527": [
+7078
+],
+"528": [
+771,
+7077
+],
+"530": [
+7079,
+10981
+],
+"539": [
+7456,
+7457,
+7458
+],
+"54": [
+6293,
+6294
+],
+"540": [
+10808
+],
+"543": [
+780,
+6326
+],
+"55": [
+6599
+],
+"551": [
+6987,
+6992
+],
+"552": [
+785,
+10735
+],
+"553": [
+6419,
+6420
+],
+"565": [
+6417,
+6418
+],
+"572": [
+801
+],
+"574": [
+803,
+6125,
+10850
+],
+"576": [
+11593
+],
+"584": [
+809,
+7134
+],
+"588": [
+10616
+],
+"589": [
+10478,
+10477
+],
+"591": [
+11726
+],
+"599": [],
+"605": [
+6234,
+6235
+],
+"606": [
+11705,
+10885
+],
+"607": [
+6345,
+6346
+],
+"608": [
+824,
+6163,
+6164
+],
+"610": [
+826
+],
+"611": [
+11045
+],
+"612": [
+828,
+7142
+],
+"616": [
+11721,
+11720
+],
+"617": [
+7223,
+7279,
+10943,
+10259,
+10206
+],
+"62": [
+275,
+11352
+],
+"620": [
+11365
+],
+"621": [
+835
+],
+"622": [
+7210
+],
+"625": [
+2122,
+11053
+],
+"631": [
+10526,
+10525
+],
+"632": [
+6359,
+6360
+],
+"633": [
+8642
+],
+"634": [
+843
+],
+"635": [
+844,
+11082
+],
+"637": [
+6388,
+6389
+],
+"638": [
+845,
+7350
+],
+"64": [
+7281,
+7404,
+11028,
+10617
+],
+"640": [
+846
+],
+"643": [
+11116
+],
+"644": [
+10604,
+10602
+],
+"646": [
+10469
+],
+"647": [
+5021,
+10059
+],
+"650": [
+10636
+],
+"653": [
+10547
+],
+"654": [
+11155,
+11040
+],
+"655": [
+4298
+],
+"659": [
+4050,
+7546
+],
+"66": [
+10273
+],
+"661": [
+7623
+],
+"662": [
+862,
+7415
+],
+"67": [],
+"671": [
+869
+],
+"672": [
+11189,
+11184
+],
+"679": [
+873
+],
+"687": [
+7442
+],
+"69": [
+11724,
+10289
+],
+"692": [
+4839
+],
+"694": [
+4052
+],
+"699": [
+10903
+],
+"70": [
+6550,
+7296
+],
+"700": [
+11305,
+11092
+],
+"701": [
+11191,
+11056
+],
+"708": [
+908,
+4388
+],
+"715": [
+6355,
+6356
+],
+"716": [
+6144,
+6145,
+6894
+],
+"718": [
+6394,
+6395
+],
+"721": [],
+"732": [
+6895,
+7542
+],
+"738": [
+922,
+11047
+],
+"74": [
+10572
+],
+"744": [
+6236,
+6237
+],
+"746": [
+6421,
+6422
+],
+"749": [
+10635
+],
+"752": [
+6378,
+6379
+],
+"754": [
+6353,
+6354
+],
+"755": [
+10341
+],
+"757": [
+11134,
+11039
+],
+"758": [
+7570
+],
+"76": [
+6303,
+6304,
+6610,
+10684
+],
+"762": [
+10144
+],
+"768": [
+4425,
+7575
+],
+"769": [
+4806
+],
+"776": [
+939
+],
+"782": [
+11354
+],
+"783": [
+942,
+6411
+],
+"784": [
+943,
+5856,
+7587,
+10886
+],
+"787": [
+7595
+],
+"788": [
+945,
+7588
+],
+"790": [
+947
+],
+"791": [
+948
+],
+"795": [
+6337,
+6338
+],
+"796": [
+4807,
+6676
+],
+"797": [
+6339,
+6340
+],
+"799": [
+6370,
+6371,
+7617
+],
+"8": [
+10511
+],
+"800": [
+11400,
+11071,
+10787
+],
+"802": [
+7520,
+7630
+],
+"806": [
+10218
+],
+"807": [
+6402,
+6403
+],
+"81": [
+8215,
+8179
+],
+"811": [
+956
+],
+"815": [
+6252,
+6253
+],
+"822": [],
+"824": [
+10452
+],
+"829": [
+4194
+],
+"832": [
+6248,
+6249
+],
+"833": [
+6246,
+6247,
+11401,
+11356,
+11068
+],
+"834": [
+6227
+],
+"84": [
+318,
+6612
+],
+"843": [
+6372,
+6373
+],
+"848": [
+4053
+],
+"850": [
+10747
+],
+"857": [
+11719,
+11351
+],
+"861": [
+5977
+],
+"863": [
+987,
+6108
+],
+"866": [
+990
+],
+"870": [
+992
+],
+"872": [
+11089
+],
+"874": [
+6406,
+6407
+],
+"879": [
+998,
+5302
+],
+"880": [
+6259,
+6260
+],
+"883": [
+1000
+],
+"885": [
+11353
+],
+"887": [
+10907
+],
+"892": [
+1009
+],
+"896": [
+1010,
+5853
+],
+"897": [
+5350
+],
+"90": [
+10740
+],
+"902": [
+7596
+],
+"903": [
+6258
+],
+"908": [
+10890
+],
+"910": [
+7795
+],
+"921": [
+11073,
+10898
+],
+"924": [
+6351,
+6352
+],
+"925": [
+6400,
+6401
+],
+"928": [
+1022
+],
+"931": [
+11190,
+10551
+],
+"935": [
+11126,
+10391
+],
+"936": [
+10797,
+10793,
+10594,
+10391
+],
+"939": [
+7298,
+11480,
+11478,
+10876
+],
+"941": [],
+"943": [
+10978,
+10746,
+10521
+],
+"944": [
+4237
+],
+"945": [
+5089
+],
+"952": [
+7091,
+10832
+],
+"953": [
+1032,
+3977
+],
+"956": [
+1035,
+6939
+],
+"96": [
+8180,
+8219
+],
+"960": [
+1037,
+6363
+],
+"962": [
+7624
+],
+"967": [
+10959,
+10949
+],
+"968": [
+7523,
+7621
+],
+"97": [
+11727,
+10741
+],
+"978": [
+7135,
+7547
+],
+"984": [
+6404,
+6405
+],
+"985": [
+8503,
+8222
+],
+"988": [
+6341,
+6342
+],
+"99": [
+7419
+],
+"991": [
+6368,
+6369
+],
+"992": [
+1057,
+6140
+],
+"993": [
+1058,
+4192,
+5012
+],
+"994": [
+6622
+],
+"998": [
+6215,
+6216
+]
+}
+}
