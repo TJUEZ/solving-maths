@@ -1,0 +1,4833 @@
+{
+ "1003": [
+  [
+   10410,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1003): prove Fermat-product construction, witnesses, and Mersenne obstruction"
+  ],
+  [
+   1377,
+   "closed",
+   "PR",
+   "fix erdos_1003.variants.eps87"
+  ],
+  [
+   2118,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1003"
+  ],
+  [
+   1154,
+   "closed",
+   "PR",
+   "fix: missing positivity condition in `erdos_1003.variants.eps87`"
+  ],
+  [
+   3067,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved eps87 variant in 1003"
+  ],
+  [
+   2542,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved eps87 variant in 1003"
+  ],
+  [
+   669,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 1003"
+  ]
+ ],
+ "1005": [
+  [
+   8508,
+   "open",
+   "PR",
+   "feat(Arxiv/1005.5024): formalize Sylvester's simplex conjecture"
+  ],
+  [
+   6427,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1005: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   5881,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1005"
+  ],
+  [
+   1067,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1005"
+  ],
+  [
+   6106,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 1005 (similarly ordered Farey fractions), linked to the formal proof"
+  ]
+ ],
+ "1014": [
+  [
+   1072,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1014"
+  ],
+  [
+   4551,
+   "closed",
+   "PR",
+   "ErdosProblems: add 1007, 1008, 1014, 1022, 1023, 1026, 1028, 1034, 1036, 1037 (#3998 sync)"
+  ]
+ ],
+ "1038": [
+  [
+   9300,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1038): link Palomar proof (PALOMAR-2026-12-05-000054) and add 229/125 lower bound variant"
+  ],
+  [
+   5293,
+   "closed",
+   "PR",
+   "feat(Erdos/1038): prove the quadratic sublevel case and elementary sup/inf bounds"
+  ],
+  [
+   3303,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1038.parts.ii`, `erdos_1038.variants.inf_upperBo in 1038"
+  ],
+  [
+   2787,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1038.parts.ii`, `erdos_1038.variants.inf_upperBo in 1038"
+  ],
+  [
+   1087,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1038"
+  ],
+  [
+   2509,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved monic polynomial sublevel set bounds in 1038"
+  ],
+  [
+   1429,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1038"
+  ],
+  [
+   1442,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1038): exclude constant polynomials"
+  ]
+ ],
+ "1042": [
+  [
+   9288,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1042: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   7693,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1042): add Erd\u0151s Problem 1042"
+  ],
+  [
+   9271,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1042): link Palomar proofs for parts.i, chebyshev_segment, and connected_le_quarter"
+  ],
+  [
+   5930,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1042"
+  ]
+ ],
+ "1043": [
+  [
+   5466,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1043): measure projections with the Lebesgue measure of the line"
+  ],
+  [
+   3723,
+   "closed",
+   "PR",
+   "Erd\u0151s 1043: monic polynomial level set projection"
+  ],
+  [
+   3248,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_1043 and weak variant in 1043"
+  ],
+  [
+   2726,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_1043 and weak variant in 1043"
+  ],
+  [
+   2353,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1043: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   1278,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1043"
+  ],
+  [
+   1279,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1043"
+  ]
+ ],
+ "1046": [
+  [
+   6721,
+   "closed",
+   "IS",
+   "ErdosProblems/1046: `erdos_1046.variants.diameter` is true"
+  ],
+  [
+   6261,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1046"
+  ],
+  [
+   6755,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1046): `erdos_1046.variants.diameter` is true"
+  ],
+  [
+   5925,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1046"
+  ],
+  [
+   6262,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 1046 (Pommerenke's disc bound for connected lemniscates), link the formal proof"
+  ]
+ ],
+ "1057": [
+  [
+   9672,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1057): link Palomar-verified Lean proof of `upper_bound`"
+  ],
+  [
+   4217,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1057"
+  ],
+  [
+   1100,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1057"
+  ]
+ ],
+ "1062": [
+  [
+   9346,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1062): link formal proof of Erdos1062.erdos_1062.parts.ii"
+  ],
+  [
+   3310,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1062.variants.lebensold_bounds` in 1062"
+  ],
+  [
+   2794,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1062.variants.lebensold_bounds` in 1062"
+  ],
+  [
+   3036,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved lower_bound variant in 1062"
+  ],
+  [
+   1104,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1062"
+  ],
+  [
+   2499,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved Lebensold bounds for fork-free sets in 1062"
+  ],
+  [
+   1495,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1062) : prove `erdos_1062.lower_bound`"
+  ],
+  [
+   1476,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1062"
+  ]
+ ],
+ "1066": [
+  [
+   8862,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1066): disprove higher-dimensional variant of Erd\u0151s Problem 1066"
+  ],
+  [
+   7482,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1066): add Erd\u0151s Problem 1066"
+  ],
+  [
+   9185,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1066): link Palomar formal proof of `variants.pollack` and `variants.swanepoel`"
+  ],
+  [
+   1108,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1066"
+  ],
+  [
+   5876,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1066"
+  ]
+ ],
+ "1067": [
+  [
+   6459,
+   "closed",
+   "IS",
+   "ErdosProblems/1067: `erdos_1067.variants.infinite_edge_connectivity` fixes `answer(False)`, but [Th17] proves that statement true"
+  ],
+  [
+   6485,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1067): edge-connectivity variant is true"
+  ],
+  [
+   1626,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1067"
+  ],
+  [
+   3251,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_1067 and infinite_edge_connectivity variant in 1067"
+  ],
+  [
+   2729,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_1067 and infinite_edge_connectivity variant in 1067"
+  ],
+  [
+   2354,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1067: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ]
+ ],
+ "107": [
+  [
+   10715,
+   "closed",
+   "PR",
+   "feat(Kourovka/17_107): add Problem 17.107"
+  ],
+  [
+   8488,
+   "closed",
+   "IS",
+   "Erd\u0151s 107: link a formal proof of variants.ersz_bounds"
+  ],
+  [
+   8489,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/107): link the formal proof of ersz_bounds"
+  ],
+  [
+   11208,
+   "closed",
+   "PR",
+   "Add Lean 4 formal_proof links for WOWII #107, Erd\u0151s #23 (n5_tight), and Erd\u0151s #697 (density_exists, delta_lt)"
+  ],
+  [
+   7302,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/107): link verified existence of a convex-polygon threshold"
+  ],
+  [
+   4210,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/107): prove `f_three_eq`"
+  ],
+  [
+   4209,
+   "closed",
+   "IS",
+   "ErdosProblems/107: prove `f_three_eq` (Happy Ending: f(3) = 3)"
+  ],
+  [
+   2035,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 107"
+  ],
+  [
+   3173,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved nonempty_cardSet, ersz_bounds, su_bound, hmpt_bound in 107"
+  ],
+  [
+   2651,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved nonempty_cardSet, ersz_bounds, su_bound, hmpt_bound in 107"
+  ],
+  [
+   338,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 107: minimal number of points containing an $n$-gon"
+  ],
+  [
+   638,
+   "closed",
+   "PR",
+   "Add Erd\u0151s 107"
+  ]
+ ],
+ "1081": [
+  [
+   7537,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1081): add Erd\u0151s Problem 1081"
+  ],
+  [
+   5934,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1081"
+  ]
+ ],
+ "1086": [
+  [
+   10387,
+   "open",
+   "IS",
+   "Erd\u0151s 1086 \u00b7 Equal-area triangles in six dimensions and equal-volume tetrahedra in eight"
+  ],
+  [
+   7483,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1086): add Erd\u0151s Problem 1086"
+  ],
+  [
+   1286,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1086"
+  ],
+  [
+   5867,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1086"
+  ]
+ ],
+ "1095": [
+  [
+   10266,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): refine statements for 282, 340, 358 and 1095"
+  ],
+  [
+   6693,
+   "closed",
+   "IS",
+   "ErdosProblems/1095: mark `erdos_1095.variants.upper_conjecture` as solved"
+  ],
+  [
+   6742,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1095): mark `erdos_1095.variants.upper_conjecture` as solved"
+  ],
+  [
+   5530,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1095): log g(k) \u224d k / log k is a \u0398 statement"
+  ],
+  [
+   1419,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1095"
+  ],
+  [
+   3325,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1095.variants.lower_solved` in 1095"
+  ],
+  [
+   2809,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1095.variants.lower_solved` in 1095"
+  ],
+  [
+   2320,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1095: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   1294,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1095"
+  ],
+  [
+   2044,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): fixes in `1095`"
+  ],
+  [
+   2502,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved Konyagin lower bound for g(k) in 1095"
+  ]
+ ],
+ "1100": [
+  [
+   10147,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1100): prove erdos_1100.variants.erdos_tenenbaum_g"
+  ],
+  [
+   8889,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1100): link Lean proof of `eq_omega`"
+  ],
+  [
+   7685,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1100): add Erd\u0151s Problem 1100"
+  ],
+  [
+   7903,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1100): prove omega_le"
+  ],
+  [
+   1297,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1100"
+  ],
+  [
+   5869,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1100"
+  ]
+ ],
+ "1106": [
+  [
+   6723,
+   "closed",
+   "IS",
+   "ErdosProblems/1106: `erdos_1106.parts.i` is true"
+  ],
+  [
+   6753,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/1106): `erdos_1106.parts.i` is true"
+  ],
+  [
+   3332,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1106.variants.partition_pos` in 1106"
+  ],
+  [
+   2816,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1106.variants.partition_pos` in 1106"
+  ],
+  [
+   1303,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1106"
+  ],
+  [
+   1356,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1106"
+  ]
+ ],
+ "1107": [
+  [
+   3333,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1107.variants.two` in 1107"
+  ],
+  [
+   2817,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_1107.variants.two` in 1107"
+  ],
+  [
+   1304,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1107"
+  ],
+  [
+   2503,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved Heath-Brown sum of powerful numbers in 1107"
+  ],
+  [
+   1327,
+   "closed",
+   "PR",
+   "Formalize Erd\u0151s Problem 1107"
+  ]
+ ],
+ "1111": [
+  [
+   1964,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1111: Anticomplete Sets and Chromatic Number"
+  ],
+  [
+   10539,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1111): add sharp odd-girth >= 7 variants"
+  ],
+  [
+   7485,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1111): add Erd\u0151s Problem 1111"
+  ],
+  [
+   10668,
+   "closed",
+   "PR",
+   "Erd\u0151s 1111: Lean formalization of Liu and Meng\u2019s disproof for \u03c9 < 4 and c = 7"
+  ],
+  [
+   8004,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1111): link a formal proof of Wagon's bound"
+  ],
+  [
+   5892,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1111"
+  ]
+ ],
+ "1115": [
+  [
+   7694,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1115): add Erd\u0151s Problem 1115"
+  ],
+  [
+   5950,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1115"
+  ]
+ ],
+ "1130": [
+  [
+   9821,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1130: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   8513,
+   "open",
+   "IS",
+   "Link Palomar proofs for Erd\u0151s 1166, 70, 1130 and 1129 variants"
+  ],
+  [
+   7801,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1129, ErdosProblems/1130): add Erd\u0151s Problems 1129 and 1130"
+  ],
+  [
+   8519,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1130): link a formal proof of Erd\u0151s's \u221an bound"
+  ]
+ ],
+ "1147": [
+  [
+   6265,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1147"
+  ],
+  [
+   5939,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1147"
+  ],
+  [
+   6266,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 1147 (quadratic recurrence sets as additive bases), link the formal disproof"
+  ]
+ ],
+ "116": [
+  [
+   11048,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/116): link a Lean proof of variants.log"
+  ],
+  [
+   6154,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 116"
+  ],
+  [
+   6155,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 116 (area of polynomial lemniscates), link the formal proof"
+  ]
+ ],
+ "1164": [
+  [
+   7798,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1164): add Erd\u0151s Problem 1164"
+  ],
+  [
+   5920,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1164"
+  ]
+ ],
+ "1165": [
+  [
+   7689,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1165): add Erd\u0151s Problem 1165"
+  ],
+  [
+   5936,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1165"
+  ]
+ ],
+ "1166": [
+  [
+   8932,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1166: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   8513,
+   "open",
+   "IS",
+   "Link Palomar proofs for Erd\u0151s 1166, 70, 1130 and 1129 variants"
+  ],
+  [
+   7799,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1166): add Erd\u0151s Problem 1166"
+  ],
+  [
+   8515,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1166): link a formal proof of the Erd\u0151s\u2013Taylor theorem"
+  ],
+  [
+   5933,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 1166"
+  ]
+ ],
+ "1168": [
+  [
+   1992,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1168: Partition Relation for \u2135_{\u03c9+1} Without GCH"
+  ],
+  [
+   3792,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 1168 (\u2135_{\u03c9+1} partition without GCH)"
+  ]
+ ],
+ "1169": [
+  [
+   4214,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 1169 (\u03c9\u2081\u00b2 \u219b (\u03c9\u2081\u00b2, k)\u00b2 ordinal Ramsey)"
+  ]
+ ],
+ "1177": [
+  [
+   7569,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 1177: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   3790,
+   "closed",
+   "PR",
+   "Record the resolution of Erd\u0151s Problem 1177"
+  ],
+  [
+   2000,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1177: Chromatic Numbers of 3-Uniform Hypergraphs"
+  ]
+ ],
+ "1186": [
+  [
+   7467,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1186): add Erd\u0151s Problem 1186"
+  ],
+  [
+   8820,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1186): link Lean proofs of `van_der_waerden` and `probabilistic`"
+  ],
+  [
+   6882,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 1186"
+  ]
+ ],
+ "1189": [
+  [
+   9333,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1189): link proof of erdos_1189.parts.iii"
+  ],
+  [
+   7608,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1189): add Erd\u0151s Problem 1189"
+  ],
+  [
+   8978,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1189): link Lean proofs of `variants.sun` and `parts.iv`"
+  ]
+ ],
+ "1192": [
+  [
+   8476,
+   "closed",
+   "IS",
+   "Formal proof of `erdos_1192.variants.ruzsa` (Ruzsa's just basis)"
+  ],
+  [
+   8477,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1192): link formal proof of variants.ruzsa"
+  ],
+  [
+   4108,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 1192"
+  ]
+ ],
+ "124": [
+  [
+   8270,
+   "open",
+   "IS",
+   "Erd\u0151s 124: k = 1 proved for every 3- and 4-element base set with \u03a3 1/(d\u22121) > 1"
+  ],
+  [
+   8279,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/124): solved variants for one power block plus a part with reciprocal sum above 1"
+  ],
+  [
+   5536,
+   "closed",
+   "IS",
+   "Erd\u0151s 124: missing summability hypothesis and docstring mismatch in melfi_construction"
+  ],
+  [
+   5814,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/124): require positive exponents in melfi_construction"
+  ],
+  [
+   5540,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/124): require summability and fix docstring issue"
+  ],
+  [
+   5626,
+   "closed",
+   "IS",
+   "ErdosProblems/124: `melfi_construction` holds trivially: exponent cutoff 0, no summability, bases 0 and 1"
+  ],
+  [
+   4690,
+   "closed",
+   "IS",
+   "Erd\u0151s 124: correct the {3,4,7} solved special case and link the converse proof"
+  ],
+  [
+   4692,
+   "closed",
+   "PR",
+   "fix(Erd\u0151s 124): correct the BEGL96 special case and link Lean proof"
+  ],
+  [
+   1307,
+   "closed",
+   "PR",
+   "fix typo for Erd\u0151s 124"
+  ],
+  [
+   3050,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved practical number variants in 124"
+  ],
+  [
+   2526,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved practical number variants in 124"
+  ],
+  [
+   365,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 124"
+  ],
+  [
+   1420,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/124): more statements"
+  ],
+  [
+   1306,
+   "closed",
+   "IS",
+   "Erd\u0151s problem 124 typo"
+  ],
+  [
+   1181,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 124"
+  ]
+ ],
+ "147": [
+  [
+   6183,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 147"
+  ],
+  [
+   6481,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/147): require a nonempty witness graph"
+  ],
+  [
+   6462,
+   "closed",
+   "IS",
+   "ErdosProblems/147: `janzer_even`, `cubic` and `janzer_conjecture` are trivial: the witness may be the empty graph"
+  ],
+  [
+   6184,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 147 (the Erd\u0151s\u2013Simonovits conjecture on bipartite Tur\u00e1n numbers), link the formal disproof"
+  ]
+ ],
+ "165": [
+  [
+   398,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 165: asymptotics of R(3,k)"
+  ],
+  [
+   9279,
+   "closed",
+   "PR",
+   "feat(WrittenOnTheWallII): add 8 conjectures (6 open, 165 solved, 269 refuted)"
+  ],
+  [
+   9278,
+   "closed",
+   "IS",
+   "WrittenOnTheWallII: add 16 open conjectures (76, 108, 111, 157, 165, 169, 177-180, 183, 185, 233, 256, 269, 300)"
+  ],
+  [
+   6677,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/165): add Erd\u0151s Problem 165"
+  ],
+  [
+   4236,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/165): add Ramsey limit variants"
+  ]
+ ],
+ "166": [
+  [
+   8523,
+   "closed",
+   "IS",
+   "Add Written on the Wall II Conjecture 166 (disproved) and link Palomar proof"
+  ],
+  [
+   8524,
+   "closed",
+   "PR",
+   "feat(WrittenOnTheWallII/GraphConjecture166): add disproved Conjecture 166 and link Palomar entry"
+  ],
+  [
+   6803,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/166): add the Mattheus\u2013Verstra\u00ebte bound as a variant"
+  ],
+  [
+   6089,
+   "closed",
+   "IS",
+   "Erd\u0151s 166 and 986: link the formal proofs of the off-diagonal Ramsey lower bounds (plby/lean-proofs)"
+  ],
+  [
+   6090,
+   "closed",
+   "PR",
+   "Erd\u0151s 166 and 986: link the formal proofs of the off-diagonal Ramsey lower bounds"
+  ]
+ ],
+ "180": [
+  [
+   10504,
+   "open",
+   "IS",
+   "Lean-verified counterexample to Written on the Wall II Conjecture 180"
+  ],
+  [
+   9278,
+   "closed",
+   "IS",
+   "WrittenOnTheWallII: add 16 open conjectures (76, 108, 111, 157, 165, 169, 177-180, 183, 185, 233, 256, 269, 300)"
+  ],
+  [
+   407,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 180"
+  ],
+  [
+   4715,
+   "closed",
+   "PR",
+   "ErdosProblems: add 146, 180, 183 with openai/ten-proofs formal_proof links"
+  ]
+ ],
+ "186": [
+  [
+   9772,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 186: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   8976,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/186): link Lean proof of `bosznay`"
+  ],
+  [
+   7530,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/186): add Erd\u0151s Problem 186"
+  ]
+ ],
+ "191": [
+  [
+   9662,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/191): link Palomar-verified Lean proof of `three_colours`"
+  ],
+  [
+   6177,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 191"
+  ],
+  [
+   6178,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 191 (R\u00f6dl's theorem on monochromatic sets of large logarithmic weight), link the formal proof"
+  ],
+  [
+   4914,
+   "closed",
+   "IS",
+   "Formalize the disproof of Written on the Wall I Conjecture 191"
+  ]
+ ],
+ "202": [
+  [
+   421,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 202"
+  ],
+  [
+   4544,
+   "closed",
+   "PR",
+   "ErdosProblems: add 45, 46, 94, 105, 115, 150, 202, 205, 214, 337 (#3998 sync)"
+  ]
+ ],
+ "214": [
+  [
+   11600,
+   "open",
+   "PR",
+   "feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62, 87, 88, 90, 132, 210, 214)"
+  ],
+  [
+   10146,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/214): prove erdos_214.variants.egmrss"
+  ],
+  [
+   10149,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/214): prove erdos_214.variants.juhasz_twelve_points"
+  ],
+  [
+   4544,
+   "closed",
+   "PR",
+   "ErdosProblems: add 45, 46, 94, 105, 115, 150, 202, 205, 214, 337 (#3998 sync)"
+  ]
+ ],
+ "228": [
+  [
+   3058,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_228 with answer True in 228"
+  ],
+  [
+   2533,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_228 with answer True in 228"
+  ]
+ ],
+ "229": [
+  [
+   9300,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/1038): link Palomar proof (PALOMAR-2026-12-05-000054) and add 229/125 lower bound variant"
+  ],
+  [
+   3176,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_229 and theorem_1 in 229"
+  ],
+  [
+   2654,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_229 and theorem_1 in 229"
+  ],
+  [
+   2337,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 229: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ]
+ ],
+ "230": [
+  [
+   6159,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 230"
+  ],
+  [
+   6160,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 230 (unimodular polynomials and Kahane's ultraflat polynomials), link the formal disproof"
+  ]
+ ],
+ "233": [
+  [
+   10154,
+   "closed",
+   "PR",
+   "feat(CramerConjecture, ErdosProblems/233): link Palomar proof for Cram\u00e9r 1936 RH bounds"
+  ],
+  [
+   9278,
+   "closed",
+   "IS",
+   "WrittenOnTheWallII: add 16 open conjectures (76, 108, 111, 157, 165, 169, 177-180, 183, 185, 233, 256, 269, 300)"
+  ],
+  [
+   3738,
+   "closed",
+   "PR",
+   "Full Lean proof for erdos_233.variants.lower_bound"
+  ],
+  [
+   2048,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 233"
+  ],
+  [
+   3059,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved prime gap sum bounds in 233"
+  ],
+  [
+   2534,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved prime gap sum bounds in 233"
+  ],
+  [
+   435,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 233"
+  ]
+ ],
+ "238": [
+  [
+   3060,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variant in 238"
+  ],
+  [
+   2535,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variant in 238"
+  ],
+  [
+   438,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 238"
+  ],
+  [
+   1614,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 238"
+  ]
+ ],
+ "240": [
+  [
+   7562,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/240): add Erd\u0151s Problem 240"
+  ]
+ ],
+ "252": [
+  [
+   5334,
+   "open",
+   "IS",
+   "Proof for Erdos 252"
+  ],
+  [
+   7366,
+   "open",
+   "PR",
+   "feat(WrittenOnTheWallII): add disproof of conjecture 252"
+  ],
+  [
+   7262,
+   "open",
+   "IS",
+   "Formalize WOWII 252; a C4-free total-domination/modal-degree counterexample"
+  ],
+  [
+   9145,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/252): link proof of Erdos252.erdos_252 and k_ge_five"
+  ],
+  [
+   8923,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/252): mark as solved and link Palomar proof"
+  ],
+  [
+   3071,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved irrationality variants in 252"
+  ],
+  [
+   2546,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved irrationality variants in 252"
+  ],
+  [
+   2304,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 252: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   443,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 252"
+  ],
+  [
+   1440,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 252"
+  ]
+ ],
+ "254": [
+  [
+   4801,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 254: status mismatch (repo=formally solved, erdosproblems.com=open)"
+  ],
+  [
+   4578,
+   "closed",
+   "PR",
+   "ErdosProblems 130 254 267 394 489 521 769 796 1188: Star Fleet Math formal_proof links"
+  ],
+  [
+   2418,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 254"
+  ],
+  [
+   444,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 254"
+  ],
+  [
+   2324,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 254"
+  ]
+ ],
+ "258": [
+  [
+   8824,
+   "open",
+   "PR",
+   "Add Written on the Wall II conjectures 232, 235, 247, and 258"
+  ],
+  [
+   5034,
+   "closed",
+   "PR",
+   "Add formal proof for Erd\u0151s Problem 258 constant-base variant"
+  ],
+  [
+   1642,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/258): indexing"
+  ],
+  [
+   3889,
+   "closed",
+   "PR",
+   "chore: link formal proof of erdos-258"
+  ],
+  [
+   3742,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 258: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   3860,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 258: status mismatch (repo=open, erdosproblems.com=formally solved)"
+  ],
+  [
+   257,
+   "closed",
+   "PR",
+   "Fix typing in `erdos_258.variants.Constant`"
+  ],
+  [
+   2056,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 258"
+  ],
+  [
+   3084,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved Monotone and Constant variants in 258"
+  ],
+  [
+   2560,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved Monotone and Constant variants in 258"
+  ]
+ ],
+ "283": [
+  [
+   5635,
+   "closed",
+   "IS",
+   "ErdosProblems/283: `erdos_283` and `variants.graham_alpha` range over `\u2124[X]`, not integer-valued polynomials"
+  ],
+  [
+   5994,
+   "closed",
+   "PR",
+   "Fix Erd\u0151s 283 formal proof reference"
+  ],
+  [
+   5812,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/283): quantify over integer-valued polynomials"
+  ],
+  [
+   5990,
+   "closed",
+   "IS",
+   "ErdosProblems/283: `formal_proof` link still anchors the `\u2124[X]` wrapper after #5812"
+  ],
+  [
+   6957,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): link formal proofs for ten number-theory variants (10, 16, 261, 263, 283, 316, 392, 867, 1074)"
+  ],
+  [
+   4246,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/283): Mark as formally solved and add additional variants."
+  ],
+  [
+   4046,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 283: status mismatch (repo=open, erdosproblems.com=formally solved)"
+  ],
+  [
+   472,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 283"
+  ],
+  [
+   3094,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.graham in 283"
+  ],
+  [
+   2570,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.graham in 283"
+  ],
+  [
+   1172,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 283"
+  ]
+ ],
+ "285": [
+  [
+   8891,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/285): link Lean proof of `lb`"
+  ],
+  [
+   5131,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 285: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3095,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_285 and variants.lb in 285"
+  ],
+  [
+   2571,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_285 and variants.lb in 285"
+  ]
+ ],
+ "294": [
+  [
+   10460,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 294: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   7531,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/294): add Erd\u0151s Problem 294"
+  ]
+ ],
+ "297": [
+  [
+   9776,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 297: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   7681,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 297"
+  ],
+  [
+   8983,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/297): link Lean proof of `steinerberger`"
+  ],
+  [
+   7682,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/297): add Erd\u0151s Problem 297"
+  ]
+ ],
+ "305": [
+  [
+   8884,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/305): link Lean proof of `prime_lower_bound`"
+  ],
+  [
+   10548,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026-12-14-000071)"
+  ],
+  [
+   6309,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 305"
+  ],
+  [
+   6310,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 305 (least denominators of Egyptian fractions), link the formal proof"
+  ]
+ ],
+ "310": [
+  [
+   8793,
+   "closed",
+   "PR",
+   "Prove Written on the Wall II Conjecture 310"
+  ],
+  [
+   6189,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 310"
+  ],
+  [
+   6190,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 310 (unit fraction sums with bounded denominator in dense sets), link the formal proof"
+  ]
+ ],
+ "319": [
+  [
+   8176,
+   "open",
+   "IS",
+   "Seven Unprovable or Vacuous Lean 4 Statements in Erd\u0151s #142, #160, #312, #319, #321, #695, #1180/#1203: Answer-Arity Omissions, Quantifier-Scope Vacuity, and Mathlib Junk-Value Loopholes"
+  ],
+  [
+   6716,
+   "closed",
+   "IS",
+   "ErdosProblems/319: `erdos_319.variants.isTheta` is answered by `fun N \u21a6 N`"
+  ],
+  [
+   6747,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/319): answer `erdos_319.variants.isTheta` with `fun N \u21a6 N`"
+  ],
+  [
+   7590,
+   "closed",
+   "IS",
+   "Value-question answers that ignore a quantified parameter: Erdos 142, 319, 321, 361, 409 (sigma), 503, 692 (parts.ii)"
+  ],
+  [
+   4892,
+   "closed",
+   "IS",
+   "Erd\u0151s 319 `isBigO` variant admits a tautological answer"
+  ],
+  [
+   5843,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/319): remove the tautological isBigO and isLittleO variants"
+  ],
+  [
+   4890,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/319): prove the linear upper bound"
+  ],
+  [
+   258,
+   "closed",
+   "PR",
+   "Fix to `erdos_319.variants.lb`"
+  ],
+  [
+   519,
+   "closed",
+   "PR",
+   "Add maximality to erdos_319.variants.lb"
+  ],
+  [
+   2065,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 319"
+  ],
+  [
+   3098,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.lb in 319"
+  ],
+  [
+   2574,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.lb in 319"
+  ],
+  [
+   61,
+   "closed",
+   "PR",
+   "chore: Add missing dosctrings to Erdos 298 and 319"
+  ]
+ ],
+ "32": [
+  [
+   9490,
+   "open",
+   "PR",
+   "feat(GreensOpenProblems/32): link verified Lean 4 proof for green_32.variants.szemeredi_regime"
+  ],
+  [
+   8095,
+   "open",
+   "IS",
+   "Open PRs that add the same new file (32 sets)"
+  ],
+  [
+   10497,
+   "open",
+   "IS",
+   "`exists_rank_ge_thirtytwo` is still `research open` although the leaderboard has had rank \u2265 32 since 2026-10-15"
+  ],
+  [
+   3449,
+   "open",
+   "IS",
+   "Formalize Open Quantum Problem #32: Bell inequalities: many questions, a few answers"
+  ],
+  [
+   9779,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/32): link formal disproof of erdos_32.variants.log_bound"
+  ],
+  [
+   8143,
+   "closed",
+   "IS",
+   "Formalize A Costas array of order 32"
+  ],
+  [
+   10257,
+   "closed",
+   "PR",
+   "Link Palomar proof for Green32.green_32.variants.sh20_general"
+  ],
+  [
+   8686,
+   "closed",
+   "PR",
+   "feat(Wikipedia/RefactorableNumber): prove Zelinsky's Conjecture 32"
+  ],
+  [
+   8144,
+   "closed",
+   "PR",
+   "feat(Arxiv): A Costas array of order 32"
+  ],
+  [
+   8963,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems/14): link Lean proof of W_3_6 : W 3 6 = 32"
+  ],
+  [
+   3517,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): 32"
+  ],
+  [
+   7246,
+   "closed",
+   "PR",
+   "feat(WrittenOnTheWallII): link Lean refutation of conjecture 32"
+  ],
+  [
+   5484,
+   "closed",
+   "PR",
+   "feat(Books/Bugeaud) Problem 32 (solved)"
+  ],
+  [
+   6954,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): link formal proofs for Green 32, 40 and 66"
+  ],
+  [
+   5489,
+   "closed",
+   "PR",
+   "fix(GreensOpenProblems/32): dirichlet_regime needs \u230a\u03c9 p\u230b\u208a > 100"
+  ],
+  [
+   4133,
+   "closed",
+   "IS",
+   "GraphConjecture316 is false \u2014 P\u2085 counterexample (same graph already disproves Conjecture 32)"
+  ],
+  [
+   1588,
+   "closed",
+   "IS",
+   "Green's Open Problems #32"
+  ],
+  [
+   3165,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_32 log squared, liminf, ruzsa variants in 32"
+  ],
+  [
+   2641,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_32 log squared, liminf, ruzsa variants in 32"
+  ],
+  [
+   2038,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 32"
+  ],
+  [
+   2302,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 32: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   206,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 32: additive complements to the primes"
+  ]
+ ],
+ "323": [
+  [
+   2359,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 323"
+  ],
+  [
+   488,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 323"
+  ]
+ ],
+ "325": [
+  [
+   5638,
+   "closed",
+   "IS",
+   "ErdosProblems/325: `variants.wooley` uses exponent 0.917 in place of Wooley's 0.91709477"
+  ],
+  [
+   5798,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/325): use Wooley's exponent 0.91709477 in the k = 3 bound"
+  ],
+  [
+   2067,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 325"
+  ],
+  [
+   3100,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.wooley in 325"
+  ],
+  [
+   2576,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.wooley in 325"
+  ],
+  [
+   107,
+   "closed",
+   "PR",
+   "add erdos 325"
+  ]
+ ],
+ "337": [
+  [
+   5996,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/337): prove the Ruzsa-Turj\u00e1nyi variant"
+  ],
+  [
+   4699,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 337: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4722,
+   "closed",
+   "PR",
+   "ErdosProblems/337: use the asymptotic additive basis predicate"
+  ],
+  [
+   4721,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 337 uses the exact `Set.IsAddBasis` where the asymptotic notion is meant"
+  ],
+  [
+   4544,
+   "closed",
+   "PR",
+   "ErdosProblems: add 45, 46, 94, 105, 115, 150, 202, 205, 214, 337 (#3998 sync)"
+  ]
+ ],
+ "348": [
+  [
+   7540,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 348: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   7510,
+   "open",
+   "IS",
+   "WOWII 348: original tree inequality and a proposed stronger written proof"
+  ],
+  [
+   6982,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 348: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   7512,
+   "open",
+   "PR",
+   "feat(WOWII/348): certify the general tree inequality in Lean"
+  ],
+  [
+   6718,
+   "closed",
+   "IS",
+   "ErdosProblems/348: `erdos_348` is answered by `{(m, n) | m < n \u2227 m \u2264 1}`"
+  ],
+  [
+   6849,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/348): record the deletion classification"
+  ],
+  [
+   5362,
+   "closed",
+   "IS",
+   "Erd\u0151s 348 loses repeated terms in its completeness checks"
+  ],
+  [
+   5363,
+   "closed",
+   "PR",
+   "fix: preserve repeated terms in Erd\u0151s 348"
+  ],
+  [
+   5824,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/348): keep repeated terms in the completeness checks"
+  ],
+  [
+   2887,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved `erdos_348.variants.known_result` in 348"
+  ],
+  [
+   685,
+   "closed",
+   "PR",
+   "fix: Fix definition of completeness in erdos problem 348"
+  ],
+  [
+   2068,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 348"
+  ]
+ ],
+ "357": [
+  [
+   8500,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/357): allow repeated terms in the weak monotone variant"
+  ],
+  [
+   6712,
+   "closed",
+   "IS",
+   "ErdosProblems/357: mark `erdos_357.variants.hegyvari` as solved"
+  ],
+  [
+   6543,
+   "closed",
+   "IS",
+   "ErdosProblems/357: `HasDistinctSums` compares one-term sums, so `Erdos357.h` forbids repeated terms and equals `f`"
+  ],
+  [
+   6744,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/357): mark `erdos_357.variants.hegyvari` as solved"
+  ],
+  [
+   4967,
+   "closed",
+   "PR",
+   "Mark three Erd\u0151s 357 growth targets as solved"
+  ],
+  [
+   4918,
+   "closed",
+   "PR",
+   "Mark Erd\u0151s Problem 357 lower Big-O variant as solved"
+  ],
+  [
+   3275,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_357.variants.weisenberg and infinite_set_lower_density in 357"
+  ],
+  [
+   2754,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_357.variants.weisenberg and infinite_set_lower_density in 357"
+  ],
+  [
+   1160,
+   "closed",
+   "PR",
+   "fix: nat division in `erdos_357.variants.infinite_set_sum`"
+  ],
+  [
+   509,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 357"
+  ],
+  [
+   3266,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved weisenberg and lower_density variants in 357"
+  ],
+  [
+   2745,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved weisenberg and lower_density variants in 357"
+  ],
+  [
+   622,
+   "closed",
+   "PR",
+   "feat: Erd\u0151s Problem 357"
+  ]
+ ],
+ "368": [
+  [
+   8981,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/368): link Lean proof of `subpower`"
+  ],
+  [
+   6891,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalize problem 368 and solved variants"
+  ],
+  [
+   696,
+   "closed",
+   "IS",
+   "Erd\u0151s Probelm 368"
+  ]
+ ],
+ "375": [
+  [
+   699,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 375"
+  ],
+  [
+   3122,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved bounded_gap and log variants in 375"
+  ],
+  [
+   2598,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved bounded_gap and log variants in 375"
+  ],
+  [
+   1497,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 375"
+  ]
+ ],
+ "377": [
+  [
+   9786,
+   "closed",
+   "IS",
+   "WrittenOnTheWallII: add total domination bounds for trees (356, 377, 380)"
+  ],
+  [
+   9787,
+   "closed",
+   "PR",
+   "feat(WrittenOnTheWallII): add tree total domination conjectures 356 (open), 377 and 380 (solved)"
+  ],
+  [
+   5792,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/377): state the almost-all variant with density one"
+  ],
+  [
+   5645,
+   "closed",
+   "IS",
+   "ErdosProblems/377: `variants.ae` requires convergence to `\u03b3\u2080` on a cofinite set, not a density-one set"
+  ],
+  [
+   3278,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_377 limit and ae variants in 377"
+  ],
+  [
+   2757,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_377 limit and ae variants in 377"
+  ],
+  [
+   2072,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 377"
+  ],
+  [
+   2748,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved limit/ae/ub variants in 377"
+  ]
+ ],
+ "392": [
+  [
+   6957,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): link formal proofs for ten number-theory variants (10, 16, 261, 263, 283, 316, 392, 867, 1074)"
+  ],
+  [
+   5525,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/392): the implication goes from the a_t \u2264 n result to the main statement"
+  ],
+  [
+   544,
+   "closed",
+   "PR",
+   "update Erd\u0151s Problem 392"
+  ],
+  [
+   3179,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_392, lower, implication variants in 392"
+  ],
+  [
+   2657,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_392, lower, implication variants in 392"
+  ],
+  [
+   2381,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 392: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   2389,
+   "closed",
+   "PR",
+   "chore: link to formal solution of edos_392"
+  ]
+ ],
+ "402": [
+  [
+   10214,
+   "open",
+   "PR",
+   "feat(WrittenOnTheWallII): refute conjecture 402"
+  ],
+  [
+   10209,
+   "open",
+   "IS",
+   "WOWII Conjecture 402 is false (counterexample on 11 vertices)"
+  ],
+  [
+   3183,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_402, equality, szegedy_zaharescu_weak in 402"
+  ],
+  [
+   2661,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_402, equality, szegedy_zaharescu_weak in 402"
+  ],
+  [
+   263,
+   "closed",
+   "PR",
+   "chore(ErdosProblems/402): fix misformalisation"
+  ],
+  [
+   259,
+   "closed",
+   "PR",
+   "Add cardinality assumption to `erdos_402.variants.equality`"
+  ]
+ ],
+ "405": [
+  [
+   7545,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 405: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   6043,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 405: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3881,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/405): Formalize the statements in Erdos Problem 405"
+  ]
+ ],
+ "408": [
+  [
+   8885,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/408): link Lean proof of `pillai`"
+  ],
+  [
+   8926,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/408): mark parts i and ii as solved and link Palomar proof"
+  ],
+  [
+   6861,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/408): add Erd\u0151s Problem 408"
+  ],
+  [
+   714,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 408"
+  ],
+  [
+   6933,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add 408 with stopping-time and smoothness variants"
+  ]
+ ],
+ "420": [
+  [
+   6862,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/420): add Erd\u0151s Problem 420"
+  ],
+  [
+   720,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 420"
+  ]
+ ],
+ "43": [
+  [
+   9550,
+   "open",
+   "PR",
+   "feat(GreensOpenProblems/43): add Lean 4 formal proof for `green_43.variants.general_exponent_lt_half`"
+  ],
+  [
+   4946,
+   "open",
+   "PR",
+   "feat(OEIS) 43 conjectures from `auto_oeis`"
+  ],
+  [
+   3460,
+   "open",
+   "IS",
+   "Formalize Open Quantum Problem #43: Are all extensibly causal processes purifiable?"
+  ],
+  [
+   9676,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems/43): link Palomar-verified Lean proof of `general_exponent_lt_half`"
+  ],
+  [
+   7544,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 43: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   10548,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026-12-14-000071)"
+  ],
+  [
+   5119,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 43: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   7998,
+   "closed",
+   "PR",
+   "feat(Wikipedia/RamseyNumbers): link the Palomar entry for the formal proof of R(5,5) \u2265 43"
+  ],
+  [
+   1599,
+   "closed",
+   "IS",
+   "Green's Open Problems #43"
+  ],
+  [
+   3964,
+   "closed",
+   "PR",
+   "feat: Green's Open Problem 43"
+  ],
+  [
+   221,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 43"
+  ],
+  [
+   307,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 43"
+  ],
+  [
+   3903,
+   "closed",
+   "PR",
+   "feat: Green's Open Problem 43"
+  ]
+ ],
+ "437": [
+  [
+   6318,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 437"
+  ],
+  [
+   6319,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 437 (square partial products), link the formal proof"
+  ]
+ ],
+ "442": [
+  [
+   5133,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 442: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3188,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_442 and tao variant in 442"
+  ],
+  [
+   2666,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_442 and tao variant in 442"
+  ],
+  [
+   74,
+   "closed",
+   "PR",
+   "feat: add answer(sorry) to all solved problems from 442 onwards"
+  ],
+  [
+   1334,
+   "closed",
+   "PR",
+   "fix : take `x` sufficiently large in `erdos_442.variants.tao`"
+  ]
+ ],
+ "445": [
+  [
+   10652,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMAR-2026-12-15-000040)"
+  ],
+  [
+   2429,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 445"
+  ],
+  [
+   733,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 445"
+  ]
+ ],
+ "447": [
+  [
+   4071,
+   "closed",
+   "PR",
+   "Add Erd\u0151s problem 447"
+  ],
+  [
+   4545,
+   "closed",
+   "PR",
+   "ErdosProblems: add 447, 481, 649, 650, 666, 692, 698, 751, 753, 756 (#3998 sync)"
+  ]
+ ],
+ "448": [
+  [
+   5789,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/448): distribution result holds at continuity points"
+  ],
+  [
+   5134,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 448: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   5652,
+   "closed",
+   "IS",
+   "ErdosProblems/448: `variants.hall_tenenbaum_distribution` requires a density at every `z`, not a limit law"
+  ],
+  [
+   4399,
+   "closed",
+   "PR",
+   "Add OEIS A397433 reference to Erd\u0151s problem 448"
+  ],
+  [
+   4273,
+   "closed",
+   "IS",
+   "Plan to formalise Erdos Problem #448 (statement-only)"
+  ],
+  [
+   4274,
+   "closed",
+   "PR",
+   "Add formalisation of Erdos Problem 448"
+  ]
+ ],
+ "50": [
+  [
+   8399,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/50): link Lean proof of `erdos_50_singular`"
+  ],
+  [
+   9298,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/513): link Palomar proof (PALOMAR-2026-12-05-000047) and add 31/50 upper bound variant"
+  ],
+  [
+   7160,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/382): prove largestPrimeRepeated_48_50"
+  ],
+  [
+   5656,
+   "closed",
+   "IS",
+   "ErdosProblems/50: `erdos_50_singular` demands singularity on all of \u211d though `f` is fixed only on [0,1]"
+  ],
+  [
+   5781,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/50): restrict pure singularity of f to [0, 1]"
+  ],
+  [
+   4028,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/50): missing assumption"
+  ],
+  [
+   1617,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): 50"
+  ],
+  [
+   1606,
+   "closed",
+   "IS",
+   "Green's Open Problems #50"
+  ],
+  [
+   2139,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 50"
+  ],
+  [
+   1637,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): 48, 49, 50"
+  ],
+  [
+   270,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 50: Differentiability of the phi(n)/n distribution"
+  ]
+ ],
+ "505": [
+  [
+   7521,
+   "open",
+   "IS",
+   "Borsuk not_nine (Erd\u0151s 505): the formal_proof link proves a differently-worded statement \u2014 a kernel-checked bridge"
+  ],
+  [
+   5657,
+   "closed",
+   "IS",
+   "ErdosProblems/505: `erdos_505` and its variants admit unbounded covering sets, whose `Metric.diam` is zero"
+  ],
+  [
+   5780,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/505): require Borsuk covering sets to be subsets of S"
+  ],
+  [
+   3746,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add Problem 505 (Borsuk's conjecture)"
+  ]
+ ],
+ "516": [
+  [
+   6442,
+   "closed",
+   "PR",
+   "Mark Erd\u0151s 516 Fej\u00e9r-gap variant as solved"
+  ],
+  [
+   5136,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 516: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   5488,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/516): strictly increasing exponents in the K\u00f6vari variant"
+  ],
+  [
+   3201,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_516 Fabry gaps and limsup_ratio in 516"
+  ],
+  [
+   2679,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_516 Fabry gaps and limsup_ratio in 516"
+  ],
+  [
+   766,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 516"
+  ],
+  [
+   2043,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): non-zero coefficient condition in `516`"
+  ],
+  [
+   1437,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 516"
+  ]
+ ],
+ "522": [
+  [
+   6611,
+   "closed",
+   "PR",
+   "Erd\u0151s 522: link two Lean 4 proofs"
+  ],
+  [
+   6608,
+   "closed",
+   "PR",
+   "Mark Erd\u0151s Problem 522 and its 0/1 variant as solved"
+  ],
+  [
+   5658,
+   "closed",
+   "IS",
+   "ErdosProblems/522: `KacCoefficients` uses Lebesgue measure, excluding every two-point uniform coefficient"
+  ],
+  [
+   5793,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/522): use counting measure as Kac coefficient reference"
+  ],
+  [
+   4387,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): 522 \u2014 make h_unif satisfiable (counting-measure reference for the discrete coefficient sets)"
+  ],
+  [
+   4386,
+   "closed",
+   "IS",
+   "Erd\u0151s 522: `h_unif` is unsatisfiable by measurable coefficients \u2014 the defaulted `volume` reference measure degenerates on the null set {-1, 1}"
+  ],
+  [
+   3896,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): 522 "
+  ],
+  [
+   3473,
+   "closed",
+   "IS",
+   "Erd\u0151s 522: `erdos_522` appears to formalize an in-probability statement, not the almost-sure open problem"
+  ],
+  [
+   3203,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_522 number_real_roots and yakir_solution in 522"
+  ],
+  [
+   2681,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_522 number_real_roots and yakir_solution in 522"
+  ],
+  [
+   42,
+   "closed",
+   "IS",
+   "Formalise Erdos Problem 522"
+  ],
+  [
+   2309,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 522: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   351,
+   "closed",
+   "PR",
+   "Feat: formalize Erdos Problem 522"
+  ]
+ ],
+ "533": [
+  [
+   8974,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`"
+  ],
+  [
+   5380,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 533: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   5137,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 533: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   775,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 533"
+  ],
+  [
+   4293,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add problems 533 and 579 (Ramsey\u2013Tur\u00e1n with triangle-independence)"
+  ]
+ ],
+ "547": [
+  [
+   5407,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 547: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   5945,
+   "closed",
+   "PR",
+   "ErdosProblems/547: sync solved status"
+  ],
+  [
+   6028,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add Erd\u0151s 557 (solved) and mark Erd\u0151s 547 solved"
+  ],
+  [
+   2129,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 547: Ramsey Numbers of Trees"
+  ]
+ ],
+ "556": [
+  [
+   8854,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/556): link Lean proof of `odd_lower_bound`"
+  ],
+  [
+   6012,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 556 (3-colour cycle Ramsey number)"
+  ],
+  [
+   2131,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 556: Ramsey Number R(C_n;3) \u2264 4n\u22123"
+  ]
+ ],
+ "559": [
+  [
+   10652,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMAR-2026-12-15-000040)"
+  ],
+  [
+   6347,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 559"
+  ],
+  [
+   6469,
+   "closed",
+   "IS",
+   "ErdosProblems/559: `erdos_559.variants.rodl_szemeredi` infers the exponent `c` as `\u2115`, so it cannot state the cited `(log n)^(1/60)` bound"
+  ],
+  [
+   6493,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/559): make R\u00f6dl-Szemer\u00e9di log exponent real"
+  ],
+  [
+   6348,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 559 (linear size Ramsey numbers of bounded-degree graphs), link the formal proof"
+  ]
+ ],
+ "570": [
+  [
+   799,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 570"
+  ]
+ ],
+ "578": [
+  [
+   7132,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add problem 578"
+  ]
+ ],
+ "590": [
+  [
+   10137,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/590): prove erdos_590.variants.ge_three_false"
+  ],
+  [
+   5138,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 590: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3206,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_590, two, ge_three_false variants in 590"
+  ],
+  [
+   2684,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_590, two, ge_three_false variants in 590"
+  ],
+  [
+   559,
+   "closed",
+   "PR",
+   "Erd\u0151s Problems 590, 591, 592"
+  ]
+ ],
+ "594": [
+  [
+   5139,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 594: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4227,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 594 (graphs of uncountable chromatic number contain all large odd cycles)"
+  ]
+ ],
+ "596": [
+  [
+   7984,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/596): restrict vertex types to finite graphs (#6547)"
+  ],
+  [
+   6547,
+   "closed",
+   "IS",
+   "ErdosProblems/596: `erdos_596` and its variants admit infinite forbidden graphs, making `(\u22a5 : SimpleGraph \u2115, P\u2083)` a trivially exceptional pair"
+  ],
+  [
+   815,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 596"
+  ],
+  [
+   3783,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 596 (characterize graphs with finite-vs-countable Ramsey gap)"
+  ]
+ ],
+ "599": [
+  [
+   4220,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 599 (Erd\u0151s\u2013Menger conjecture for infinite graphs)"
+  ]
+ ],
+ "601": [
+  [
+   10527,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 601 \u2014 proposed singular-cardinal variant"
+  ],
+  [
+   7932,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/601): prove the base case at_omega"
+  ],
+  [
+   820,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 601"
+  ],
+  [
+   3788,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 601 (infinite path or large independent set, $500 prize)"
+  ]
+ ],
+ "603": [
+  [
+   3776,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 603 (chromatic Property B for intersection \u2260 2)"
+  ],
+  [
+   822,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 603"
+  ]
+ ],
+ "615": [
+  [
+   10652,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMAR-2026-12-15-000040)"
+  ],
+  [
+   5140,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 615: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4249,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add problems 22 and 615 (Ramsey\u2013Tur\u00e1n theory for K\u2084)"
+  ]
+ ],
+ "628": [
+  [
+   8651,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/628): link formal proofs for k_5_a_3_b_3 and independence_number_2"
+  ],
+  [
+   840,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 628"
+  ]
+ ],
+ "65": [
+  [
+   1468,
+   "open",
+   "IS",
+   "math.CO/0409509 number 65"
+  ],
+  [
+   6445,
+   "open",
+   "PR",
+   "feat(GreensOpenProblems): formalize problem 65"
+  ],
+  [
+   8512,
+   "open",
+   "PR",
+   "fix(GreensOpenProblems/65): mark the nonzero-square question as solved"
+  ],
+  [
+   1685,
+   "open",
+   "IS",
+   "Green's Open Problems #65"
+  ],
+  [
+   10709,
+   "closed",
+   "PR",
+   "feat(Kourovka/14_65): add Problem 14.65"
+  ],
+  [
+   10438,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/65): link a Lean proof of part i"
+  ],
+  [
+   10571,
+   "closed",
+   "PR",
+   "docs(ErdosProblems/65): relate the harmonic sum bound to part ii"
+  ],
+  [
+   6549,
+   "closed",
+   "IS",
+   "ErdosProblems/65: `erdos_65.parts.i` asks for one `c * log k` bound for every k > 0, but GKS84 prove it only for k \u2265 b"
+  ],
+  [
+   4448,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): formalize problem 65"
+  ],
+  [
+   7110,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/65): state the GKS bound for large k, add the Liu\u2013Montgomery bound"
+  ],
+  [
+   277,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 65"
+  ],
+  [
+   4514,
+   "closed",
+   "PR",
+   "Disprove WOWII Conjecture 65"
+  ],
+  [
+   4687,
+   "closed",
+   "PR",
+   "feat(WrittenOnTheWallII): prove Conjecture 65"
+  ],
+  [
+   4441,
+   "closed",
+   "PR",
+   "Mark WOWII Graph Conjecture 65 solved"
+  ],
+  [
+   2938,
+   "closed",
+   "PR",
+   "solve(OEIS): formally solved `a_65`, `a_209`, `a_of_comesFromPrimeQuadruple` in 56777"
+  ],
+  [
+   1729,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): 61, 62, 63, 64, 65, 66, 67, 68, 69, 70"
+  ]
+ ],
+ "659": [
+  [
+   7546,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 659: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4050,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 659: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3950,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 659: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   2138,
+   "closed",
+   "PR",
+   "Erd\u0151s 659: update solution status"
+  ],
+  [
+   3291,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_659 in 659"
+  ],
+  [
+   2775,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_659 in 659"
+  ],
+  [
+   860,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 659"
+  ],
+  [
+   1536,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem #659"
+  ],
+  [
+   1576,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/659) "
+  ],
+  [
+   1522,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/659): make asymptotic"
+  ],
+  [
+   1170,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 659"
+  ]
+ ],
+ "660": [
+  [
+   2123,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 660: Distinct Distances in Convex Polyhedra"
+  ],
+  [
+   4397,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/660): add convex-polyhedron distinct-distances statement"
+  ]
+ ],
+ "668": [
+  [
+   8835,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii`"
+  ],
+  [
+   6963,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/668): add Erd\u0151s Problem 668"
+  ],
+  [
+   4900,
+   "closed",
+   "PR",
+   "feat(Wikipedia/Hadamard): link order-668 proof via Palomar"
+  ],
+  [
+   866,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 668"
+  ],
+  [
+   4453,
+   "closed",
+   "PR",
+   "Create 668.lean and 854.lean"
+  ]
+ ],
+ "67": [
+  [
+   9165,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems/67): add Green's Open Problem 67"
+  ],
+  [
+   1687,
+   "closed",
+   "IS",
+   "Green's Open Problems #67"
+  ],
+  [
+   3044,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_67 and complex variant in 67"
+  ],
+  [
+   2647,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_67 and complex variant in 67"
+  ],
+  [
+   1470,
+   "closed",
+   "IS",
+   "math.CO/0409509 number 67"
+  ],
+  [
+   1729,
+   "closed",
+   "PR",
+   "feat(GreensOpenProblems): 61, 62, 63, 64, 65, 66, 67, 68, 69, 70"
+  ],
+  [
+   1173,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 67: The Erd\u0151s discrepancy problem"
+  ]
+ ],
+ "682": [
+  [
+   9863,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/682): prove dickson_counterexample"
+  ],
+  [
+   6443,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 682: status mismatch (repo=formally solved, erdosproblems.com=solved)"
+  ],
+  [
+   6415,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 682"
+  ],
+  [
+   6504,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/682): count exceptional gaps with p_n in [X, 2X]"
+  ],
+  [
+   6472,
+   "closed",
+   "IS",
+   "ErdosProblems/682: `exceptional_count` bounds an index-scale count by `X / (log X) ^ 2`, one log factor too strong"
+  ],
+  [
+   6416,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 682 (rough numbers between consecutive primes), link the formal proof"
+  ]
+ ],
+ "683": [
+  [
+   8850,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/683): link Lean proof of `sylvester_schur`"
+  ],
+  [
+   5504,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/683): restore the minimum with n - k + 1 in the three bounds"
+  ],
+  [
+   4176,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/683): add `k \u2264 n / 2`"
+  ],
+  [
+   876,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 683"
+  ],
+  [
+   1533,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 683"
+  ]
+ ],
+ "690": [
+  [
+   7422,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/690): mark the large-k variant solved following Wang and Crapis"
+  ],
+  [
+   882,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 690"
+  ],
+  [
+   6362,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 690 (unimodality of k-th prime factor densities), link the formal proof"
+  ]
+ ],
+ "694": [
+  [
+   4052,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 694: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   5505,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/694): extrema on nonempty totient fibres, identity for large x"
+  ],
+  [
+   3945,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/694): link solution"
+  ],
+  [
+   3927,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 694: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   3212,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_694 inf_unique variant in 694"
+  ],
+  [
+   2690,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_694 inf_unique variant in 694"
+  ],
+  [
+   2090,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 694"
+  ]
+ ],
+ "703": [
+  [
+   7498,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/703): prove zero"
+  ],
+  [
+   6357,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 703"
+  ],
+  [
+   6358,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 703 (forbidden intersections), link the formal proof"
+  ]
+ ],
+ "711": [
+  [
+   911,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 711"
+  ],
+  [
+   4088,
+   "closed",
+   "PR",
+   "Add Erd\u0151s problem 711"
+  ]
+ ],
+ "721": [
+  [
+   7506,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/721): state the solved upper and lower bounds"
+  ]
+ ],
+ "722": [],
+ "725": [
+  [
+   9404,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/725): record answer and link Palomar proof"
+  ],
+  [
+   7468,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/725): add Erd\u0151s Problem 725"
+  ],
+  [
+   916,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 725"
+  ]
+ ],
+ "731": [
+  [
+   7462,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/731): add Erd\u0151s Problem 731"
+  ],
+  [
+   920,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 731"
+  ]
+ ],
+ "732": [
+  [
+   7542,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 732: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   6895,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 732: status mismatch (repo=open, erdosproblems.com=solved)"
+  ]
+ ],
+ "742": [
+  [
+   8857,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/742): link Lean proof of `plesnik_bound`"
+  ],
+  [
+   8329,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/742): mark Murty-Simon conjecture solved and link Palomar proof"
+  ],
+  [
+   4358,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 742: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   2132,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 742: Edge bounds for diameter-2-critical graphs; Murty-Simon Conjecture"
+  ],
+  [
+   2200,
+   "closed",
+   "PR",
+   "feat: formalize Erd\u0151s Problem 742 (Murty-Simon Conjecture)"
+  ],
+  [
+   2137,
+   "closed",
+   "PR",
+   "[ feat ] : Erd\u0151s Problem 742 (Murty-Simon Conjecture)"
+  ],
+  [
+   2197,
+   "closed",
+   "PR",
+   "feat: formalize 4 conjectures (Leinster, periodic groups, Erd\u0151s 742, Gottschalk)"
+  ]
+ ],
+ "753": [
+  [
+   4545,
+   "closed",
+   "PR",
+   "ErdosProblems: add 447, 481, 649, 650, 666, 692, 698, 751, 753, 756 (#3998 sync)"
+  ]
+ ],
+ "755": [
+  [
+   10341,
+   "open",
+   "IS",
+   "Erd\u0151s 755 \u2013 characterize attained values of the any-size triangle maximum"
+  ],
+  [
+   5141,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 755: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4036,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): add 755"
+  ]
+ ],
+ "760": [
+  [
+   4548,
+   "closed",
+   "PR",
+   "ErdosProblems: add 760, 762, 775, 785, 794, 798, 818, 844, 862, 867 (#3998 sync)"
+  ]
+ ],
+ "764": [
+  [
+   6244,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 764"
+  ],
+  [
+   6245,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 764 (Erd\u0151s\u2013Fuchs theorem for three summands), link the formal disproof"
+  ]
+ ],
+ "765": [
+  [
+   6112,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 765"
+  ],
+  [
+   6113,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 765 (asymptotics of ex(n, C\u2084)), linked to the formal proof"
+  ]
+ ],
+ "775": [
+  [
+   8838,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/775): link Lean proof of `moon_moser`"
+  ],
+  [
+   938,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 775"
+  ],
+  [
+   4548,
+   "closed",
+   "PR",
+   "ErdosProblems: add 760, 762, 775, 785, 794, 798, 818, 844, 862, 867 (#3998 sync)"
+  ]
+ ],
+ "792": [
+  [
+   7860,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/792): add Erd\u0151s Problem 792"
+  ],
+  [
+   8886,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/792): link Lean proof of `alon_kleitman`"
+  ],
+  [
+   7612,
+   "closed",
+   "PR",
+   "Add verified classical bounds for Erd\u0151s 792"
+  ],
+  [
+   949,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 792"
+  ]
+ ],
+ "793": [
+  [
+   4401,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 793"
+  ],
+  [
+   950,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 793"
+  ],
+  [
+   6101,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 793 (strongly 2-primitive sets), linked to the formal proof"
+  ]
+ ],
+ "798": [
+  [
+   8852,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/798): link Lean proof of `lower_bound`"
+  ],
+  [
+   4548,
+   "closed",
+   "PR",
+   "ErdosProblems: add 760, 762, 775, 785, 794, 798, 818, 844, 862, 867 (#3998 sync)"
+  ]
+ ],
+ "813": [
+  [
+   8461,
+   "open",
+   "IS",
+   "ErdosProblems/813: `variants.erdos_hajnal` upper bound `h(n) = O(n^{1/2})` has no accessible proof; the provable bound is `O(sqrt(n log n))`"
+  ],
+  [
+   6825,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/813): add Erd\u0151s Problem 813"
+  ],
+  [
+   7103,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/813): prove h_seven"
+  ],
+  [
+   958,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 813"
+  ]
+ ],
+ "814": [
+  [
+   6384,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 814"
+  ],
+  [
+   6385,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 814 (small induced subgraphs of minimum degree k), link the formal proof"
+  ]
+ ],
+ "818": [
+  [
+   4548,
+   "closed",
+   "PR",
+   "ErdosProblems: add 760, 762, 775, 785, 794, 798, 818, 844, 862, 867 (#3998 sync)"
+  ]
+ ],
+ "821": [
+  [
+   8856,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/821): link Lean proof of `pillai`"
+  ],
+  [
+   7316,
+   "closed",
+   "IS",
+   "ErdosProblems/821: mark solved and link a formal proof"
+  ],
+  [
+   7314,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/821): mark solved and link the formal proof"
+  ],
+  [
+   4351,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 821"
+  ],
+  [
+   961,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 821"
+  ]
+ ],
+ "827": [
+  [
+   8736,
+   "open",
+   "IS",
+   "ErdosProblems/827: gap in cited proof of n_five_le (n 5 <= 37) in [MaRo15, Theorem 1.2]"
+  ],
+  [
+   9178,
+   "closed",
+   "IS",
+   "Erd\u0151s 827: sharp rectangular-hyperbola variant for five points"
+  ],
+  [
+   9179,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/827): sharp rectangular-hyperbola variant"
+  ],
+  [
+   8579,
+   "closed",
+   "PR",
+   "docs(ErdosProblems): clarify 881 basis convention and update 757/827 references"
+  ],
+  [
+   7478,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/827): add Erd\u0151s Problem 827"
+  ],
+  [
+   964,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 827"
+  ]
+ ],
+ "830": [
+  [
+   5483,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/830.lean)"
+  ],
+  [
+   6639,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/830): use log log log x in Pomerance's 2015 bound"
+  ],
+  [
+   5784,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/830): count amicable pairs a \u2264 b instead of \u2115-halving"
+  ],
+  [
+   6552,
+   "closed",
+   "IS",
+   "ErdosProblems/830: `pomerance_stronger` has `\u221a(log x \u00b7 log log x)` where Pomerance's Theorem 1.1 has `log x \u00b7 log log log x`"
+  ],
+  [
+   5668,
+   "closed",
+   "IS",
+   "ErdosProblems/830: `A` is identically zero: `1 / 2` is natural-number division applied before the cast to \u211d"
+  ],
+  [
+   3223,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_830 erdos, pomerance, pomerance_stronger in 830"
+  ],
+  [
+   2701,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_830 erdos, pomerance, pomerance_stronger in 830"
+  ],
+  [
+   2100,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 830"
+  ],
+  [
+   599,
+   "closed",
+   "PR",
+   "Feat: add formalisation of Erd\u0151s Problem 830"
+  ]
+ ],
+ "838": [
+  [
+   7610,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/838): add Erd\u0151s Problem 838"
+  ],
+  [
+   970,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 838"
+  ],
+  [
+   5984,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 838"
+  ],
+  [
+   1706,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 838"
+  ]
+ ],
+ "858": [
+  [
+   5890,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 858"
+  ],
+  [
+   983,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 858"
+  ],
+  [
+   6361,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 858 (harmonic mass of weakly primitive sets), link the formal proof"
+  ]
+ ],
+ "859": [
+  [
+   9246,
+   "open",
+   "IS",
+   "ErdosProblems 91, 859, 1052: prove two test/textbook lemmas and add Subbarao\u2013Warren (1966) solved variant"
+  ],
+  [
+   3228,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_859 upper_lower_bounds variant in 859"
+  ],
+  [
+   2706,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_859 upper_lower_bounds variant in 859"
+  ],
+  [
+   3295,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_859.variants.erdos_upper_lower_bounds in 859"
+  ],
+  [
+   2779,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_859.variants.erdos_upper_lower_bounds in 859"
+  ],
+  [
+   1542,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem #859"
+  ],
+  [
+   984,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 859"
+  ],
+  [
+   3105,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.erdos_upper_lower_bounds in 859"
+  ],
+  [
+   2581,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.erdos_upper_lower_bounds in 859"
+  ],
+  [
+   1800,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): Add proof to trivial lemma of 859"
+  ],
+  [
+   1544,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/859): missing `1 \u2264 t` assumption"
+  ],
+  [
+   1524,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/859): make density vary in `t`"
+  ],
+  [
+   1218,
+   "closed",
+   "PR",
+   "Formalised Erdos 859"
+  ]
+ ],
+ "865": [
+  [
+   6871,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/865): prove the k = 2 folklore case"
+  ],
+  [
+   4395,
+   "closed",
+   "PR",
+   "fix(ErdosProblems): mark 865 as formally solved"
+  ],
+  [
+   4373,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 865: status mismatch (repo=open, erdosproblems.com=formally solved)"
+  ],
+  [
+   4723,
+   "closed",
+   "PR",
+   "ErdosProblems: link Jayyhk/erdos-lean proofs for 512 and 865"
+  ],
+  [
+   2196,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 865"
+  ],
+  [
+   3229,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_865 k2 and upper_bound in 865"
+  ],
+  [
+   2707,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_865 k2 and upper_bound in 865"
+  ],
+  [
+   989,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 865"
+  ]
+ ],
+ "868": [
+  [
+   10286,
+   "open",
+   "PR",
+   "feat(GreensOpenProblems/14): prove that W(3, 29) \u2260 868"
+  ],
+  [
+   6500,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/868): count unordered representations, fix constant"
+  ],
+  [
+   6475,
+   "closed",
+   "IS",
+   "ErdosProblems/868: `ncard_add_repr` counts ordered representations and `variants.fixed_\u03b5` uses the endpoint constant `(log(4/3))\u207b\u00b9`"
+  ],
+  [
+   5144,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 868: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   3525,
+   "closed",
+   "PR",
+   "Link formal proofs for five Erd\u0151s problem variants (494, 868)"
+  ],
+  [
+   3867,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 868: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   3573,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 868: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   3591,
+   "closed",
+   "PR",
+   "updated mismatch to \"solved\" from open mismatch at lean 868"
+  ],
+  [
+   3230,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_868 fixed_\u03b5 and Hartter_Nathanson in 868"
+  ],
+  [
+   2708,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_868 fixed_\u03b5 and Hartter_Nathanson in 868"
+  ],
+  [
+   539,
+   "closed",
+   "PR",
+   "Strengthen `erdos_868.variants.Hartter_Nathanson`"
+  ]
+ ],
+ "878": [
+  [
+   8888,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/878): link Lean proof of `iii_all`"
+  ],
+  [
+   8101,
+   "closed",
+   "PR",
+   "Erd\u0151s 878(iv), (v): explicit asymptotic equivalents with Lean proofs"
+  ],
+  [
+   997,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 878"
+  ],
+  [
+   7418,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/878): link formal refutation of `parts.iii_eventually`"
+  ],
+  [
+   7424,
+   "closed",
+   "PR",
+   "Formalize Erd\u0151s Problem 878 and record four external Lean proofs"
+  ],
+  [
+   5900,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 878"
+  ]
+ ],
+ "88": [
+  [
+   11551,
+   "open",
+   "PR",
+   "feat(Kourovka/12_88): add Problem 12.88"
+  ],
+  [
+   9141,
+   "open",
+   "PR",
+   "feat(GreensOpenProblems/88): link proof of Green88.green_88"
+  ],
+  [
+   11600,
+   "open",
+   "PR",
+   "feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62, 87, 88, 90, 132, 210, 214)"
+  ],
+  [
+   10548,
+   "closed",
+   "PR",
+   "Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026-12-14-000071)"
+  ],
+  [
+   7163,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/88): add Erd\u0151s Problem 88"
+  ],
+  [
+   4714,
+   "closed",
+   "PR",
+   "Formalize Green's Open Problem 88"
+  ],
+  [
+   1744,
+   "closed",
+   "IS",
+   "Green's Open Problems #88"
+  ],
+  [
+   3368,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): prove explicit pairs (87,88) and (607,608) in 730"
+  ]
+ ],
+ "884": [
+  [
+   4391,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/884): link formal proof of Larsen's unconditional disproof"
+  ],
+  [
+   5670,
+   "closed",
+   "IS",
+   "ErdosProblems/884: `erdos_884_false_of_hardy_littlewood` assumes only a Big-O bound for a single tuple"
+  ],
+  [
+   5770,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/884): assume the qualitative prime tuples conjecture"
+  ],
+  [
+   3957,
+   "closed",
+   "PR",
+   "chore(ErdosProblems/884): mark as solved"
+  ],
+  [
+   4452,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 884: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   4724,
+   "closed",
+   "PR",
+   "ErdosProblems: link Jayyhk/erdos-lean proofs for 328, 403, 884"
+  ],
+  [
+   1001,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 884"
+  ],
+  [
+   1248,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 884"
+  ],
+  [
+   3954,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 884: status mismatch (repo=open, erdosproblems.com=solved)"
+  ],
+  [
+   2405,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 884"
+  ]
+ ],
+ "890": [
+  [
+   8350,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/890): link a Lean proof of `erdos_890.variants.omega_limsup`"
+  ],
+  [
+   1954,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 890"
+  ],
+  [
+   3689,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/890): solution for `parts.a`"
+  ],
+  [
+   3235,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_890 liminf_lower_bound and omega_limsup in 890"
+  ],
+  [
+   2713,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_890 liminf_lower_bound and omega_limsup in 890"
+  ],
+  [
+   1007,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 890"
+  ]
+ ],
+ "891": [
+  [
+   8600,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/891): link Palomar formal proof of variants.weisenberg"
+  ],
+  [
+   5672,
+   "closed",
+   "IS",
+   "ErdosProblems/891: `variants.weisenberg` drops the Dickson's conjecture hypothesis of the cited conditional result"
+  ],
+  [
+   5771,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/891): assume Dickson's conjecture in the Weisenberg variant"
+  ],
+  [
+   1959,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 891"
+  ],
+  [
+   3236,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_891 schinzel variant in 891"
+  ],
+  [
+   2714,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_891 schinzel variant in 891"
+  ],
+  [
+   1008,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 891"
+  ]
+ ],
+ "912": [
+  [
+   1016,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 912"
+  ],
+  [
+   3109,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.selfridge in 912"
+  ],
+  [
+   2585,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.selfridge in 912"
+  ],
+  [
+   2315,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 912: status mismatch (repo=solved, erdosproblems.com=open)"
+  ],
+  [
+   1887,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 912"
+  ]
+ ],
+ "926": [
+  [
+   6217,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 926"
+  ],
+  [
+   5981,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 926"
+  ],
+  [
+   6218,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 926 (F\u00fcredi's theorem on the extremal number of H_k), link the formal proof"
+  ]
+ ],
+ "932": [
+  [
+   2107,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 932"
+  ],
+  [
+   3114,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.one_le in 932"
+  ],
+  [
+   2590,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.one_le in 932"
+  ]
+ ],
+ "933": [
+  [
+   4353,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 933"
+  ],
+  [
+   1025,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 933"
+  ],
+  [
+   4484,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/933): prove variants.lower_bound via Steinerberger's witness family"
+  ]
+ ],
+ "940": [
+  [
+   5528,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/940): ask for infinitely many unrepresentable integers"
+  ],
+  [
+   4933,
+   "closed",
+   "PR",
+   "ErdosProblems/940: restrict large_integers to r >= 3"
+  ],
+  [
+   2110,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 940"
+  ],
+  [
+   3116,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.two and variants.three_powerful in 940"
+  ],
+  [
+   2592,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved variants.two and variants.three_powerful in 940"
+  ],
+  [
+   529,
+   "closed",
+   "PR",
+   "Erd\u0151s Problem 940"
+  ]
+ ],
+ "946": [
+  [
+   3076,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved divisor count bounds in 946"
+  ],
+  [
+   2551,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved divisor count bounds in 946"
+  ],
+  [
+   665,
+   "closed",
+   "PR",
+   "Erdos 946"
+  ]
+ ],
+ "955": [
+  [
+   6555,
+   "closed",
+   "IS",
+   "ErdosProblems/955: `erdos_955.variants.empty_preimage` requires a natural density, but Erd\u0151s [Er73b] proved only positive lower density"
+  ],
+  [
+   6967,
+   "closed",
+   "PR",
+   "fix(ErdosProblems/955): state positive lower density in `empty_preimage`"
+  ],
+  [
+   4352,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 955"
+  ],
+  [
+   1034,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 955"
+  ]
+ ],
+ "964": [
+  [
+   7534,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/964): add Erd\u0151s Problem 964"
+  ],
+  [
+   5912,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 964"
+  ]
+ ],
+ "969": [
+  [
+   8351,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/969): link a Lean proof of `erdos_969.variants.evelyn_linfoot`"
+  ],
+  [
+   1044,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 969"
+  ],
+  [
+   4091,
+   "closed",
+   "PR",
+   "Add Erd\u0151s problem 969"
+  ]
+ ],
+ "971": [
+  [
+   3242,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_971 infinite_sequence and many_small in 971"
+  ],
+  [
+   2720,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_971 infinite_sequence and many_small in 971"
+  ],
+  [
+   1046,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 971"
+  ],
+  [
+   1619,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): 971"
+  ]
+ ],
+ "976": [
+  [
+   7480,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/976): add Erd\u0151s Problem 976"
+  ],
+  [
+   1049,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 976"
+  ],
+  [
+   5873,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 976"
+  ]
+ ],
+ "977": [
+  [
+   9926,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/977): add `erdos_977.variants.factorial_of_abc` with Palomar formal proof"
+  ],
+  [
+   6254,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 977"
+  ],
+  [
+   5914,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 977"
+  ],
+  [
+   6255,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 977 (greatest prime factor of 2^n - 1), link the formal proof"
+  ]
+ ],
+ "979": [
+  [
+   5017,
+   "closed",
+   "PR",
+   "Add formal proof for Erd\u0151s Problem 979 k = 3"
+  ],
+  [
+   3244,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_979 k2 and k3 in 979"
+  ],
+  [
+   2722,
+   "closed",
+   "PR",
+   "solve(ErdosProblems): formally solved erdos_979 k2 and k3 in 979"
+  ],
+  [
+   1051,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 979"
+  ]
+ ],
+ "980": [
+  [
+   7535,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/980): add Erd\u0151s Problem 980"
+  ],
+  [
+   5918,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 980"
+  ]
+ ],
+ "981": [
+  [
+   7430,
+   "closed",
+   "PR",
+   "Erdos problem 981"
+  ],
+  [
+   1052,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 981"
+  ],
+  [
+   5883,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 981"
+  ]
+ ],
+ "983": [
+  [
+   7652,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/983): add Erd\u0151s Problem 983"
+  ],
+  [
+   8694,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/983): link a formal proof of upper_bound"
+  ],
+  [
+   7894,
+   "closed",
+   "PR",
+   "feat(ErdosProblems/983): prove le_primeCounting"
+  ],
+  [
+   1054,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 983"
+  ],
+  [
+   5880,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 983"
+  ]
+ ],
+ "994": [
+  [
+   6622,
+   "open",
+   "IS",
+   "Erd\u0151s Problem 994: status mismatch (repo=solved, erdosproblems.com=formally solved)"
+  ],
+  [
+   6335,
+   "closed",
+   "IS",
+   "Erd\u0151s Problem 994"
+  ],
+  [
+   5956,
+   "closed",
+   "PR",
+   "feat(ErdosProblems): formalise Erd\u0151s Problem 994"
+  ],
+  [
+   6336,
+   "closed",
+   "PR",
+   "Add Erd\u0151s Problem 994 (Khintchine's conjecture on strong uniform distribution)"
+  ]
+ ]
+}

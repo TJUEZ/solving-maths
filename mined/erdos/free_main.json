@@ -1,0 +1,2012 @@
+[
+ {
+  "file": "1003.lean",
+  "name": "erdos_1003.variants.eps87",
+  "stmt": "theorem erdos_1003.variants.eps87 :  \u2200\u1da0 x in atTop,\n    {(n : \u2115) | (n \u2264 x) \u2227 \u03c6 n = \u03c6 (n + 1)}.ncard \u2264\n      x / Real.exp ((x.log) ^ ((1 : \u211d) / 3)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1005.lean",
+  "name": "erdos_1005",
+  "stmt": "theorem erdos_1005 :\n    \u2203 c : \u211d, 0 < c \u2227 Tendsto (fun n : \u2115 => (f n : \u211d) / n) atTop (\ud835\udcdd c) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1014.lean",
+  "name": "erdos_1014.variants.upper_bound",
+  "stmt": "theorem erdos_1014.variants.upper_bound :\n    \u2203 c : \u211d, 0 < c \u2227 \u2200 k : \u2115, 3 \u2264 k \u2192 \u2203 C : \u211d, \u2200\u1da0 l : \u2115 in atTop,\n      (R(k, l + 1) : \u211d) \u2264 (1 + C * (l : \u211d) ^ (-c / (k : \u211d) ^ 2)) * (R(k, l) : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1038.lean",
+  "name": "erdos_1038.parts.ii",
+  "stmt": "theorem erdos_1038.parts.ii : 2 * 2 ^ (1 / 2 : \u211d) =\n    \u2a06 f : {f : Polynomial \u211d // f.Monic \u2227\n    (f.roots.filter fun x => x \u2208 Set.Icc (-1 : \u211d) 1).card = f.natDegree},\n    volume {x | |f.1.eval x| < 1} := by\n  sorry",
+  "tag": "@[category research solved, AMS 28]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1038.lean",
+  "name": "erdos_1038.variants.inf_upperBound",
+  "stmt": "theorem erdos_1038.variants.inf_upperBound : \u2a05 f : {f : Polynomial \u211d // f.Monic \u2227 f \u2260 1 \u2227\n    (f.roots.filter fun x => x \u2208 Set.Icc (-1 : \u211d) 1).card = f.natDegree},\n    volume {x | |f.1.eval x| < 1} < 1.835 := by\n  sorry",
+  "tag": "@[category research solved, AMS 28]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1042.lean",
+  "name": "erdos_1042.parts.ii",
+  "stmt": "theorem erdos_1042.parts.ii :\n    \u2200 F : Set \u2102, IsClosed F \u2192 0 < transfiniteDiameter F \u2192 transfiniteDiameter F < 1 \u2192\n      \u2203 c : \u211d, 0 < c \u2227 \u2200\u1da0 n : \u2115 in atTop, \u2200 f : \u2102[X], MonicWithRootsIn F n f \u2192\n        (numComponents f : \u211d) \u2264 (1 - c) * n := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1043.lean",
+  "name": "erdos_1043.variants.weak",
+  "stmt": "theorem erdos_1043.variants.weak :\n    \u2200 (f : \u2102[X]), f.Monic \u2192 f.degree \u2265 1 \u2192\n      \u2203 (u : \u2102), \u2016u\u2016 = 1 \u2227\n      volume ((\u211d \u2219 u).orthogonalProjectionOnto '' levelSet f) \u2264 3.3 := by\n  sorry",
+  "tag": "@[category research solved, AMS 28 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1046.lean",
+  "name": "erdos_1046.variants.diameter",
+  "stmt": "theorem erdos_1046.variants.diameter : \u2200 f : \u2102[X], f.Monic \u2192\n    IsConnected (closedLemniscate f) \u2192 2 \u2264 Metric.ediam (closedLemniscate f) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1057.lean",
+  "name": "erdos_1057.variants.agp_infinite",
+  "stmt": "theorem erdos_1057.variants.agp_infinite :\n    Tendsto carmichaelCounting atTop atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1057.lean",
+  "name": "erdos_1057.variants.agp_lower_bound",
+  "stmt": "theorem erdos_1057.variants.agp_lower_bound :\n    \u2200\u1da0 x in atTop, carmichaelCounting x > x ^ (2 / 7 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1057.lean",
+  "name": "erdos_1057.variants.harman_lower_bound",
+  "stmt": "theorem erdos_1057.variants.harman_lower_bound :\n    \u2200\u1da0 x in atTop, carmichaelCounting x > x ^ (0.33336704 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1057.lean",
+  "name": "erdos_1057.variants.lichtman_lower_bound",
+  "stmt": "theorem erdos_1057.variants.lichtman_lower_bound :\n    \u2200\u1da0 x in atTop, carmichaelCounting x > x ^ (0.3389 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1062.lean",
+  "name": "erdos_1062.variants.lebensold_bounds",
+  "stmt": "theorem erdos_1062.variants.lebensold_bounds :\n    \u2200\u1da0 n in atTop, (0.6725 : \u211d) * n \u2264 f n \u2227 f n \u2264 (0.6736 : \u211d) * n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1066.lean",
+  "name": "erdos_1066.variants.pach_toth",
+  "stmt": "theorem erdos_1066.variants.pach_toth :\n    \u2200 \u03b5 > (0 : \u211d), \u2203\u1da0 n : \u2115 in atTop, (g n : \u211d) \u2264 (5 / 16 + \u03b5) * n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1067.lean",
+  "name": "erdos_1067.variants.infinite_edge_connectivity",
+  "stmt": "theorem erdos_1067.variants.infinite_edge_connectivity :\n    \u2200 (V : Type) (G : SimpleGraph V), G.chromaticCardinal = \u2135_ 1 \u2192\n      \u2203 (H : G.Subgraph), H.coe.chromaticCardinal = \u2135_ 1 \u2227 InfinitelyEdgeConnected H.coe := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "107.lean",
+  "name": "su_bound",
+  "stmt": "theorem su_bound :\n    \u2203 r : \u2115 \u2192 \u211d, r =o[atTop] (fun n => (n : \u211d)) \u2227\n      \u2200 n \u2265 3, (f n : \u211d) \u2264 2^(n + r n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "107.lean",
+  "name": "hmpt_bound",
+  "stmt": "theorem hmpt_bound :\n    \u2203 r : \u2115 \u2192 \u211d, r =O[atTop] (fun n => Real.sqrt (n * Real.log n)) \u2227\n      \u2200 n \u2265 3, (f n : \u211d) \u2264 2^(n + r n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1081.lean",
+  "name": "erdos_1081",
+  "stmt": "theorem erdos_1081 :\n    \u00ac \u2203 c > (0 : \u211d),\n      (fun x : \u211d \u21a6 (A x : \u211d)) ~[atTop] fun x \u21a6 c * x / Real.sqrt (Real.log x) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1081.lean",
+  "name": "erdos_1081.variants.blomer_granville",
+  "stmt": "theorem erdos_1081.variants.blomer_granville :\n    \u2203 C : \u211d, 0 < C \u2227 \u2200\u1da0 x : \u211d in atTop,\n      x / Real.log x ^ alpha / Real.log (Real.log x) ^ C \u2264 A x \u2227\n        (A x : \u211d) \u2264 x / Real.log x ^ alpha * Real.log (Real.log x) ^ C := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1086.lean",
+  "name": "erdos_1086.variants.raz_sharir",
+  "stmt": "theorem erdos_1086.variants.raz_sharir :\n    (fun n : \u2115 \u21a6 (g n : \u211d)) =O[atTop] fun n : \u2115 \u21a6 (n : \u211d) ^ (20 / 9 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1095.lean",
+  "name": "erdos_1095.variants.lower_solved",
+  "stmt": "theorem erdos_1095.variants.lower_solved :\n    \u2203 c > 0, (fun k : \u2115 \u21a6 exp (c * log k ^ 2)) =O[atTop] fun k \u21a6 (g k : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1095.lean",
+  "name": "erdos_1095.variants.upper_conjecture",
+  "stmt": "theorem erdos_1095.variants.upper_conjecture :\n    \u2203 f : \u2115 \u2192 \u211d, Tendsto f atTop (\ud835\udcdd 0) \u2227 \u2200\u1da0 k in atTop, g k \u2264 exp (k * (1 + f k)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1100.lean",
+  "name": "erdos_1100.parts.i",
+  "stmt": "theorem erdos_1100.parts.i :\n    \u2200 C : \u211d, {n : \u2115 | (tauPerp n : \u211d) \u2264 C * (\u03c9 n : \u211d)}.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1100.lean",
+  "name": "erdos_1100.parts.ii",
+  "stmt": "theorem erdos_1100.parts.ii :\n    \u00ac \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2200\u1da0 n : \u2115 in atTop, (tauPerp n : \u211d) < Real.exp (Real.log n ^ \u03b5) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1100.lean",
+  "name": "erdos_1100.variants.normal_order",
+  "stmt": "theorem erdos_1100.variants.normal_order : \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192\n    {n : \u2115 | Real.log n ^ (Real.log 3 - 1 - \u03b5) \u2264 (tauPerp n : \u211d) \u2227\n      (tauPerp n : \u211d) \u2264 Real.log n ^ (Real.log 2 - 1 / 2 + \u03b5)}.HasDensity 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1100.lean",
+  "name": "erdos_1100.variants.erdos_simonovits",
+  "stmt": "theorem erdos_1100.variants.erdos_simonovits :\n    (\u2200 r : \u211d, 0 \u2264 r \u2192 r < Real.sqrt 2 \u2192 \u2200\u1da0 k : \u2115 in atTop, r ^ k < (g k : \u211d)) \u2227\n      \u2203 c : \u211d, 0 < c \u2227 \u2200\u1da0 k : \u2115 in atTop, (g k : \u211d) < (2 - c) ^ k := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1106.lean",
+  "name": "erdos_1106.parts.i",
+  "stmt": "theorem erdos_1106.parts.i :\n    Tendsto (fun n \u21a6 #(\u220f i \u2208 Icc 1 n, partitionNumber i).primeFactors) atTop atTop := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1107.lean",
+  "name": "erdos_1107.variants.two",
+  "stmt": "theorem erdos_1107.variants.two : \u2200\u1da0 n in atTop, SumOfRPowerful 2 n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1111.lean",
+  "name": "erdos_1111.variants.nguyen_scott_seymour",
+  "stmt": "theorem erdos_1111.variants.nguyen_scott_seymour :\n    \u2200 t c : \u2115, 1 \u2264 t \u2192 1 \u2264 c \u2192 \u2203 d : \u2115, 1 \u2264 d \u2227\n      \u2200 (V : Type*) [Finite V] (G : SimpleGraph V),\n        (d : \u2115\u221e) \u2264 G.chromaticNumber \u2192 G.CliqueFree t \u2192\n          \u2203 A B : Set V, Anticomplete G A B \u2227\n            A.Nonempty \u2227 (\u2200 v \u2208 A, c \u2264 (A \u2229 G.neighborSet v).ncard) \u2227\n            (c : \u2115\u221e) \u2264 (G.induce B).chromaticNumber := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1115.lean",
+  "name": "erdos_1115",
+  "stmt": "theorem erdos_1115 :\n    \u00ac \u2200 f : \u2102 \u2192 \u2102, Erdos516.OfFiniteOrder f \u2192 (\u00ac \u2203 a : \u2102, \u2200 z, f z = a) \u2192\n      \u2203 \u03b3 : \u211d \u2192 \u2102, IsAsymptoticPath f \u03b3 \u2227\n        \u2203 C : \u211d, \u2200\u1da0 r : \u211d in atTop, lengthInDisc \u03b3 r \u2264 ENNReal.ofReal (C * r) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.parts.i",
+  "stmt": "theorem erdos_1130.parts.i :\n    \u2203 C : \u211d, 0 < C \u2227 \u2200 (n : \u2115) (x : Fin n \u2192 \u211d), 2 \u2264 n \u2192 IsNodeSet x \u2192\n      upsilon x \u2264 C * Real.log n := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.parts.ii",
+  "stmt": "theorem erdos_1130.parts.ii (n : \u2115) :\n    {x : Fin n \u2192 \u211d | IsNodeSet x \u2227 \u2200 y : Fin n \u2192 \u211d, IsNodeSet y \u2192 upsilon y \u2264 upsilon x} =\n      erdos_1130.parts.ii.answer n := by\n  sorry",
+  "tag": "@[category research solved, question value, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.variants.canonical",
+  "stmt": "theorem erdos_1130.variants.canonical (n : \u2115) :\n    {x : Fin n \u2192 \u211d | IsCanonical x \u2227\n      \u2200 y : Fin n \u2192 \u211d, IsCanonical y \u2192 minInteriorGapMax y \u2264 minInteriorGapMax x} =\n        {x | IsCanonical x \u2227 Equioscillates x} := by\n  sorry",
+  "tag": "@[category research solved, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.variants.erdos_inequality",
+  "stmt": "theorem erdos_1130.variants.erdos_inequality (n : \u2115) (x y : Fin n \u2192 \u211d)\n    (hx : IsNodeSet x) (hy : IsMinimiser y) :\n    upsilon x \u2264 lebesgueConstant y := by\n  sorry",
+  "tag": "@[category research solved, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.variants.erdos_inequality_canonical",
+  "stmt": "theorem erdos_1130.variants.erdos_inequality_canonical (n : \u2115) (x y : Fin n \u2192 \u211d)\n    (hx : IsCanonical x) (hy : IsMinimiser y) :\n    minInteriorGapMax x \u2264 lebesgueConstant y := by\n  sorry",
+  "tag": "@[category research solved, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1130.lean",
+  "name": "erdos_1130.variants.log_bound",
+  "stmt": "theorem erdos_1130.variants.log_bound :\n    \u2203 C : \u211d, \u2200 (n : \u2115) (x : Fin n \u2192 \u211d), 1 \u2264 n \u2192 IsNodeSet x \u2192\n      upsilon x \u2264 2 / Real.pi * Real.log n + C := by\n  sorry",
+  "tag": "@[category research solved, AMS 41]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1147.lean",
+  "name": "erdos_1147.variants.almost_every",
+  "stmt": "theorem erdos_1147.variants.almost_every : \u2200 \u03b5 : \u2115 \u2192 \u211d, Tendsto \u03b5 atTop (nhds 0) \u2192\n    \u2200\u1d50 \u03b1 : \u211d, 0 < \u03b1 \u2192 \u00ac (recurrenceSet \u03b1 \u03b5).IsAsymptoticAddBasisOfOrder 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "116.lean",
+  "name": "erdos_116.variants.upper",
+  "stmt": "theorem erdos_116.variants.upper : \u2203 C : \u211d, \u2200 n : \u2115, 3 \u2264 n \u2192\n    \u2203 z : Fin n \u2192 \u2102, (\u2200 i, \u2016z i\u2016 \u2264 1) \u2227\n      volume {w : \u2102 | \u2016\u220f i, (w - z i)\u2016 < 1} \u2264 ENNReal.ofReal (C / Real.log (Real.log n)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "116.lean",
+  "name": "erdos_116.variants.polya",
+  "stmt": "theorem erdos_116.variants.polya (n : \u2115) (z : Fin n \u2192 \u2102) :\n    volume {w : \u2102 | \u2016\u220f i, (w - z i)\u2016 < 1} \u2264 ENNReal.ofReal Real.pi := by\n  sorry",
+  "tag": "@[category research solved, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1164.lean",
+  "name": "erdos_1164",
+  "stmt": "theorem erdos_1164 {\u03a9 : Type*} [MeasureSpace \u03a9] [IsProbabilityMeasure (\u2119 : Measure \u03a9)]\n    {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124} (hX : IsSimpleRandomWalkSteps X) :\n    \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2203 c C : \u211d, 0 < c \u2227 \u2200\u1da0 n : \u2115 in atTop,\n      1 - \u03b5 \u2264 (\u2119 {\u03c9 | c * Real.sqrt (Real.log n) \u2264 Real.log (coveringRadius X n \u03c9) \u2227\n        Real.log (coveringRadius X n \u03c9) \u2264 C * Real.sqrt (Real.log n)}).toReal := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1164.lean",
+  "name": "erdos_1164.variants.dembo_peres_rosen_zeitouni",
+  "stmt": "theorem erdos_1164.variants.dembo_peres_rosen_zeitouni {\u03a9 : Type*} [MeasureSpace \u03a9]\n    [IsProbabilityMeasure (\u2119 : Measure \u03a9)] {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124}\n    (hX : IsSimpleRandomWalkSteps X) (t : \u211d) (ht : 0 < t) :\n    Tendsto (fun n : \u2115 \u21a6\n      (\u2119 {\u03c9 | Covers X \u230aReal.exp (t * Real.log n ^ 2)\u230b\u208a \u03c9 (openDisc n)}).toReal)\n      atTop (\ud835\udcdd (Real.exp (-4 / t))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1165.lean",
+  "name": "erdos_1165",
+  "stmt": "theorem erdos_1165 {\u03a9 : Type*} [MeasureSpace \u03a9] [IsProbabilityMeasure (\u2119 : Measure \u03a9)]\n    {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124} (hX : IsSimpleRandomWalkSteps X) (r : \u2115) (hr : 3 \u2264 r) :\n    \u2119 {\u03c9 | \u2203\u1da0 n in atTop, (favouriteSites X n \u03c9).encard = (r : \u2115\u221e)} = erdos_1165.answer r := by\n  sorry",
+  "tag": "@[category research solved, question value, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1165.lean",
+  "name": "erdos_1165.variants.hao_li_okada_zheng",
+  "stmt": "theorem erdos_1165.variants.hao_li_okada_zheng {\u03a9 : Type*} [MeasureSpace \u03a9]\n    [IsProbabilityMeasure (\u2119 : Measure \u03a9)] {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124} (hX : IsSimpleRandomWalkSteps X) :\n    \u2200\u1d50 \u03c9, limsup (fun n \u21a6 (favouriteSites X n \u03c9).encard) atTop = 3 := by\n  sorry",
+  "tag": "@[category research solved, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1166.lean",
+  "name": "erdos_1166",
+  "stmt": "theorem erdos_1166 {\u03a9 : Type*} [MeasureSpace \u03a9] [IsProbabilityMeasure (\u2119 : Measure \u03a9)]\n    {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124} (hX : IsSimpleRandomWalkSteps X) :\n    \u2203 C : \u2115, \u2200\u1d50 \u03c9, \u2200\u1da0 n : \u2115 in atTop,\n      ((\u22c3 k \u2264 n, favouriteSites X k \u03c9).encard : \u211d\u22650\u221e) \u2264 ENNReal.ofReal (Real.log n ^ C) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1166.lean",
+  "name": "erdos_1166.variants.dembo_peres_rosen_zeitouni",
+  "stmt": "theorem erdos_1166.variants.dembo_peres_rosen_zeitouni {\u03a9 : Type*} [MeasureSpace \u03a9]\n    [IsProbabilityMeasure (\u2119 : Measure \u03a9)] {X : \u2115 \u2192 \u03a9 \u2192 \u2124 \u00d7 \u2124}\n    (hX : IsSimpleRandomWalkSteps X) :\n    \u2200\u1d50 \u03c9, Tendsto (fun n : \u2115 \u21a6 (maxLocalTime X n \u03c9 : \u211d) / Real.log n ^ 2) atTop (\ud835\udcdd (1 / \u03c0)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1168.lean",
+  "name": "under_GCH",
+  "stmt": "theorem under_GCH (hGCH : GCH) : \u00ac CardinalCountableColorRamsey (\u2135_ (\u03c9 + 1)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1169.lean",
+  "name": "hajnal_under_ch",
+  "stmt": "theorem hajnal_under_ch (hCH : \ud835\udd20 = \u2135_ 1) :\n    \u2200 k : \u2115, 3 \u2264 k \u2192 \u00ac OrdinalRamsey ((\u03c9_ 1) ^ (2 : \u2115)) ((\u03c9_ 1) ^ (2 : \u2115)) (k : Ordinal) := by\n  sorry",
+  "tag": "@[category research solved, AMS 3]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1177.lean",
+  "name": "erdos_1177.parts.i",
+  "stmt": "theorem erdos_1177.parts.i :\n    \u2200 (W : Type) [Fintype W] (G : UniformHypergraph W 3),\n    G.HasAvoidingChromaticCardinal \u2135\u2081 \u2192\n      \u2203 (V : Type) (_ : DecidableEq V) (X : UniformHypergraph V 3),\n        X.chromaticCardinal = \u2135\u2081 \u2227 \u00ac G.Appears X \u2227\n          Cardinal.mk V \u2264 (2 : Cardinal) ^ ((2 : Cardinal) ^ \u2135\u2080) := by\n  sorry",
+  "tag": "@[category research solved, AMS 3 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1177.lean",
+  "name": "erdos_1177.parts.ii",
+  "stmt": "theorem erdos_1177.parts.ii :\n    \u00ac \u2200 (W U : Type) [Fintype W] [Fintype U]\n    (G : UniformHypergraph W 3) (H : UniformHypergraph U 3),\n    G.HasAvoidingChromaticCardinal \u2135\u2081 \u2192 H.HasAvoidingChromaticCardinal \u2135\u2081 \u2192\n      \u2203 (V : Type) (_ : DecidableEq V) (X : UniformHypergraph V 3),\n        X.chromaticCardinal = \u2135\u2081 \u2227 \u00ac G.Appears X \u2227 \u00ac H.Appears X := by\n  sorry",
+  "tag": "@[category research solved, AMS 3 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1177.lean",
+  "name": "erdos_1177.parts.iii",
+  "stmt": "theorem erdos_1177.parts.iii :\n    \u2200 (W : Type) [Fintype W] (G : UniformHypergraph W 3)\n    (\u03ba \u03bc : Cardinal), \u2135\u2080 < \u03ba \u2192 \u2135\u2080 < \u03bc \u2192\n      G.HasAvoidingChromaticCardinal \u03ba \u2192 G.HasAvoidingChromaticCardinal \u03bc := by\n  sorry",
+  "tag": "@[category research solved, AMS 3 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1186.lean",
+  "name": "erdos_1186.variants.prs_bounds",
+  "stmt": "theorem erdos_1186.variants.prs_bounds : 1675 / 32768 \u2264 \u03b4 3 \u2227 \u03b4 3 \u2264 117 / 2192 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1189.lean",
+  "name": "erdos_1189.variants.simpson",
+  "stmt": "theorem erdos_1189.variants.simpson (M : Finset \u2115) (hM : IsIrreducibleCoveringSet M) :\n    \u2200 n \u2208 M, n \u2264 2 ^ (M.card - 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1189.lean",
+  "name": "erdos_1189.variants.bbmst",
+  "stmt": "theorem erdos_1189.variants.bbmst (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2200\u1da0 k : \u2115 in atTop, (irreducibleCount k : \u211d) \u2264\n      Real.exp ((4 * Real.sqrt bbmstTau / 3 + \u03b5) *\n        ((k : \u211d) ^ (3 / 2 : \u211d) / Real.sqrt (Real.log k))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "1192.lean",
+  "name": "erdos_1192.variants.renyi",
+  "stmt": "theorem erdos_1192.variants.renyi :\n    \u2200 r \u2265 2, \u2203 A : Set \u2115,\n      ((fun (x : \u2115) \u21a6 \u2211 n \u2208 range (x + 1), (f_r A r n : \u211d) ^ 2) =O[atTop]\n        (fun (x : \u2115) \u21a6 (x : \u211d))) \u2227\n      ((fun (x : \u2115) \u21a6 (x : \u211d) ^ (1 / (r : \u211d))) =O[atTop]\n        (fun (x : \u2115) \u21a6 (count (\u00b7 \u2208 A) x : \u211d))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "124.lean",
+  "name": "erdos124.zero",
+  "stmt": "lemma erdos124.zero :\n    \u2200 D : Finset \u2115, (\u2200 d \u2208 D, 3 \u2264 d) \u2192 1 \u2264 \u2211 d \u2208 D, (d - 1 : \u211a)\u207b\u00b9 \u2192\n      \u2200\u1da0 n in atTop, n \u2208 \u2211 d \u2208 D, sumsOfDistinctPowers d 0 := sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "124.lean",
+  "name": "erdos124.ne_zero_three_four_seven",
+  "stmt": "lemma erdos124.ne_zero_three_four_seven :\n    \u2200\u1da0 n in atTop,\n      n \u2208 sumsOfDistinctPowers 3 1 + sumsOfDistinctPowers 4 1 + sumsOfDistinctPowers 7 1 :=\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "124.lean",
+  "name": "erdos124.melfi_construction",
+  "stmt": "lemma erdos124.melfi_construction {\u03b5 : \u211d} (h\u03b5 : 0 < \u03b5) :\n    \u2203 d : \u2115 \u2192 \u2115, StrictMono d \u2227 2 \u2264 d 0 \u2227\n      Summable (fun i \u21a6 (d i - 1 : \u211d)\u207b\u00b9) \u2227 \u2211' i, (d i - 1 : \u211d)\u207b\u00b9 \u2264 \u03b5 \u2227 \u2200 k \u2260 0, \u2200\u1da0 n in atTop,\n      \u2203 (I : Finset \u2115) (a : \u2115 \u2192 \u2115), (\u2200 i \u2208 I, a i \u2208 sumsOfDistinctPowers (d i) k) \u2227\n        \u2211 i \u2208 I, a i = n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "147.lean",
+  "name": "erdos_147.variants.janzer_even",
+  "stmt": "theorem erdos_147.variants.janzer_even (r : \u2115) (hr : 4 \u2264 r) (heven : Even r) (\u03b5 : \u211d)\n    (h\u03b5 : 0 < \u03b5) :\n    \u2203 (q : \u2115) (H : SimpleGraph (Fin q)), 0 < q \u2227 H.IsBipartite \u2227 H.IsRegularOfDegree r \u2227\n      (fun n : \u2115 => (extremalNumber n H : \u211d)) =O[atTop]\n        fun n : \u2115 => (n : \u211d) ^ (2 - 2 / (r : \u211d) + \u03b5) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "147.lean",
+  "name": "erdos_147.variants.cubic",
+  "stmt": "theorem erdos_147.variants.cubic (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2203 (q : \u2115) (H : SimpleGraph (Fin q)), 0 < q \u2227 H.IsBipartite \u2227 H.IsRegularOfDegree 3 \u2227\n      (fun n : \u2115 => (extremalNumber n H : \u211d)) =O[atTop]\n        fun n : \u2115 => (n : \u211d) ^ (4 / 3 + \u03b5 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "165.lean",
+  "name": "erdos_165.variants.lower",
+  "stmt": "theorem erdos_165.variants.lower :\n    \u2200 \u03b5 > (0 : \u211d), \u2200\u1da0 k : \u2115 in atTop,\n      (1 / 2 - \u03b5) * (k : \u211d) ^ 2 / Real.log k \u2264 (R(3, k) : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "166.lean",
+  "name": "erdos_166.variants.mattheus_verstraete",
+  "stmt": "theorem erdos_166.variants.mattheus_verstraete :\n    \u2203 C : \u211d, 0 < C \u2227 \u2200\u1da0 (k : \u2115) in atTop,\n      (SimpleGraph.classicalRamsey 4 k : \u211d) \u2265 C * (k : \u211d) ^ 3 / (Real.log k) ^ 4 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "180.lean",
+  "name": "erdos_180",
+  "stmt": "theorem erdos_180 :\n    \u00ac \u2200 family : Finset FiniteGraph,\n      family.Nonempty \u2192 IsCyclicFamily family \u2192 IsCompactFamily family := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "186.lean",
+  "name": "erdos_186",
+  "stmt": "theorem erdos_186 :\n    Tendsto (fun N : \u2115 \u21a6 Real.log (F N) / Real.log N) atTop (\ud835\udcdd (1 / 4)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "186.lean",
+  "name": "erdos_186.variants.pham_zakharov",
+  "stmt": "theorem erdos_186.variants.pham_zakharov :\n    \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2200\u1da0 N : \u2115 in atTop, (F N : \u211d) \u2264 (N : \u211d) ^ ((1 : \u211d) / 4 + \u03b5) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "186.lean",
+  "name": "erdos_186.variants.erdos_sarkozy",
+  "stmt": "theorem erdos_186.variants.erdos_sarkozy :\n    \u2203 C : \u211d, 0 < C \u2227 \u2200\u1da0 N : \u2115 in atTop, (F N : \u211d) \u2264 C * Real.sqrt ((N : \u211d) * Real.log N) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "191.lean",
+  "name": "erdos_191.variants.conlon_fox_sudakov",
+  "stmt": "theorem erdos_191.variants.conlon_fox_sudakov : \u2200\u1da0 n : \u2115 in atTop,\n    \u2200 G : SimpleGraph (Finset.Icc 2 n), \u2203 X : Finset (Finset.Icc 2 n),\n      (G.IsClique X \u2228 G.IsIndepSet X) \u2227\n        2 ^ (-8 : \u2124) * Real.log (Real.log (Real.log n)) \u2264 \u2211 x \u2208 X, 1 / Real.log (x : \u2115) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "191.lean",
+  "name": "erdos_191.variants.rodl_upper",
+  "stmt": "theorem erdos_191.variants.rodl_upper : \u2203 c : \u211d, \u2200\u1da0 n : \u2115 in atTop,\n    \u2203 G : SimpleGraph (Finset.Icc 2 n), \u2200 X : Finset (Finset.Icc 2 n),\n      G.IsClique X \u2228 G.IsIndepSet X \u2192\n        \u2211 x \u2208 X, 1 / Real.log (x : \u2115) \u2264 c * Real.log (Real.log (Real.log n)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "202.lean",
+  "name": "erdos_202.variants.erdos_szemeredi",
+  "stmt": "theorem erdos_202.variants.erdos_szemeredi :\n    (fun N => (f N : \u211d)) =o[atTop] (fun N : \u2115 => (N : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "214.lean",
+  "name": "erdos_214.variants.juhasz",
+  "stmt": "theorem erdos_214.variants.juhasz : HasRedCopies 4 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "214.lean",
+  "name": "erdos_214.variants.bounds",
+  "stmt": "theorem erdos_214.variants.bounds : 4 \u2264 k \u2227 k \u2264 7 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "228.lean",
+  "name": "erdos_228",
+  "stmt": "theorem erdos_228 :\n    \u2203 (c\u2081 : \u211d) (c\u2082 : \u211d), \u2200\u1da0 n : \u2115 in Filter.atTop,\n    \u2203 p : Polynomial \u2102, p.degree = n \u2227\n    (\u2200 i \u2264 n, p.coeff i = 1 \u2228 p.coeff i = -1) \u2227\n    \u2200 z : \u2102, \u2016z\u2016 = 1 \u2192\n    ( \u221an < c\u2081 * \u2016p.eval z\u2016 \u2227 \u2016p.eval z\u2016 < c\u2082 * \u221an ) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5 12 41] -- TODO(lezeau): I'm a little unhappy with the `41` tag",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "229.lean",
+  "name": "theorem_1",
+  "stmt": "theorem theorem_1\n    {S : \u2115 \u2192 Set \u2102}\n    (h : \u2200 (k), derivedSet (S k) = \u2205) :\n  letI := Polynomial.algebraPi \u2102 \u2102 \u2102\n  \u2203 (f : \u2102 \u2192 \u2102) (n : \u2115 \u2192 \u2115),\n    Differentiable \u2102 f \u2227 Transcendental (Polynomial \u2102) f \u2227 \u2200 k, 0 < n k \u2227 \u2200 {z} (_: z \u2208 S k),\n      iteratedDeriv (n k) f z = 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "230.lean",
+  "name": "erdos_230.variants.ultraflat",
+  "stmt": "theorem erdos_230.variants.ultraflat : \u2203 a : (n : \u2115) \u2192 Fin n \u2192 \u2102, (\u2200 n k, \u2016a n k\u2016 = 1) \u2227\n    Tendsto (fun n : \u2115 => \u2a06 z : Metric.sphere (0 : \u2102) 1,\n      |\u2016\u2211 k : Fin n, a n k * (z : \u2102) ^ ((k : \u2115) + 1)\u2016 / \u221an - 1|) atTop (\ud835\udcdd 0) := by\n  sorry",
+  "tag": "@[category research solved, AMS 30 42]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "233.lean",
+  "name": "erdos_233.variants.upper_bound_unconditional",
+  "stmt": "theorem erdos_233.variants.upper_bound_unconditional :\n    (fun N => ((\u2211 n \u2208 Finset.range N, (primeGap n) ^ 2) : \u211d)) =O[atTop] fun N => N * (log N)^4 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "238.lean",
+  "name": "erdos_238.variants.small_c1",
+  "stmt": "theorem erdos_238.variants.small_c1 : \u2200 c\u2082 > 0, \u2200\u1da0 c\u2081 in \ud835\udcdd[>] 0, \u2200\u1da0 (x : \u211d) in atTop, \u2203 (k : \u2115),\n    c\u2081 * log x < k \u2227 \u2203 f : Fin k \u2192 \u2115, \u2203 m, (\u2200 i, f i \u2264 x \u2227 f i = (m + i.1).nth Nat.Prime)\n    \u2227 \u2200 i : Fin (k - 1), c\u2082 < primeGap (m + i.1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "240.lean",
+  "name": "erdos_240.variants.tijdeman_epsilon",
+  "stmt": "theorem erdos_240.variants.tijdeman_epsilon (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2203 P : Set \u2115, P.Infinite \u2227 P \u2286 {p : \u2115 | p.Prime} \u2227\n      (fun i \u21a6 (a P i : \u211d) ^ (1 - \u03b5)) =O[atTop] (fun i \u21a6 ((a P (i + 1) - a P i : \u2115) : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "240.lean",
+  "name": "erdos_240.variants.finite",
+  "stmt": "theorem erdos_240.variants.finite {P : Set \u2115} (hP : P.Finite) (hne : P.Nonempty)\n    (hpr : P \u2286 {p : \u2115 | p.Prime}) :\n    Tendsto (fun i \u21a6 a P (i + 1) - a P i) atTop atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "240.lean",
+  "name": "erdos_240.variants.tijdeman_finite",
+  "stmt": "theorem erdos_240.variants.tijdeman_finite {P : Set \u2115} (hP : P.Finite) (hne : P.Nonempty)\n    (hpr : P \u2286 {p : \u2115 | p.Prime}) :\n    \u2203 C : \u211d, 0 < C \u2227\n      (fun i \u21a6 (a P i : \u211d) / Real.log (a P i : \u211d) ^ C) =O[atTop]\n        (fun i \u21a6 ((a P (i + 1) - a P i : \u2115) : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "252.lean",
+  "name": "erdos_252.variants.schinzel",
+  "stmt": "theorem erdos_252.variants.schinzel (hs : \u2200 (fs : Finset (Polynomial \u2124)),\n    (\u2200 f \u2208 fs, BunyakovskyCondition f) \u2192 SchinzelCondition fs \u2192\n    Infinite \u2191{n | \u2200 f \u2208 fs, Prime (Polynomial.eval (\u2191n) f).natAbs}) :\n    \u2200 k, Irrational (erdos_252_sum k) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "252.lean",
+  "name": "erdos_252.variants.prime_tuples",
+  "stmt": "theorem erdos_252.variants.prime_tuples {k : \u2115} (hk : 4 \u2264 k) (hp : \u2200 (a : Fin k \u2192 \u2115+)\n    (b : Fin k \u2192 \u2115) (hab : \u2200 p, p.Prime \u2192 \u2203 n, \u00ac p \u2223 \u220f i, (a i * n + b i)),\n    Set.Infinite {n | \u2200 i : Fin k, (a i * n + b i).Prime} ) :\n    Irrational (erdos_252_sum k) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "254.lean",
+  "name": "erdos_254.variants.cassels",
+  "stmt": "theorem erdos_254.variants.cassels :\n    \u2200 (A : Set \u2115),\n      (Tendsto (fun x : \u2115 \u21a6 (((A \u2229 Icc 1 (2 * x)).ncard : \u211d) -\n        ((A \u2229 Icc 1 x).ncard : \u211d)) / Real.log (Real.log x)) atTop atTop) \u2227\n      (\u2200 \u03b8 : \u211d, 0 < \u03b8 \u2192 \u03b8 < 1 \u2192 \u00ac Summable (fun n : A \u21a6 (distToNearestInt (\u03b8 * (n : \u211d)))^2)) \u2192\n        \u2200\u1da0 m in atTop, IsSumOfDistinct A m := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "258.lean",
+  "name": "erdos_258.variants.monotone",
+  "stmt": "theorem erdos_258.variants.monotone :\n    \u2200 (a : \u2115 \u2192 \u2115), (\u2200 n, 2 \u2264 a n) \u2192 Monotone a \u2192\n    Filter.Tendsto a Filter.atTop Filter.atTop \u2192\n    Irrational (\u2211' (n : \u2115), ((n + 1).divisors.card / \u220f i \u2208 Finset.Icc 1 (n + 1), a i)) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "283.lean",
+  "name": "erdos_283.variants.graham_alpha",
+  "stmt": "theorem erdos_283.variants.graham_alpha :\n  \u2200 (p : \u211a[X]) (\u03b1 : \u211a),\n    (\u2200 n : \u2124, \u2203 z : \u2124, p.eval (n : \u211a) = z) \u2192\n    0 < p.leadingCoeff \u2192\n    (\u00ac \u2203 (d : \u2124), d \u2265 2 \u2227 \u2200 (n : \u2124), n \u2265 1 \u2192 \u2203 z : \u2124, p.eval (n : \u211a) = d * z) \u2192\n    \u03b1 > 0 \u2192\n    \u2200\u1da0 (m : \u2115) in atTop,\n      \u2203 S : Finset \u2115, (\u2200 n \u2208 S, 1 \u2264 n) \u2227\n        (\u2211 n \u2208 S, (1 / (n : \u211a))) = \u03b1 \u2227\n        (\u2211 n \u2208 S, p.eval (n : \u211a)) = (m : \u211a) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "283.lean",
+  "name": "erdos_283.variants.cassels",
+  "stmt": "theorem erdos_283.variants.cassels :\n  \u2200 (p : \u211a[X]),\n    (\u2200 n : \u2124, \u2203 z : \u2124, p.eval (n : \u211a) = z) \u2192\n    0 < p.leadingCoeff \u2192\n    (\u00ac \u2203 (d : \u2124), d \u2265 2 \u2227 \u2200 (n : \u2124), n \u2265 1 \u2192 \u2203 z : \u2124, p.eval (n : \u211a) = d * z) \u2192\n    \u2200\u1da0 (m : \u2115) in atTop,\n      \u2203 S : Finset \u2115, (\u2200 n \u2208 S, 1 \u2264 n) \u2227\n        (\u2211 n \u2208 S, p.eval (n : \u211a)) = (m : \u211a) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "283.lean",
+  "name": "erdos_283.variants.alekseyev",
+  "stmt": "theorem erdos_283.variants.alekseyev :\n  \u2200 (m : \u2115), m > 8542 \u2192\n    \u2203 S : Finset \u2115, (\u2200 n \u2208 S, 1 \u2264 n) \u2227\n      (\u2211 n \u2208 S, (1 / (n : \u211a))) = 1 \u2227\n      (\u2211 n \u2208 S, (n : \u2124)^2) = (m : \u2124) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "283.lean",
+  "name": "erdos_283.variants.van_doorn_quadratic",
+  "stmt": "theorem erdos_283.variants.van_doorn_quadratic :\n  \u2200 b : \u2124, 1 \u2264 b \u2192 b \u2264 800 \u2192 Condition (X^2 + C (b : \u211a)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "285.lean",
+  "name": "erdos_285",
+  "stmt": "theorem erdos_285 :\n    \u2200 f : \u2115 \u2192 \u2115,\n    \u2200 S : Set \u2115,\n    \u2200 hS : S = {k | \u2203 (n : Fin k.succ \u2192 \u2115), StrictMono n \u2227 0 \u2209 Set.range n \u2227\n      1 = \u2211 i, (1 : \u211d) / n i },\n    \u2200 h : \u2200 k \u2208 S,\n      IsLeast\n        { n (Fin.last k) | (n : Fin k.succ \u2192 \u2115) (_ : StrictMono n) (_ : 0 \u2209 Set.range n)\n          (_ : 1 = \u2211 i, (1 : \u211d) / n i) }\n        (f k),\n    \u2203 (o : \u2115 \u2192 \u211d) (_ : o =o[atTop] (1 : \u2115 \u2192 \u211d)),\n      \u2200 k \u2208 S, f k = (1 + o k) * rexp 1 / (rexp 1 - 1) * (k + 1) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "294.lean",
+  "name": "erdos_294",
+  "stmt": "theorem erdos_294 :\n    (\u2203 K : \u211d, (fun N : \u2115 => (N : \u211d) / (Real.log N * Real.log (Real.log N) ^ 3 *\n        Real.log (Real.log (Real.log N)) ^ K)) \u226a (fun N : \u2115 => (t N : \u211d))) \u2227\n    ((fun N : \u2115 => (t N : \u211d)) \u226a (fun N : \u2115 => (N : \u211d) / Real.log N)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "297.lean",
+  "name": "erdos_297",
+  "stmt": "theorem erdos_297 : (\u2203! l : \u211d, massIntegral l = 1) \u2227\n    Tendsto (fun N : \u2115 => Real.logb 2 (count 1 N) / N) atTop (\ud835\udcdd erdos_297.answer) := by\n  sorry",
+  "tag": "@[category research solved, question value, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "297.lean",
+  "name": "erdos_297.variants.general",
+  "stmt": "theorem erdos_297.variants.general (x : \u211a) (hx : 0 < x) : (\u2203! l : \u211d, massIntegral l = x) \u2227\n    Tendsto (fun N : \u2115 => Real.logb 2 (count x N) / N) atTop (\ud835\udcdd (exponentOf x)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "305.lean",
+  "name": "erdos_305.variants.yokota",
+  "stmt": "theorem erdos_305.variants.yokota : \u2203 C : \u211d, 0 < C \u2227 \u2200\u1da0 b : \u2115 in atTop,\n    (Dmax b : \u211d) \u2264 C * b * log b * log (log b) ^ 4 * log (log (log b)) ^ 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "305.lean",
+  "name": "erdos_305.variants.liu_sawhney",
+  "stmt": "theorem erdos_305.variants.liu_sawhney : \u2203 C K : \u211d, 0 < C \u2227 \u2200\u1da0 b : \u2115 in atTop,\n    (Dmax b : \u211d) \u2264 C * b * log b * log (log b) ^ 3 * log (log (log b)) ^ K := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "310.lean",
+  "name": "erdos_310.variants.liu_sawhney",
+  "stmt": "theorem erdos_310.variants.liu_sawhney : \u2203 C : \u211d, \u2200 \u03b5 : \u211d, 0 < \u03b5 \u2192 \u2200\u1da0 N : \u2115 in Filter.atTop,\n    \u2200 \u03b1 : \u211d, Real.log N ^ (-(1 / 7 : \u211d) + \u03b5) \u2264 \u03b1 \u2192 \u03b1 \u2264 1 / 2 \u2192\n      \u2200 A \u2286 Finset.Icc 1 N, \u03b1 * N \u2264 A.card \u2192\n        \u2203 S \u2286 A, \u2203 a b : \u2115, 0 < a \u2227 a \u2264 b \u2227 (b : \u211d) \u2264 Real.exp (C / \u03b1) \u2227\n          \u2211 n \u2208 S, (1 / n : \u211a) = a / b := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "319.lean",
+  "name": "erdos_319.variants.isTheta",
+  "stmt": "theorem erdos_319.variants.isTheta (N : \u2115) (c : \u2115 \u2192 \u211d)\n    (h : \u2200 N, IsGreatest\n    { (#A : \u211d) | (A) (_ : A \u2286 Finset.Icc 1 N)\n      (_ : \u2203 \u03b4 : \u2115 \u2192 \u2124\u02e3, \u2211 n \u2208 A, (\u03b4 n : \u211a) / n = 0 \u2227\n        \u2200 A' \u2282 A, A'.Nonempty \u2192 \u2211 n \u2208 A', (\u03b4 n : \u211a) / n \u2260 0) } (c N)) :\n    c =\u0398[atTop] erdos_319.variants.isTheta.answer := by\n  sorry",
+  "tag": "@[category research solved, question value, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "319.lean",
+  "name": "erdos_319.variants.lb",
+  "stmt": "theorem erdos_319.variants.lb : \u2203 (o : \u2115 \u2192 \u211d), (o =o[atTop] (1 : \u2115 \u2192 \u211d)) \u2227\n    \u2200\u1da0 N in atTop, (1 - 1 / rexp 1 + o N) * N \u2264 sSup { (#A : \u211d) | (A) (_ : A \u2286 Finset.Icc 1 N)\n      (_ : \u2203 \u03b4 : \u2115 \u2192 \u2124\u02e3, \u2211 n \u2208 A, (\u03b4 n : \u211a) / n = 0 \u2227\n        \u2200 A' \u2282 A, A'.Nonempty \u2192 \u2211 n \u2208 A', (\u03b4 n : \u211a) / n \u2260 0) } := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "32.lean",
+  "name": "erdos_32.variants.log_squared",
+  "stmt": "theorem erdos_32.variants.log_squared : \u2203 A : Set \u2115,\n    IsAdditiveComplementToPrimes A \u2227\n    (fun N => (((Finset.Icc 1 N).filter (\u00b7 \u2208 A)).card : \u211d)) =O[atTop]\n      fun N => (Real.log N) ^ 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "32.lean",
+  "name": "erdos_32.variants.liminf_gt_one",
+  "stmt": "theorem erdos_32.variants.liminf_gt_one : \u2200 A : Set \u2115,\n    IsAdditiveComplementToPrimes A \u2192\n    (1 : EReal) < liminf (fun N => (((Finset.Icc 1 N).filter (\u00b7 \u2208 A)).card / Real.log N : EReal))\n      atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "32.lean",
+  "name": "erdos_32.variants.ruzsa",
+  "stmt": "theorem erdos_32.variants.ruzsa : \u2200 A : Set \u2115,\n    IsAdditiveComplementToPrimes A \u2192\n    (Real.exp Real.eulerMascheroniConstant : EReal) \u2264\n      liminf (fun N => (((Finset.Icc 1 N).filter (\u00b7 \u2208 A)).card / Real.log N : EReal)) atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "323.lean",
+  "name": "erdos_323.variants.k_eq_2",
+  "stmt": "theorem erdos_323.variants.k_eq_2 :\n    \u2203 c > 0, (fun (x : \u2115) \u21a6 (f 2 2 x : \u211d)) ~[atTop]\n      (fun (x : \u2115) \u21a6 c * (x : \u211d) / Real.sqrt (Real.log (x : \u211d))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "325.lean",
+  "name": "erdos_325.variants.wooley",
+  "stmt": "theorem erdos_325.variants.wooley :\n    (fun x : \u2115 => (x : \u211d) ^ (0.91709477 : \u211d)) =O[atTop]\n      (fun x => (cardIsSumThreePowerBelow 3 x : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "337.lean",
+  "name": "erdos_337.variants.h_fold",
+  "stmt": "theorem erdos_337.variants.h_fold : \u2200 h : \u2115, 2 \u2264 h \u2192\n    \u2203 A : Set \u2115, A.IsAsymptoticAddBasis \u2227\n      (fun N : \u2115 \u21a6 ((A \u2229 Icc 1 N).ncard : \u211d)) =o[atTop] (fun N : \u2115 \u21a6 (N : \u211d)) \u2227\n      \u00ac Tendsto (fun N : \u2115 \u21a6\n          ((h \u2022 A \u2229 Icc 1 N).ncard : \u211d) / ((A \u2229 Icc 1 N).ncard : \u211d))\n        atTop atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "348.lean",
+  "name": "erdos_348",
+  "stmt": "theorem erdos_348 :\n    { (m, n) | (m) (n) (_ : m < n) (a : \u2115 \u2192 \u2115) (_ : Monotone a)\n      (_ : \u2200 s, s.card = m \u2192 IsAddCompleteNatSeq' (Function.updateFinset a s 0))\n        (_ : \u2200 t, t.card = n \u2192 \u00acIsAddCompleteNatSeq' (Function.updateFinset a t 0)) } =\n    erdos_348.answer := by\n  sorry",
+  "tag": "@[category research solved, question value, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "357.lean",
+  "name": "erdos_357.variants.weisenberg",
+  "stmt": "theorem erdos_357.variants.weisenberg : \u2203 o : \u2115 \u2192 \u211d, o =o[atTop] (1 : \u2115 \u2192 \u211d) \u2227\n    \u2200\u1da0 n in atTop, (2 + o n) * \u221an \u2264 f n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "357.lean",
+  "name": "erdos_357.variants.infinite_set_lower_density",
+  "stmt": "theorem erdos_357.variants.infinite_set_lower_density (A : \u2115 \u2192 \u2115) (hA : StrictMono A)\n    (hA : HasDistinctSums A) : (Set.range A).lowerDensity = 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "357.lean",
+  "name": "erdos_357.variants.hegyvari",
+  "stmt": "theorem erdos_357.variants.hegyvari : \u2203 (o o' : \u2115 \u2192 \u211d), o =o[atTop] (1 : \u2115 \u2192 \u211d) \u2227\n    o' =o[atTop] (1 : \u2115 \u2192 \u211d) \u2227\n      \u2200\u1da0 n in atTop, (g n : \u211d) \u2208 Set.Icc ((1 / 3 + o n) * n) ((2 / 3 + o' n)*n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "368.lean",
+  "name": "erdos_368.variants.tendsto",
+  "stmt": "theorem erdos_368.variants.tendsto : Tendsto F atTop atTop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "375.lean",
+  "name": "erdos_375.variants.bounded_gap",
+  "stmt": "theorem erdos_375.variants.bounded_gap : Erdos375Prop \u2192\n    \u2203 c > 0, \u2200\u1da0 n in atTop, (n + 1).nth Nat.Prime - n.nth Nat.Prime\n    < (n.nth Nat.Prime : \u211d) ^ (1 / (2 : \u211d) - c) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "375.lean",
+  "name": "erdos_375.variants.log",
+  "stmt": "theorem erdos_375.variants.log : \u2203 c > 0, \u2200 n k : \u2115,\n    k < c * (Real.log n / (Real.log (Real.log n))) ^ 3 \u2192 (\u2200 i < k, \u00ac (n + i + 1).Prime) \u2192\n    \u2203 p : Fin k \u2192 \u2115, p.Injective \u2227 \u2200 i, (p i).Prime \u2227 p i \u2223 n + i + 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "377.lean",
+  "name": "erdos_377.variants.ub",
+  "stmt": "theorem erdos_377.variants.ub : \u2203 c < (1 : \u211d),\n      \u2200\u1da0 n in atTop, sumInvPrimesNotDvdCentralBinom n \u2264 c * (n : \u211d).log.log := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "392.lean",
+  "name": "erdos_392.variants.lower",
+  "stmt": "theorem erdos_392.variants.lower (A : \u2115 \u2192 \u2115)\n    (hA : \u2200 n > 0, IsLeast\n      { t + 1 | (t) (_ : \u2203 a : Fin (t + 1) \u2192 \u2115, (n)! = \u220f i, a i \u2227\n        Monotone a \u2227 a (Fin.last t) \u2264 n) } (A n)) :\n    (fun (n : \u2115) => (A n - n + n / Real.log n : \u211d)) =o[atTop] fun n => n / Real.log n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "402.lean",
+  "name": "erdos_402",
+  "stmt": "theorem erdos_402 (A : Finset \u2115) (h\u2081 : 0 \u2209 A) (h\u2082 : A.Nonempty) : \u2203 a \u2208 A, \u2203 b \u2208 A,\n    a.gcd b \u2264 (a / A.card : \u211a) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "402.lean",
+  "name": "erdos_402.variants.equality",
+  "stmt": "theorem erdos_402.variants.equality (A : Finset \u2115) (h\u2081 : 0 \u2209 A) (h\u2082 : A.Nonempty)\n    (h\u2083 : A.gcd id = 1)\n    (h : \u2200 a \u2208 A, \u2200 b \u2208 A, (a / A.card : \u211a) \u2264 a.gcd b) :\n    A = Finset.Icc 1 A.card \u2228\n    A = (Finset.Icc 1 A.card).image ((Finset.Icc 1 A.card).lcm id / \u00b7) \u2228\n    A = {2, 3, 4, 6} := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "402.lean",
+  "name": "erdos_402.variants.szegedy_zaharescu_weak",
+  "stmt": "theorem erdos_402.variants.szegedy_zaharescu_weak : \u2200\u1da0 n in atTop,\n    \u2200 (A : Finset \u2115), A.card = n \u2192 0 \u2209 A \u2192\n      (n \u2264 (A \u00d7\u02e2 A).sup (fun x => x.1 / x.1.gcd x.2)) \u2227\n      (n = (A \u00d7\u02e2 A).sup (fun x => x.1 / x.1.gcd x.2) \u2194\n        \u2203 k > 0, A = (Finset.Icc 1 n).image (k * \u00b7) \u2228\n          A = (Finset.Icc 1 n).image (k * (Finset.Icc 1 n).lcm id / \u00b7)):= by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "405.lean",
+  "name": "erdos_405",
+  "stmt": "theorem erdos_405 :\n    Set.Finite { x : \u2115 \u00d7 \u2115 \u00d7 \u2115 | let (a, k, p) := x; p.Prime \u2227 Odd p \u2227\n      Nat.factorial (p - 1) + a ^ (p - 1) = p ^ k} := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "405.lean",
+  "name": "erdos_405.variants.yu_liu",
+  "stmt": "theorem erdos_405.variants.yu_liu :\n    { x : \u2115 \u00d7 \u2115 \u00d7 \u2115 | let (a, k, p) := x; p.Prime \u2227 Odd p \u2227\n      Nat.factorial (p - 1) + a ^ (p - 1) = p ^ k } =\n    {(1, 1, 3), (5, 3, 3), (1, 2, 5)} := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "408.lean",
+  "name": "erdos_408.variants.ford_konyagin_luca",
+  "stmt": "theorem erdos_408.variants.ford_konyagin_luca (\u03b5 \u03b4 : \u211d) (h\u03b5 : 0 < \u03b5) (h\u03b4 : 0 < \u03b4) :\n    \u2203 k : \u2115, \u2200\u1da0 x : \u211d in atTop, (1 - \u03b5) * x \u2264\n      ((Finset.Icc 1 \u230ax\u230b\u208a).filter fun n \u21a6\n        ((Nat.totient^[k] n).maxPrimeFac : \u211d) \u2264 x ^ \u03b4).card := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "420.lean",
+  "name": "erdos_420.variants.pow_four_ninths",
+  "stmt": "theorem erdos_420.variants.pow_four_ninths :\n    \u2200\u1da0 n : \u2115 in atTop, 2 \u2264 F (fun m \u21a6 (m : \u211d) ^ (4 / 9 : \u211d)) n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "43.lean",
+  "name": "erdos_43.parts.i",
+  "stmt": "theorem erdos_43.parts.i :\n    \u00ac \u2203 C : \u211d, \u2200\u1da0 N in Filter.atTop, \u2200 (A B : Finset \u2115),\n      A \u2286 Finset.Icc 1 N \u2192\n      B \u2286 Finset.Icc 1 N \u2192\n      IsSidon (A : Set \u2115) \u2192\n      IsSidon (B : Set \u2115) \u2192\n      (A - A) \u2229 (B - B) = {0} \u2192\n      ((A.card.choose 2 + B.card.choose 2 : \u2115) : \u211d) \u2264 ((f N).choose 2 : \u211d) + C := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "437.lean",
+  "name": "erdos_437.variants.little_o",
+  "stmt": "theorem erdos_437.variants.little_o :\n    (fun x : \u2115 \u21a6 (L x : \u211d)) =o[atTop] fun x : \u2115 \u21a6 (x : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "437.lean",
+  "name": "erdos_437.variants.tao",
+  "stmt": "theorem erdos_437.variants.tao :\n    \u2203 o\u2081 o\u2082 : \u2115 \u2192 \u211d, Tendsto o\u2081 atTop (nhds 0) \u2227 Tendsto o\u2082 atTop (nhds 0) \u2227\n      \u2200\u1da0 x : \u2115 in atTop,\n        x * exp (-(\u221a2 + o\u2081 x) * \u221a(log x * log (log x))) \u2264 L x \u2227\n        L x \u2264 x * exp (-((\u221a2)\u207b\u00b9 + o\u2082 x) * \u221a(log x * log (log x))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "442.lean",
+  "name": "erdos_442.variants.tao",
+  "stmt": "theorem erdos_442.variants.tao :\n    \u2203 (A : Set \u2115) (f : \u211d \u2192 \u211d) (C: \u211d) (hC : 0 < C) (hf : f =o[atTop] (1 : \u211d \u2192 \u211d)),\n      \u2200\u1da0 (x : \u211d) in atTop,\n        \u2211 n \u2208 (A \u2229 Icc 1 \u230ax\u230b\u208a : Set \u2115), (1 : \u211d) / n =\n          Real.exp ((1 / 2 + f x) * \u221ax.maxLogOne.maxLogOne * x.maxLogOne.maxLogOne.maxLogOne) \u2227\n        |\u2211 nm \u2208 ((A \u2229 Icc 1 \u230ax\u230b\u208a) \u00d7\u02e2 (A \u2229 Icc 1 \u230ax\u230b\u208a)).toFinset, (1 : \u211d) / nm.1.lcm nm.2| \u2264\n          C * (\u2211 n \u2208 (A \u2229 Icc 1 \u230ax\u230b\u208a : Set \u2115), (1 : \u211d) / n) ^ 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "445.lean",
+  "name": "erdos_445.variants.heath_brown",
+  "stmt": "theorem erdos_445.variants.heath_brown :\n    \u2200 c : \u211d, c > 3 / 4 \u2192\n      \u2200\u1da0 p : \u2115 in atTop, p.Prime \u2192 \u2200 n : \u2115, Erdos445Prop c p n := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "447.lean",
+  "name": "erdos_447.parts.i",
+  "stmt": "theorem erdos_447.parts.i :\n    (fun n : \u2115 => (maxUnionFree n : \u211d)) =o[atTop] (fun n : \u2115 => (2 : \u211d) ^ n) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "448.lean",
+  "name": "erdos_448.variants.erdos_tenenbaum",
+  "stmt": "theorem erdos_448.variants.erdos_tenenbaum :\n    Tendsto\n      (fun \u03b5 : \u211d =>\n        Real.log ({n : \u2115 | (tauPlus n : \u211d) < \u03b5 * (n.divisors.card : \u211d)}.upperDensity) / Real.log \u03b5)\n      (\ud835\udcdd[>] (0 : \u211d)) (\ud835\udcdd (1 : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "448.lean",
+  "name": "erdos_448.variants.hall_tenenbaum_upper_bound",
+  "stmt": "theorem erdos_448.variants.hall_tenenbaum_upper_bound :\n    (fun \u03b5 : \u211d => ({n : \u2115 | (tauPlus n : \u211d) < \u03b5 * (n.divisors.card : \u211d)}).upperDensity)\n      =O[\ud835\udcdd[>] (0 : \u211d)] (fun \u03b5 : \u211d => \u03b5 * Real.log (2 / \u03b5)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "448.lean",
+  "name": "erdos_448.variants.hall_tenenbaum_distribution",
+  "stmt": "theorem erdos_448.variants.hall_tenenbaum_distribution :\n    \u2203 F : \u211d \u2192 \u211d, Monotone F \u2227 Tendsto F atBot (\ud835\udcdd 0) \u2227 Tendsto F atTop (\ud835\udcdd 1) \u2227\n      \u2200 z : \u211d, ContinuousAt F z \u2192\n        {n : \u2115 | (tauPlus n : \u211d) / (n.divisors.card : \u211d) \u2264 z}.HasDensity (F z) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "448.lean",
+  "name": "erdos_448.variants.ford",
+  "stmt": "theorem erdos_448.variants.ford :\n    (fun x : \u2115 => \u2211 n \u2208 Finset.Icc 1 x, (tauPlus n : \u211d))\n      =\u0398[atTop]\n      (fun x : \u2115 =>\n        let \u03b1 : \u211d := 1 - (1 + Real.log (Real.log 2)) / Real.log 2\n        (x : \u211d) * Real.log (x : \u211d) ^ (1 - \u03b1)\n          / Real.log (Real.log (x : \u211d)) ^ ((3 : \u211d) / 2)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "50.lean",
+  "name": "erdos_50_schoenberg",
+  "stmt": "theorem erdos_50_schoenberg : \u2203 f : \u211d \u2192 \u211d, IsDistributionOfPhiRatio f := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "505.lean",
+  "name": "erdos_505.small_dim",
+  "stmt": "theorem erdos_505.small_dim (n : \u2115) (hn : n \u2264 3) : BorsukConjecture n := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "516.lean",
+  "name": "erdos_516.variants.limsup_ratio_eq_one",
+  "stmt": "theorem erdos_516.variants.limsup_ratio_eq_one {f : \u2102 \u2192 \u2102} {n : \u2115 \u2192 \u2115} (hmono : StrictMono n)\n    (hn : \u2203 c > (0 : \u211d), \u2200 k, n k > k * log k ^ (2 + c)) {a : \u2115 \u2192 \u2102} (ha : \u2200 n, a n \u2260 0)\n    (hfn : \u2200 z, HasSum (fun k => a k * z ^ n k) (f z)) :\n    limsup (fun r => ratio r f) atTop = 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 30]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "522.lean",
+  "name": "erdos_522.variants.number_real_roots",
+  "stmt": "theorem erdos_522.variants.number_real_roots : \u2203 p o : \u2115 \u2192 \u211d,\n    atTop.Tendsto o (\ud835\udcdd 0) \u2227 atTop.Tendsto p (\ud835\udcdd 0) \u2227\n    \u2200 (\u03a9 : Type*) [MeasureSpace \u03a9] [IsProbabilityMeasure (\u2119 : Measure \u03a9)]\n      (n : \u2115) (hn : 2 \u2264 n) (f : KacCoefficients ({-1, 1} : Set \u211d) \u03a9),\n      (\u2119 {\u03c9 | |(f.roots n \u03c9).card / (n : \u211d).log - 2 / \u03c0| \u2265 o n}).toReal \u2264 p n := by\n  sorry",
+  "tag": "@[category research solved, AMS 12 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "522.lean",
+  "name": "erdos_522.variants.yakir_solution",
+  "stmt": "theorem erdos_522.variants.yakir_solution :\n    \u2203 p : \u2115 \u2192 \u211d, atTop.Tendsto p (\ud835\udcdd 0) \u2227\n    \u2200 (\u03a9 : Type*) [MeasureSpace \u03a9] [IsProbabilityMeasure (\u2119 : Measure \u03a9)]\n      (n : \u2115) (hn : 2 \u2264 n) (f : KacCoefficients ({-1, 1} : Set \u2102) \u03a9),\n       (\u2119 {\u03c9 | |(f.roots n \u03c9).countP\n         (\u00b7 \u2208 Metric.closedBall 0 1) - (n / 2 : \u211d)| \u2265 n^(9/10 : \u211d) }).toReal \u2264 p n := by\n  sorry",
+  "tag": "@[category research solved, AMS 12 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "533.lean",
+  "name": "erdos_533.variants.ehsss_upper",
+  "stmt": "theorem erdos_533.variants.ehsss_upper (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2203 \u03b4 : \u211d, 0 < \u03b4 \u2227 \u2200\u1da0 n : \u2115 in atTop,\n      \u2200 G : SimpleGraph (Fin n), G.CliqueFree 5 \u2192\n        (\u2200 S : Finset (Fin n),\n            G.CliqueFreeOn (S : Set (Fin n)) 3 \u2192 (S.card : \u211d) \u2264 \u03b4 * n) \u2192\n          (G.edgeFinset.card : \u211d) \u2264 (1 / 12 + \u03b5) * n ^ 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "533.lean",
+  "name": "erdos_533.variants.lrss_lower",
+  "stmt": "theorem erdos_533.variants.lrss_lower (\u03b5 \u03b4 : \u211d) (h\u03b5 : 0 < \u03b5) (h\u03b4 : 0 < \u03b4) :\n    \u2200\u1da0 n : \u2115 in atTop,\n      \u2203 G : SimpleGraph (Fin n), G.CliqueFree 5 \u2227\n        (\u2200 S : Finset (Fin n),\n            G.CliqueFreeOn (S : Set (Fin n)) 3 \u2192 (S.card : \u211d) \u2264 \u03b4 * n) \u2227\n        (1 / 12 - \u03b5) * (n : \u211d) ^ 2 \u2264 G.edgeFinset.card := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "533.lean",
+  "name": "erdos_533.variants.delta_four_eq_zero",
+  "stmt": "theorem erdos_533.variants.delta_four_eq_zero :\n    \u2200 \u03b4 : \u211d, 0 < \u03b4 \u2192 \u2203 c : \u211d, 0 < c \u2227 \u2200\u1da0 n : \u2115 in atTop,\n      \u2200 G : SimpleGraph (Fin n), G.CliqueFree 4 \u2192\n        \u03b4 * (n : \u211d) ^ 2 \u2264 G.edgeFinset.card \u2192\n          \u2203 S : Finset (Fin n), c * n \u2264 (S.card : \u211d) \u2227\n            G.CliqueFreeOn (S : Set (Fin n)) 3 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "533.lean",
+  "name": "erdos_533.variants.delta_seven_ge_quarter",
+  "stmt": "theorem erdos_533.variants.delta_seven_ge_quarter (\u03b5 \u03b4 : \u211d) (h\u03b5 : 0 < \u03b5) (h\u03b4 : 0 < \u03b4) :\n    \u2200\u1da0 n : \u2115 in atTop,\n      \u2203 G : SimpleGraph (Fin n), G.CliqueFree 7 \u2227\n        (\u2200 S : Finset (Fin n),\n            G.CliqueFreeOn (S : Set (Fin n)) 3 \u2192 (S.card : \u211d) \u2264 \u03b4 * n) \u2227\n        (1 / 4 - \u03b5) * (n : \u211d) ^ 2 \u2264 G.edgeFinset.card := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "547.lean",
+  "name": "erdos_547.variants.sufficiently_large",
+  "stmt": "theorem erdos_547.variants.sufficiently_large :\n    \u2200\u1da0 n : \u2115 in atTop, \u2200 T : SimpleGraph (Fin n),\n      T.IsTree \u2192 SimpleGraph.diagonalGraphRamsey T \u2264 2 * n - 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "556.lean",
+  "name": "erdos_556.variants.luczak_asymptotic",
+  "stmt": "theorem erdos_556.variants.luczak_asymptotic :\n    \u2200 \u03b5 > (0 : \u211d), \u2200\u1da0 n : \u2115 in atTop,\n      (multicolourRamsey (cycleGraph n) 3 : \u211d) \u2264 (4 + \u03b5) * n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "556.lean",
+  "name": "erdos_556.variants.luczak_asymptotic_even",
+  "stmt": "theorem erdos_556.variants.luczak_asymptotic_even :\n    \u2200 \u03b5 > (0 : \u211d), \u2200\u1da0 n : \u2115 in atTop, Even n \u2192\n      (multicolourRamsey (cycleGraph n) 3 : \u211d) \u2264 (3 + \u03b5) * n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "556.lean",
+  "name": "erdos_556.variants.kss_large_odd",
+  "stmt": "theorem erdos_556.variants.kss_large_odd :\n    \u2200\u1da0 n : \u2115 in atTop, Odd n \u2192 multicolourRamsey (cycleGraph n) 3 = 4 * n - 3 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "556.lean",
+  "name": "erdos_556.variants.benevides_skokan_large_even",
+  "stmt": "theorem erdos_556.variants.benevides_skokan_large_even :\n    \u2200\u1da0 n : \u2115 in atTop, Even n \u2192 multicolourRamsey (cycleGraph n) 3 = 2 * n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "559.lean",
+  "name": "erdos_559.variants.rodl_szemeredi",
+  "stmt": "theorem erdos_559.variants.rodl_szemeredi :\n    \u2203 c > (0 : \u211d), \u2203 C > 0, \u2203\u1da0 n : \u2115 in atTop, \u2203 G : SimpleGraph (Fin n),\n      G.maxDegree \u2264 3 \u2227 C * n * (log n) ^ c \u2264 sizeRamsey G G := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "559.lean",
+  "name": "erdos_559.variants.tikhomirov",
+  "stmt": "theorem erdos_559.variants.tikhomirov :\n    \u2203 c > 0, \u2203 C > 0, \u2203\u1da0 n : \u2115 in atTop, \u2203 G : SimpleGraph (Fin n),\n      G.maxDegree \u2264 3 \u2227 C * n * exp (c * \u221a(log n)) \u2264 sizeRamsey G G := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "559.lean",
+  "name": "erdos_559.variants.draganic_petrova",
+  "stmt": "theorem erdos_559.variants.draganic_petrova (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2200\u1da0 n : \u2115 in atTop, \u2200 G : SimpleGraph (Fin n),\n      G.maxDegree \u2264 3 \u2192 (sizeRamsey G G : \u211d) \u2264 (n : \u211d) ^ (3 / 2 + \u03b5 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "570.lean",
+  "name": "erdos_570",
+  "stmt": "theorem erdos_570 :\n    \u2200 (k : \u2115) (hk : 3 \u2264 k),\n      \u2200\u1da0 (m : \u2115) in atTop,\n        \u2200 (W : Type) [Fintype W] (H : SimpleGraph W) [DecidableRel H.Adj],\n          (\u2200 v, 0 < H.degree v) \u2192\n          H.edgeSet.ncard = m \u2192\n          SimpleGraph.graphRamsey (SimpleGraph.cycleGraph k) H \u2264 2 * m + (k - 1) / 2 := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "578.lean",
+  "name": "erdos_578",
+  "stmt": "theorem erdos_578 :\n    Tendsto (fun d : \u2115 =>\n      binomialRandom (Fin d \u2192 Bool) \u27e81 / 2, by norm_num\u27e9\n        {G | (hypercube d).IsContained G}) atTop (nhds 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "578.lean",
+  "name": "erdos_578.variants.riordan",
+  "stmt": "theorem erdos_578.variants.riordan (p : unitInterval) (hp : (1 : \u211d) / 4 < p) :\n    Tendsto (fun d : \u2115 =>\n      binomialRandom (Fin d \u2192 Bool) p {G | (hypercube d).IsContained G})\n      atTop (nhds 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 60]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "590.lean",
+  "name": "erdos_590.variants.finite_cardinal",
+  "stmt": "theorem erdos_590.variants.finite_cardinal (m : \u2115) : OrdinalCardinalRamsey (\u03c9 ^ \u03c9) (\u03c9 ^ \u03c9) m := by\n  sorry",
+  "tag": "@[category research solved, AMS 3]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "594.lean",
+  "name": "erdos_594.variants.erdos_hajnal",
+  "stmt": "theorem erdos_594.variants.erdos_hajnal (V : Type) (G : SimpleGraph V)\n    (h : \u2200 (\u03b1 : Type), #\u03b1 \u2264 \u2135_ 1 \u2192 IsEmpty (G.Coloring \u03b1)) :\n    \u2203 N : \u2115, \u2200 k : \u2115, N \u2264 k \u2192\n      \u2203 (v : V) (w : G.Walk v v), w.IsCycle \u2227 w.length = 2 * k + 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 3 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "596.lean",
+  "name": "erdos_596.variants.exists_exceptional",
+  "stmt": "theorem erdos_596.variants.exists_exceptional :\n    \u2203 (U\u2081 U\u2082 : Type) (_ : Finite U\u2081) (_ : Finite U\u2082)\n      (G\u2081 : SimpleGraph U\u2081) (G\u2082 : SimpleGraph U\u2082),\n      IsErdosHajnalExceptional G\u2081 G\u2082 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "596.lean",
+  "name": "erdos_596.variants.C4_free_countable_escape",
+  "stmt": "theorem erdos_596.variants.C4_free_countable_escape :\n    HasCountableRamseyEscape (cycleGraph 4) (cycleGraph 6) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "596.lean",
+  "name": "erdos_596.variants.C4_C6_finite_ramsey",
+  "stmt": "theorem erdos_596.variants.C4_C6_finite_ramsey :\n    HasFiniteRamseyProperty (cycleGraph 4) (cycleGraph 6) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "596.lean",
+  "name": "erdos_596.variants.original_conjecture_is_false",
+  "stmt": "theorem erdos_596.variants.original_conjecture_is_false :\n    \u00ac \u2200 {U\u2081 U\u2082 : Type} [Finite U\u2081] [Finite U\u2082] (G\u2081 : SimpleGraph U\u2081) (G\u2082 : SimpleGraph U\u2082),\n      \u00acIsErdosHajnalExceptional G\u2081 G\u2082 := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "596.lean",
+  "name": "erdos_596.variants.K4_K3_finite_ramsey",
+  "stmt": "theorem erdos_596.variants.K4_K3_finite_ramsey :\n    HasFiniteRamseyProperty (completeGraph (Fin 4)) (completeGraph (Fin 3)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "599.lean",
+  "name": "erdos_599",
+  "stmt": "theorem erdos_599 :\n    \u2200 (V : Type) (G : SimpleGraph V) (A B : Set V),\n      Disjoint A B \u2192 G.IsIndepSet A \u2192 G.IsIndepSet B \u2192\n      \u2203 (\u03b9 : Type) (a b : \u03b9 \u2192 V) (p : \u2200 i, G.Walk (a i) (b i)) (S : Set V),\n        (\u2200 i, a i \u2208 A) \u2227 (\u2200 i, b i \u2208 B) \u2227 (\u2200 i, (p i).IsPath) \u2227\n        (Pairwise fun i j => Disjoint {v | v \u2208 (p i).support} {v | v \u2208 (p j).support}) \u2227\n        S \u2286 {v | \u2203 i, v \u2208 (p i).support} \u2227\n        (\u2200 i, \u2203! v, v \u2208 S \u2227 v \u2208 (p i).support) \u2227\n        (\u2200 a' \u2208 A, \u2200 b' \u2208 B, \u2200 q : G.Walk a' b', q.IsPath \u2192 \u2203 v \u2208 q.support, v \u2208 S) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "599.lean",
+  "name": "erdos_599.variants.aharoni_berger",
+  "stmt": "theorem erdos_599.variants.aharoni_berger :\n    \u2200 (V : Type) (G : SimpleGraph V) (A B : Set V),\n      \u2203 (\u03b9 : Type) (a b : \u03b9 \u2192 V) (p : \u2200 i, G.Walk (a i) (b i)) (S : Set V),\n        (\u2200 i, a i \u2208 A) \u2227 (\u2200 i, b i \u2208 B) \u2227 (\u2200 i, (p i).IsPath) \u2227\n        (Pairwise fun i j => Disjoint {v | v \u2208 (p i).support} {v | v \u2208 (p j).support}) \u2227\n        S \u2286 {v | \u2203 i, v \u2208 (p i).support} \u2227\n        (\u2200 i, \u2203! v, v \u2208 S \u2227 v \u2208 (p i).support) \u2227\n        (\u2200 a' \u2208 A, \u2200 b' \u2208 B, \u2200 q : G.Walk a' b', q.IsPath \u2192 \u2203 v \u2208 q.support, v \u2208 S) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "601.lean",
+  "name": "erdos_hajnal_milner_1970",
+  "stmt": "theorem erdos_hajnal_milner_1970 :\n    \u2200 \u03b1 : Ordinal.{0},\n      Order.IsSuccLimit \u03b1 \u2192\n      \u03b1 < \u03c9_ 1 ^ (\u03c9 + 2) \u2192\n      HasPathOrIndepSetOfType \u03b1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "603.lean",
+  "name": "erdos_603",
+  "stmt": "theorem erdos_603 :\n    \u2200 C : Cardinal.{0}, \u2203 (V : Type) (F : Set (Set V)),\n    (\u2200 A \u2208 F, Cardinal.mk A = \u2135\u2080) \u2227\n    F.Pairwise (fun (A B : Set V) \u21a6 Cardinal.mk \u21a5(A \u2229 B) \u2260 2) \u2227\n    \u22c3\u2080 F = Set.univ \u2227\n    \u2200 c : V \u2192 C.out, \u2203 A \u2208 F, \u2200 x \u2208 A, \u2200 y \u2208 A, c x = c y := by\n  sorry",
+  "tag": "@[category research solved, AMS 3 5]",
+  "fp": false,
+  "palomar": [
+   "PALOMAR-2026-12-24-000036"
+  ]
+ },
+ {
+  "file": "615.lean",
+  "name": "erdos_615.variants.fox_loh_zhao",
+  "stmt": "theorem erdos_615.variants.fox_loh_zhao (f : \u2115 \u2192 \u211d) (hf : \u2200 n, 0 \u2264 f n)\n    (hfo : Tendsto (fun n : \u2115 => f n / Real.sqrt (Real.log n / Real.log (Real.log n)))\n      atTop (nhds 0)) (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2200\u1da0 (n : \u2115) in atTop,\n      \u2203 G : SimpleGraph (Fin n), G.CliqueFree 4 \u2227\n        (G.indepNum : \u211d) \u2264 n * Real.exp (-f n) \u2227\n        (1 / 8 - \u03b5) * n ^ 2 \u2264 G.edgeFinset.card := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "628.lean",
+  "name": "erdos_628.variants.quasi_line",
+  "stmt": "theorem erdos_628.variants.quasi_line (V : Type*) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]\n    (hG_quasi : IsQuasiLineGraph G)\n    (k : \u2115)\n    (hG_chrom : G.chromaticNumber = (k : \u2115\u221e))\n    (hG_clique : G.CliqueFree k)\n    (a b : \u2115) (ha : a \u2265 2) (hb : b \u2265 2) (hab : a + b = k + 1) :\n    \u2203 (s : Set V),\n      (G.induce s).chromaticNumber \u2265 (a : \u2115\u221e) \u2227\n      (G.induce s\u1d9c).chromaticNumber \u2265 (b : \u2115\u221e) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "65.lean",
+  "name": "erdos_65.variants.liu_montgomery",
+  "stmt": "theorem erdos_65.variants.liu_montgomery :\n    \u2200 \u03b5 > (0 : \u211d), \u2200\u1da0 k : \u211d in Filter.atTop,\n      \u2200 (n : \u2115) (V : Type) [Fintype V] (G : SimpleGraph V),\n        0 < n \u2192\n        Fintype.card V = n \u2192\n        (G.edgeSet.ncard : \u211d) = k * n \u2192\n        (\u2211\u1da0 a \u2208 G.cycleLengths, (1 : \u211d) / a) \u2265 (1 / 2 - \u03b5) * Real.log k := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "659.lean",
+  "name": "erdos_659",
+  "stmt": "theorem erdos_659 : \u2203 A : \u2115 \u2192 Finset \u211d\u00b2,\n   (\u2200 n, #(A n) = n \u2227 \u2200 S \u2286 A n, #S = 4 \u2192 3 \u2264 distinctDistances S) \u2227\n    (fun n \u21a6 distinctDistances (A n)) \u226a fun n \u21a6 n / sqrt (log n) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "660.lean",
+  "name": "erdos_660.variants.altman_planar",
+  "stmt": "theorem erdos_660.variants.altman_planar (n : \u2115) (P : Finset \u211d\u00b2)\n    (hcard : P.card = n) (hconv : ConvexIndependent \u211d ((\u2191) : \u21a5(P : Set \u211d\u00b2) \u2192 \u211d\u00b2))\n    (haff : affineSpan \u211d (P : Set \u211d\u00b2) = \u22a4) :\n    n / 2 \u2264 distinctDistances P := by\n  sorry",
+  "tag": "@[category research solved, AMS 51 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "668.lean",
+  "name": "erdos_668.parts.ii",
+  "stmt": "theorem erdos_668.parts.ii :\n    \u00ac \u2200 n : \u2115, 3 < n \u2192 \u2203 A B : Finset \u211d\u00b2, A.card = n \u2227 B.card = n \u2227\n      unitDistNum A = maxUnitDistances n \u2227 unitDistNum B = maxUnitDistances n \u2227\n      \u00ac \u2203 f : \u211d\u00b2 \u2243\u1d62 \u211d\u00b2, f '' A = B := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "668.lean",
+  "name": "erdos_668.variants.four_points",
+  "stmt": "theorem erdos_668.variants.four_points :\n    \u2203 a b c d : \u211d\u00b2, dist a b = 1 \u2227 dist a c = 1 \u2227 dist b c = 1 \u2227 dist b d = 1 \u2227 dist c d = 1 \u2227\n      ({a, b, c, d} : Finset \u211d\u00b2).card = 4 \u2227\n      \u2200 B : Finset \u211d\u00b2, B.card = 4 \u2192\n        (unitDistNum B = maxUnitDistances 4 \u2194 \u2203 f : \u211d\u00b2 \u2243\u1d62 \u211d\u00b2, f '' {a, b, c, d} = B) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "67.lean",
+  "name": "erdos_67.variants.complex",
+  "stmt": "theorem erdos_67.variants.complex (f : \u2115 \u2192 Metric.sphere (0 : \u2102) 1) (C : \u211d) (hC : 0 < C) :\n    \u2203 d \u2265 1, \u2203 m \u2265 1, C < \u2016\u2211 k \u2208 Finset.Icc 1 m, (f (k * d)).1\u2016  := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "682.lean",
+  "name": "erdos_682.variants.exceptional_count",
+  "stmt": "theorem erdos_682.variants.exceptional_count :\n    (fun X : \u2115 \u21a6 ({n | p n \u2208 Set.Icc X (2 * X) \u2227\n        \u2200 m \u2208 Set.Ioo (p n) (p (n + 1)), m.minFac < p (n + 1) - p n}.ncard : \u211d)) =O[atTop]\n      fun X : \u2115 \u21a6 (X : \u211d) / Real.log X ^ 2 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "683.lean",
+  "name": "erdos_683.variant.erdos_log",
+  "stmt": "theorem erdos_683.variant.erdos_log :\n    \u2203 c > 0, \u2200 n k : \u2115, 0 < k \u2227 k \u2264 n / 2 \u2192\n      (P n k : \u211d) \u2265 min (\u2191(n - k + 1) : \u211d) (c * k * Real.log k) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "690.lean",
+  "name": "erdos_690.variants.large_k",
+  "stmt": "theorem erdos_690.variants.large_k :\n    \u00ac \u2203 k \u2265 21, \u2200 d : \u2115 \u2192 \u211d,\n      (\u2200 p, p.Prime \u2192 (kthPrimeFactorSet k p).HasDensity (d p)) \u2192 IsUnimodalOnPrimes d := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "694.lean",
+  "name": "erdos_694",
+  "stmt": "theorem erdos_694 : \u2200 fmax : \u2115 \u2192 \u2115, \u2200 fmin : \u2115 \u2192 \u2115,\n      (\u2200 n, (\u2203 m, Nat.totient m = n) \u2192 IsGreatest (Nat.totient \u207b\u00b9' {n}) (fmax n)) \u2192\n      (\u2200 n, (\u2203 m, Nat.totient m = n) \u2192 IsLeast (Nat.totient \u207b\u00b9' {n}) (fmin n)) \u2192\n      \u2203 o : \u2115 \u2192 \u211d, Tendsto o atTop (\ud835\udcdd 0) \u2227\n        \u2200\u1da0 x : \u2115 in atTop,\n          sSup { (fmax n : \u211d) / fmin n | (n : \u2115) (_ : n \u2264 x) (_ : \u2203 m, Nat.totient m = n) } =\n            (exp eulerMascheroniConstant + o x) * log (log (x : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "694.lean",
+  "name": "erdos_694.variants.inf_unique",
+  "stmt": "theorem erdos_694.variants.inf_unique (h : \u2203 n > 0, \u2203! m, Nat.totient m = n) :\n    { n | \u2203! m, Nat.totient m = n }.Infinite := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "703.lean",
+  "name": "erdos_703.variants.frankl_furedi",
+  "stmt": "theorem erdos_703.variants.frankl_furedi (r : \u2115) : \u2200\u1da0 n : \u2115 in Filter.atTop,\n    T n r = if (n + r) % 2 = 1 then\n      ((univ : Finset (Finset (Fin n))).filter fun A \u21a6\n        (n + r : \u211d) / 2 < A.card \u2228 A.card < r).card\n    else\n      ((univ : Finset (Finset (Fin n))).filter fun A \u21a6\n        (n + r : \u211d) / 2 \u2264 (A.filter fun i : Fin n \u21a6 (i : \u2115) \u2260 0).card \u2228\n          A.card < r).card := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "711.lean",
+  "name": "erdos_711.parts.ii",
+  "stmt": "theorem erdos_711.parts.ii : \u2200 B : \u2115, \u2200\u1da0 n in atTop,\n    \u2203 m Lm Ln : \u2115, IsMinimalIntervalLength n m Lm \u2227\n      IsMinimalIntervalLength n n Ln \u2227 B \u2264 Lm - Ln := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "721.lean",
+  "name": "erdos_721.upper_bound",
+  "stmt": "theorem erdos_721.upper_bound : SubexponentialUpperBound := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "721.lean",
+  "name": "erdos_721.lower_bound",
+  "stmt": "theorem erdos_721.lower_bound : HunterLowerBound := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "722.lean",
+  "name": "erdos_722",
+  "stmt": "theorem erdos_722 :\n    \u2200 r k : \u2115, 1 \u2264 r \u2192 r < k \u2192 \u2200\u1da0 n : \u2115 in atTop,\n    (\u2200 i < r, (k - i).choose (r - i) \u2223 (n - i).choose (r - i)) \u2192\n      \u2203 H : Finset (Finset (Fin n)), H.IsBlockDesign r k := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "725.lean",
+  "name": "erdos_725.variants.erdos_kaplansky",
+  "stmt": "theorem erdos_725.variants.erdos_kaplansky (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) (k : \u2115 \u2192 \u2115)\n    (hk : (fun n \u21a6 (k n : \u211d)) =o[atTop] fun n \u21a6 Real.log n ^ (3 / 2 - \u03b5)) :\n    (fun n \u21a6 (L (k n) n : \u211d)) ~[atTop]\n      fun n \u21a6 Real.exp (-((k n).choose 2 : \u211d)) * (n.factorial : \u211d) ^ k n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "725.lean",
+  "name": "erdos_725.variants.yamamoto",
+  "stmt": "theorem erdos_725.variants.yamamoto (\u03b4 : \u2115 \u2192 \u211d)\n    (h\u03b4 : Tendsto (fun n : \u2115 \u21a6 (n : \u211d) ^ (-\u03b4 n)) atTop (nhds 0)) (k : \u2115 \u2192 \u2115)\n    (hk : \u2200\u1da0 n in atTop, (k n : \u211d) < (n : \u211d) ^ (1 / 3 - \u03b4 n)) :\n    (fun n \u21a6 (L (k n) n : \u211d)) ~[atTop]\n      fun n \u21a6 Real.exp (-((k n).choose 2 : \u211d)) * (n.factorial : \u211d) ^ k n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "731.lean",
+  "name": "erdos_731.variants.egrs75",
+  "stmt": "theorem erdos_731.variants.egrs75 : \u2200 \u03b5 > (0 : \u211d),\n    {n : \u2115 | Real.exp (Real.log n ^ ((1 : \u211d) / 2 - \u03b5)) < (leastNonDivisor n : \u211d) \u2227\n      (leastNonDivisor n : \u211d) < Real.exp (Real.log n ^ ((1 : \u211d) / 2 + \u03b5))}.HasDensity 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "732.lean",
+  "name": "erdos_732.parts.ii",
+  "stmt": "theorem erdos_732.parts.ii :\n    \u2203 c : \u211d, 0 < c \u2227 \u2200\u1da0 n : \u2115 in atTop,\n    Real.exp (c * Real.sqrt n * Real.log n) \u2264 (Hypergraph.blockSizeProfiles n).card := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "742.lean",
+  "name": "fan_bound",
+  "stmt": "theorem fan_bound (G : SimpleGraph V) [DecidableRel G.Adj]\n    (hn : Fintype.card V \u2264 24 \u2228 Fintype.card V = 26) (hG : IsDiameter2Critical G) :\n    G.edgeFinset.card \u2264 (Fintype.card V) ^ 2 / 4 := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "753.lean",
+  "name": "erdos_753.variants.alon",
+  "stmt": "theorem erdos_753.variants.alon :\n    \u2203 C : \u211d, 0 < C \u2227 \u2200 n : \u2115, 2 \u2264 n \u2192 \u2203 G : SimpleGraph (Fin n),\n      (listChromaticNumber G : \u211d) + (listChromaticNumber G\u1d9c : \u211d) \u2264\n        C * ((n : \u211d) * Real.log (n : \u211d)) ^ ((1 : \u211d) / 2) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "755.lean",
+  "name": "erdos_755.variants.any_size_cdl",
+  "stmt": "theorem erdos_755.variants.any_size_cdl :\n    (fun n : \u2115 => (TAnySize 6 n : \u211d)) ~[atTop]\n      (fun n : \u2115 => (1 / 27 : \u211d) * (n : \u211d) ^ 3) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "760.lean",
+  "name": "erdos_760.variants.erdos_gimbel",
+  "stmt": "theorem erdos_760.variants.erdos_gimbel :\n    \u2203 c > (0 : \u211d), \u2200 (V : Type*) [Finite V] (G : SimpleGraph V) (m : \u2115),\n      G.chromaticNumber = (m : \u2115\u221e) \u2192\n        \u2203 H : G.Subgraph, \u2203 k : \u2115, ((k : \u2115\u221e) \u2264 H.coe.cochromaticNumber) \u2227\n          (c * Real.sqrt ((m : \u211d) / Real.log (m : \u211d)) \u2264 (k : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "764.lean",
+  "name": "erdos_764.variants.vaughan",
+  "stmt": "theorem erdos_764.variants.vaughan : \u00ac \u2203 (A : Set \u2115) (c : \u211d), 0 < c \u2227\n    (fun N : \u2115 \u21a6 (\u2211 n \u2208 Finset.range (N + 1), tripleRep A n : \u211d) - c * N) =o[atTop]\n      fun N \u21a6 (N : \u211d) ^ (1 / 4 : \u211d) / \u221a(Real.log N) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "765.lean",
+  "name": "erdos_765.variants.second_term",
+  "stmt": "theorem erdos_765.variants.second_term :\n    \u00ac (fun n : \u2115 \u21a6 (SimpleGraph.extremalNumber n (SimpleGraph.cycleGraph 4) : \u211d) -\n      (n : \u211d) ^ (3 / 2 : \u211d) / 2 - (n : \u211d) / 4) =O[atTop] fun n : \u2115 \u21a6 (n : \u211d) ^ (1 / 2 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "775.lean",
+  "name": "erdos_775.variants.gao",
+  "stmt": "theorem erdos_775.variants.gao :\n    \u2203 f : \u2115 \u2192 \u2115, Tendsto f atTop atTop \u2227\n      \u2200\u1da0 n : \u2115 in atTop, \u2200 H : UniformHypergraph (Fin n) 3,\n        (UniformHypergraph.cliqueSizes H).ncard + f n \u2264 n := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "775.lean",
+  "name": "erdos_775.variants.spencer",
+  "stmt": "theorem erdos_775.variants.spencer :\n    \u2203 C : \u211d, \u2200 n : \u2115, \u2203 G : SimpleGraph (Fin n),\n      (n : \u211d) - Real.logb 2 (n : \u211d) - C \u2264 ((SimpleGraph.cliqueSizes G).ncard : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "792.lean",
+  "name": "erdos_792.variants.bourgain",
+  "stmt": "theorem erdos_792.variants.bourgain (A : Finset \u2124)\n    (h_positive : \u2200 a \u2208 A, 0 < a) (h_card : 3 \u2264 A.card) :\n    \u2203 B \u2286 A, IsSumFree (B : Set \u2124) \u2227 A.card + 2 \u2264 3 * B.card := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "793.lean",
+  "name": "erdos_793",
+  "stmt": "theorem erdos_793 :\n    \u2203 c : \u211d, Tendsto (fun n : \u2115 \u21a6 ((F n : \u211d) - Nat.primeCounting n) /\n      ((n : \u211d) ^ ((2 : \u211d) / 3) / (log n) ^ 2)) atTop (\ud835\udcdd c) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "798.lean",
+  "name": "erdos_798.variants.upper_bound",
+  "stmt": "theorem erdos_798.variants.upper_bound :\n    (fun n : \u2115 => (t n : \u211d)) =O[atTop]\n      (fun n : \u2115 => (n : \u211d) ^ (2 / 3 : \u211d) * Real.log n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "813.lean",
+  "name": "erdos_813.variants.erdos_hajnal",
+  "stmt": "theorem erdos_813.variants.erdos_hajnal :\n    (fun n : \u2115 \u21a6 (n : \u211d) ^ (1 / 3 : \u211d)) =O[atTop] (fun n \u21a6 (h n : \u211d)) \u2227\n      (fun n : \u2115 \u21a6 (h n : \u211d)) =O[atTop] (fun n : \u2115 \u21a6 (n : \u211d) ^ (1 / 2 : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "813.lean",
+  "name": "erdos_813.variants.bucic_sudakov",
+  "stmt": "theorem erdos_813.variants.bucic_sudakov :\n    \u2200 \u03b5 > (0 : \u211d), \u2200\u1da0 n : \u2115 in atTop, (n : \u211d) ^ (5 / 12 - \u03b5 : \u211d) \u2264 (h n : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "813.lean",
+  "name": "erdos_813.variants.lower",
+  "stmt": "theorem erdos_813.variants.lower :\n    \u2203 c\u2081 > (0 : \u211d), (fun n : \u2115 \u21a6 (n : \u211d) ^ (1 / 3 + c\u2081 : \u211d)) =O[atTop] (fun n \u21a6 (h n : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "814.lean",
+  "name": "erdos_814.variants.sauermann",
+  "stmt": "theorem erdos_814.variants.sauermann :\n    \u2203 C > 0, \u2200 k \u2265 2, \u2200 n \u2265 k - 1, \u2200 G : SimpleGraph (Fin n),\n      (k - 1) * (n + 2 - k) + (k - 2).choose 2 + 1 \u2264 G.edgeFinset.card \u2192\n        \u2203 S : Finset (Fin n), S.Nonempty \u2227 (S.card : \u211d) \u2264 (1 - C / k ^ 3) * n \u2227\n          k \u2264 (G.induce (S : Set (Fin n))).minDegree := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "818.lean",
+  "name": "erdos_818.variants.solymosi",
+  "stmt": "theorem erdos_818.variants.solymosi :\n    \u2200 K : \u211d, 0 < K \u2192 \u2203 c : \u211d, 0 < c \u2227\n      \u2200 A : Finset \u2124, 2 \u2264 A.card \u2192 ((A + A).card : \u211d) \u2264 K * (A.card : \u211d) \u2192\n        c * (A.card : \u211d) ^ 2 / Real.log (A.card : \u211d) \u2264 ((A * A).card : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "821.lean",
+  "name": "erdos_821.variants.erdos",
+  "stmt": "theorem erdos_821.variants.erdos :\n    \u2203 c > (0 : \u211d), { n : \u2115 | (n : \u211d) ^ c < (g n : \u211d) }.Infinite := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "821.lean",
+  "name": "erdos_821.variants.lichtman",
+  "stmt": "theorem erdos_821.variants.lichtman :\n    \u2203 c > (0.71568 : \u211d), { n : \u2115 | (n : \u211d) ^ c < (g n : \u211d) }.Infinite := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "827.lean",
+  "name": "erdos_827.variants.martinez_roldan_pensado",
+  "stmt": "theorem erdos_827.variants.martinez_roldan_pensado :\n    (fun k : \u2115 \u21a6 (n k : \u211d)) =O[atTop] fun k : \u2115 \u21a6 (k : \u211d) ^ 9 := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "827.lean",
+  "name": "erdos_827.variants.n_four_le",
+  "stmt": "theorem erdos_827.variants.n_four_le : n 4 \u2264 9 := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "827.lean",
+  "name": "erdos_827.variants.n_five_le",
+  "stmt": "theorem erdos_827.variants.n_five_le : n 5 \u2264 37 := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "830.lean",
+  "name": "erdos_830.variants.erdos",
+  "stmt": "theorem erdos_830.variants.erdos : A =o[atTop] id := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "830.lean",
+  "name": "erdos_830.variants.pomerance",
+  "stmt": "theorem erdos_830.variants.pomerance : \u2200\u1da0 x in atTop, A x \u2264 x * rexp (- Real.nthRoot 3 x.log) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "830.lean",
+  "name": "erdos_830.variants.pomerance_stronger",
+  "stmt": "theorem erdos_830.variants.pomerance_stronger :\n    \u2203 o : \u211d \u2192 \u211d, o =o[atTop] (1 : \u211d \u2192 \u211d) \u2227\n    \u2200\u1da0 x in atTop, A x \u2264 x * rexp (- (1/ 2 + o x) * \u221a(x.log * x.log.log.log)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "838.lean",
+  "name": "erdos_838.variants.erdos_bounds",
+  "stmt": "theorem erdos_838.variants.erdos_bounds :\n    \u2203 c\u2081 c\u2082 : \u211d, 0 < c\u2081 \u2227 0 < c\u2082 \u2227 \u2200 n : \u2115, 2 \u2264 n \u2192\n      (n : \u211d) ^ (c\u2081 * Real.log n) < f n \u2227 (f n : \u211d) < (n : \u211d) ^ (c\u2082 * Real.log n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 52]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "858.lean",
+  "name": "erdos_858.variants.positive",
+  "stmt": "theorem erdos_858.variants.positive :\n    \u2203 c : \u211d, 0 < c \u2227 Tendsto (fun N : \u2115 \u21a6 M N / log N) atTop (nhds c) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "858.lean",
+  "name": "erdos_858.variants.infinite",
+  "stmt": "theorem erdos_858.variants.infinite (A : Set \u2115) (hA : A.Infinite) (h0 : 0 \u2209 A)\n    (hadm : \u2200 a \u2208 A, \u2200 b \u2208 A, \u2200 t : \u2115, a * t = b \u2192 t.minFac \u2264 a) :\n    (fun N : \u2115 \u21a6 \u2211 n \u2208 (Finset.Icc 1 N).filter (\u00b7 \u2208 A), (1 : \u211d) / n) =o[atTop]\n      fun N : \u2115 \u21a6 log N := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "859.lean",
+  "name": "erdos_859.variants.erdos_upper_lower_bounds",
+  "stmt": "theorem erdos_859.variants.erdos_upper_lower_bounds : \u2203 c\u2083 > (0 : \u211d), \u2203 c\u2084 > (0 : \u211d), \u2203 t\u2080 : \u2115,\n    \u2200\u1da0 t in atTop, \u2203 d\u209c : \u211d, (DivisorSumSet t).HasDensity d\u209c \u2227\n    1 / Real.log t ^ c\u2083 < d\u209c \u2227 d\u209c < 1 / Real.log t ^ c\u2084 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "865.lean",
+  "name": "erdos_865.variants.upper_bound",
+  "stmt": "theorem erdos_865.variants.upper_bound (k : \u2115) (hk : 3 \u2264 k) :\n    \u2203 \u03b5 > 0, \u2200\u1da0 N in atTop, (f N k : \u211d) \u2264 (2 / 3 - \u03b5) * N := by\n  sorry",
+  "tag": "@[category research solved, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "868.lean",
+  "name": "erdos_868.parts.i",
+  "stmt": "theorem erdos_868.parts.i :\n    \u00ac \u2200 (A : Set \u2115), A.IsAsymptoticAddBasisOfOrder 2 \u2192\n      atTop.Tendsto (fun n => ncard_add_repr A 2 n) atTop \u2192 \u2203 B \u2286 A,\n      B.IsAsymptoticAddBasisOfOrder 2 \u2227 \u2200 b \u2208 B, \u00ac(B \\ {b}).IsAsymptoticAddBasisOfOrder 2 := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "868.lean",
+  "name": "erdos_868.parts.ii",
+  "stmt": "theorem erdos_868.parts.ii :\n    \u00ac \u2200 A : Set \u2115, \u2200 \u03b5 > 0, A.IsAsymptoticAddBasisOfOrder 2 \u2192\n      (\u2200\u1da0 (n : \u2115) in atTop, \u03b5 * Real.log n < ncard_add_repr A 2 n) \u2192 \u2203 B \u2286 A,\n      B.IsAsymptoticAddBasisOfOrder 2 \u2227 \u2200 b \u2208 B, \u00ac(B \\ {b}).IsAsymptoticAddBasisOfOrder 2 := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 5 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "878.lean",
+  "name": "erdos_878.variants.second_question_subsequence",
+  "stmt": "theorem erdos_878.variants.second_question_subsequence :\n    \u2203 X : \u2115 \u2192 \u2115, Tendsto X atTop atTop \u2227\n      Tendsto (fun k : \u2115 \u21a6\n        (maxUpTo f (X k) : \u211d) /\n          ((X k : \u211d) * Real.log (X k) / Real.log (Real.log (X k))))\n        atTop (\ud835\udcdd 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "878.lean",
+  "name": "erdos_878.variants.H_div_self_limsup_infinite",
+  "stmt": "theorem erdos_878.variants.H_div_self_limsup_infinite :\n    \u2200 C : \u211d, \u2203\u1da0 x : \u2115 in atTop, C \u2264 H x / (x : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "878.lean",
+  "name": "erdos_878.variants.H_div_self_liminf_finite",
+  "stmt": "theorem erdos_878.variants.H_div_self_liminf_finite :\n    \u2203 C : \u211d, \u2203\u1da0 x : \u2115 in atTop, H x / (x : \u211d) \u2264 C := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "878.lean",
+  "name": "erdos_878.variants.H_upper_triple_log",
+  "stmt": "theorem erdos_878.variants.H_upper_triple_log :\n    H =O[atTop] fun x : \u2115 \u21a6\n      (x : \u211d) * Real.log (Real.log (Real.log (x : \u211d))) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "878.lean",
+  "name": "erdos_878.variants.H_lower_quadruple_log_infinitely_often",
+  "stmt": "theorem erdos_878.variants.H_lower_quadruple_log_infinitely_often :\n    \u2203 c : \u211d, 0 < c \u2227 \u2203\u1da0 x : \u2115 in atTop,\n      c * ((x : \u211d) * Real.log (Real.log (Real.log (Real.log (x : \u211d))))) \u2264 H x := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "88.lean",
+  "name": "erdos_88.variants.kwan_sah_sauermann_sawhney",
+  "stmt": "theorem erdos_88.variants.kwan_sah_sauermann_sawhney :\n    \u2200 C > (0 : \u211d), \u2200 \u03b7 > (0 : \u211d), \u2200\u1da0 n : \u2115 in atTop, \u2200 G : SimpleGraph (Fin n),\n      (G.cliqueNum : \u211d) < C * Real.logb 2 n \u2192 (G.indepNum : \u211d) < C * Real.logb 2 n \u2192\n        \u2200 m : \u2115, (m : \u211d) \u2264 (1 - \u03b7) * G.edgeSet.ncard \u2192\n          \u2203 S : Finset (Fin n), (G.induce (S : Set (Fin n))).edgeSet.ncard = m := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "884.lean",
+  "name": "erdos_884_false_of_hardy_littlewood",
+  "stmt": "theorem erdos_884_false_of_hardy_littlewood\n    (hHL : \u2200 H : Finset \u2124, (\u2200 p : \u2115, p.Prime \u2192 \u2203 a : \u2124, \u2200 h \u2208 H, \u00ac (p : \u2124) \u2223 a + h) \u2192\n      {n : \u2115 | \u2200 h \u2208 H, Prime ((n : \u2124) + h)}.Infinite) :\n    \u00acErdos884Prop := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "890.lean",
+  "name": "erdos_890.variants.liminf_lower_bound",
+  "stmt": "theorem erdos_890.variants.liminf_lower_bound (k : \u2115) :\n    liminf (fun n \u21a6 (\u2211 i \u2208 range k, (\u03c9 (n + i) : EReal))) atTop \u2265 k + \u03c0 k - 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "890.lean",
+  "name": "erdos_890.variants.omega_limsup",
+  "stmt": "theorem erdos_890.variants.omega_limsup :\n    limsup (fun n \u21a6 (\u03c9 n : EReal) * (log (log n) / log n)) atTop = 1 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "891.lean",
+  "name": "erdos_891.variants.schinzel",
+  "stmt": "theorem erdos_891.variants.schinzel :\n    \u2200 k \u2265 2, \u2200\u1da0 n in atTop,\n      \u2203 m \u2208 Ico n (n + (\u220f i \u2208 range (k - 1), i.nth Nat.Prime) * k.nth Nat.Prime),\n      k < \u03c9 m := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "912.lean",
+  "name": "erdos_912.variants.selfridge",
+  "stmt": "theorem erdos_912.variants.selfridge :\n    (fun n => (h n : \u211d)) =\u0398[atTop] (fun n => (n / Real.log n) ^ (1 / 2 : \u211d)) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "926.lean",
+  "name": "erdos_926.variants.aks",
+  "stmt": "theorem erdos_926.variants.aks : \u2203 C : \u211d, \u2200 k : \u2115, 4 \u2264 k \u2192 \u2200 n : \u2115,\n    (extremalNumber n (H k) : \u211d) \u2264 C * k * (n : \u211d) ^ (3 / 2 : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 5]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "932.lean",
+  "name": "erdos_932.variants.one_le",
+  "stmt": "theorem erdos_932.variants.one_le :\n    { r : \u2115 | 1 \u2264 (Finset.Ioo (r.nth Nat.Prime) (r.succ.nth Nat.Prime) |>.filter\n      (fun m => m.maxPrimeFac < r.succ.nth Nat.Prime - r.nth Nat.Prime)).card }.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "933.lean",
+  "name": "erdos_933.variants.mahler",
+  "stmt": "theorem erdos_933.variants.mahler :\n    \u2203 c : \u2115 \u2192 \u211d, (c =o[atTop] (1 : \u2115 \u2192 \u211d)) \u2227\n      \u2200\u1da0 n in atTop, ((2 ^ k n * 3 ^ l n : \u2115) : \u211d) < (n : \u211d) ^ (1 + c n) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "940.lean",
+  "name": "erdos_940.variants.three_powerful",
+  "stmt": "theorem erdos_940.variants.three_powerful :\n    \u2200\u1da0 x in atTop, \u2203 (S : Multiset \u2115), S.card \u2264 3 \u2227 (\u2200 s \u2208 S, (2).Full s) \u2227 x = S.sum := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "946.lean",
+  "name": "erdos_946.variants.spiro_5040",
+  "stmt": "theorem erdos_946.variants.spiro_5040 : {n : \u2115 | \u03c3 0 n = \u03c3 0 (n + 5040)}.Infinite := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "946.lean",
+  "name": "erdos_946.variants.heathbrown_lower_bound",
+  "stmt": "theorem erdos_946.variants.heathbrown_lower_bound :\n    (fun x => x / (x.log)^7) =O[atTop] erdos946Count := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "946.lean",
+  "name": "erdos_946.variants.hildebrand_lower_bound",
+  "stmt": "theorem erdos_946.variants.hildebrand_lower_bound :\n    (fun x => x / (x.log.log)^3) =O[atTop] erdos946Count := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "946.lean",
+  "name": "erdos_946.variants.upper_bound",
+  "stmt": "theorem erdos_946.variants.upper_bound : erdos946Count =O[atTop] (fun x => x / \u221ax.log.log ) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.positive_density",
+  "stmt": "theorem erdos_955.variants.positive_density :\n    \u2203 A : Set \u2115, A.HasDensity 0 \u2227 (\u2203 d > 0, (s '' A).HasDensity d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.empty_preimage",
+  "stmt": "theorem erdos_955.variants.empty_preimage :\n    \u2203 A : Set \u2115, 0 < A.lowerDensity \u2227 { x | s x \u2208 A } = \u2205 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.pollack_primes",
+  "stmt": "theorem erdos_955.variants.pollack_primes :\n    { x | Nat.Prime (s x) }.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.troupe_unusually_many_prime_factors",
+  "stmt": "theorem erdos_955.variants.troupe_unusually_many_prime_factors :\n    \u2200 \u03b5 > 0, { x | (1 + \u03b5) * Real.log (Real.log (s x)) <\n      (ArithmeticFunction.cardDistinctFactors (s x) : \u211d) }.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.troupe_sum_of_two_squares",
+  "stmt": "theorem erdos_955.variants.troupe_sum_of_two_squares :\n    { x | \u2203 a b : \u2115, s x = a^2 + b^2 }.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "955.lean",
+  "name": "erdos_955.variants.pollack_pomerance_thompson_bound",
+  "stmt": "theorem erdos_955.variants.pollack_pomerance_thompson_bound :\n    \u2200 (A : Set \u2115) (\u03b5 : \u2115 \u2192 \u211d),\n      Tendsto \u03b5 atTop (\ud835\udcdd 0) \u2192\n      (\u2200\u1da0 n : \u2115 in atTop, (count (\u00b7 \u2208 A) n : \u211d) \u2264 (n : \u211d) ^ ((1 / 2 : \u211d) + \u03b5 n)) \u2192\n      { x | s x \u2208 A }.HasDensity 0 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "964.lean",
+  "name": "erdos_964.variants.eberhard",
+  "stmt": "theorem erdos_964.variants.eberhard (q : \u211a) (hq : 0 < q) :\n    {n : \u2115 | 0 < n \u2227 tauRatio n = q}.Infinite := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "969.lean",
+  "name": "erdos_969.variants.prime_number_theorem",
+  "stmt": "theorem erdos_969.variants.prime_number_theorem :\n    (fun x => |squarefreeCountingError x|) =o[atTop] (fun x : \u2115 => (x : \u211d).sqrt) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "971.lean",
+  "name": "erdos_971.variants.infinite_sequence",
+  "stmt": "theorem erdos_971.variants.infinite_sequence :\n    \u2203 c > (0 : \u211d), \u2203 C > (0 : \u211d),\n      {d : \u2115 | C * (d.totient : \u211d) \u2264\n        #{a < d | a.Coprime d \u2227 (leastCongruentPrime a d : \u211d) > (1 + c) * d.totient * log d}}.Infinite :=\n    by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "971.lean",
+  "name": "erdos_971.variants.many_small",
+  "stmt": "theorem erdos_971.variants.many_small :\n    \u2200 \u03b5 > (0 : \u211d), \u2203 C > (0 : \u211d), \u2200\u1da0 d in atTop,\n      C * (d.totient : \u211d) \u2264\n        #{a < d | a.Coprime d \u2227 (leastCongruentPrime a d : \u211d) < \u03b5 * d.totient * log d} := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "976.lean",
+  "name": "erdos_976.variants.nagell_ricci",
+  "stmt": "theorem erdos_976.variants.nagell_ricci (f : \u2124[X]) (hf : Irreducible f)\n    (hd : 2 \u2264 f.natDegree) :\n    (fun n : \u2115 \u21a6 (n : \u211d) * Real.log n) =O[atTop] fun n \u21a6 (F f n : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "976.lean",
+  "name": "erdos_976.variants.erdos",
+  "stmt": "theorem erdos_976.variants.erdos (f : \u2124[X]) (hf : Irreducible f) (hd : 2 \u2264 f.natDegree) :\n    \u2203 c > (0 : \u211d),\n      (fun n : \u2115 \u21a6 (n : \u211d) * Real.log n ^ (c * Real.log (Real.log (Real.log n)))) =O[atTop]\n        fun n \u21a6 (F f n : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "976.lean",
+  "name": "erdos_976.variants.tenenbaum",
+  "stmt": "theorem erdos_976.variants.tenenbaum (f : \u2124[X]) (hf : Irreducible f) (hd : 2 \u2264 f.natDegree) :\n    \u2203 c > (0 : \u211d), (fun n : \u2115 \u21a6 (n : \u211d) * Real.exp (Real.log n ^ c)) =O[atTop]\n      fun n \u21a6 (F f n : \u211d) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "977.lean",
+  "name": "erdos_977.variants.stewart",
+  "stmt": "theorem erdos_977.variants.stewart : \u2203 c : \u211d, 0 < c \u2227 \u2200\u1da0 n : \u2115 in atTop,\n    c * (n : \u211d) ^ (1 + 1 / (104 * Real.log (Real.log n))) \u2264 Nat.maxPrimeFac (2 ^ n - 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "977.lean",
+  "name": "erdos_977.variants.lai",
+  "stmt": "theorem erdos_977.variants.lai : \u2200 C : \u211d, C < 1 + 9 * Real.log 2 \u2192\n    \u2203\u1da0 n : \u2115 in atTop, C * n < Nat.maxPrimeFac (n.factorial + 1) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "979.lean",
+  "name": "erdos_979.variants.k2",
+  "stmt": "theorem erdos_979.variants.k2 :\n    Filter.limsup (fun n => (solutionSet n 2).encard) Filter.atTop = \u22a4 := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "980.lean",
+  "name": "erdos_980",
+  "stmt": "theorem erdos_980 (k : \u2115) (hk : 2 \u2264 k) :\n    \u2203 c > (0 : \u211d), residueSum k ~[atTop] fun x \u21a6 c * x / Real.log x := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "980.lean",
+  "name": "erdos_980.variants.erdos_two",
+  "stmt": "theorem erdos_980.variants.erdos_two :\n    residueSum 2 ~[atTop]\n      fun x \u21a6 (\u2211' i : \u2115, (Nat.nth Nat.Prime i : \u211d) / 2 ^ (i + 1)) * x / Real.log x := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "981.lean",
+  "name": "erdos_981.variants.first_time",
+  "stmt": "theorem erdos_981.variants.first_time (\u03b5 : \u211d) (h\u03b5 : 0 < \u03b5) :\n    \u2203 c > (0 : \u211d), Tendsto (fun x \u21a6 (\u2211 p : Nat.primesBelow \u2308x\u2309\u208a, f' \u03b5 p) * log x / x) atTop (\ud835\udcdd c) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "983.lean",
+  "name": "erdos_983.variants.erdos_straus",
+  "stmt": "theorem erdos_983.variants.erdos_straus :\n    \u2200 A : \u211d, 0 < A \u2192\n      (fun n : \u2115 \u21a6 (f (Nat.primeCounting n + 1) n : \u211d) -\n          2 * (Nat.primeCounting (Nat.sqrt n) : \u211d)) =o[atTop]\n        (fun n : \u2115 \u21a6 Real.sqrt n / Real.log n ^ A) := by\n  sorry",
+  "tag": "@[category research solved, AMS 11]",
+  "fp": false,
+  "palomar": []
+ },
+ {
+  "file": "994.lean",
+  "name": "erdos_994",
+  "stmt": "theorem erdos_994 :\n    \u00ac \u2200 E \u2286 Ioo (0 : \u211d) 1, MeasurableSet E \u2192\n      \u2200\u1d50 \u03b1 : \u211d, Tendsto (visitAverage E \u03b1) atTop (nhds (volume E).toReal) := by\n  sorry",
+  "tag": "@[category research solved, question, AMS 11 28]",
+  "fp": false,
+  "palomar": []
+ }
+]

@@ -1,0 +1,700 @@
+848 theorem erdos_848 : ∀ N, Erdos848For N 
+4 theorem erdos_4 : (∀ C > 0, Erdos4For C) 
+210 theorem erdos_210.variants.seven : f 7 = 3 
+629 theorem erdos_629.variants.n_two : n 2 = 6 
+902 theorem erdos_902.variants.f_two : f 2 = 7 
+213 theorem erdos_213.variants.KK08 : Erdos213For 7 
+427 theorem erdos_427.variants.shiu : ShiuTheorem 
+629 theorem erdos_629.variants.n_three : n 3 = 14 
+652 theorem erdos_652 : Tendsto alpha atTop atTop 
+436 theorem erdos_436.parts.i : ∀ k ≥ 2, Λ k 2 < ⊤ 
+436 theorem erdos_436.variants.two_two : Λ 2 2 = 9 
+827 theorem erdos_827.variants.n_four_le : n 4 ≤ 9 
+827 theorem erdos_827.variants.n_five_le : n 5 ≤ 37 
+188 theorem erdos_188.variants.nonempty : s.Nonempty 
+721 theorem erdos_721.lower_bound : HunterLowerBound 
+210 theorem erdos_210.parts.i : Tendsto f atTop atTop 
+214 theorem erdos_214.variants.bounds : 4 ≤ k ∧ k ≤ 7 
+436 theorem erdos_436.variants.three_two : Λ 3 2 = 77 
+508 theorem HadwigerNelsonAtLeastFive : 5 ≤ χ(ℝ²) 
+830 theorem erdos_830.variants.erdos : A =o[atTop] id 
+214 theorem erdos_214.variants.juhasz : HasRedCopies 4 
+416 theorem erdos_416.variants.Pillai : V =o[atTop] id 
+436 theorem erdos_436.variants.four_two : Λ 4 2 = 1224 
+436 theorem erdos_436.variants.five_two : Λ 5 2 = 7888 
+91 theorem erdos_91.variants.five : UniqueMinimizer 5 
+436 theorem erdos_436.variants.six_two : Λ 6 2 = 202124 
+91 theorem erdos_91.variants.nine: ¬ UniqueMinimizer 9 
+91 theorem erdos_91.variants.eight: ¬ UniqueMinimizer 8 
+1026 theorem erdos_1026 : IsGreatest admissibleConstants 1 
+934 theorem erdos_934.variants.h_three_three : h 3 3 = 23 
+436 theorem erdos_436.variants.seven_two : Λ 7 2 = 1649375 
+436 theorem erdos_436.variants.three_three : Λ 3 3 = 23532 
+507 theorem erdos_507.variants.lower_kps82 : lowerBest ≪ α 
+902 theorem erdos_902.variants.szekeres_f_three : f 3 = 19 
+214 theorem erdos_214.variants.egmrss : 3 ≤ k ∧ k ≤ 10 ^ 12 
+318 theorem erdos_318.parts.ii : P₁ ({n | IsSquare n} \ {1}) 
+721 theorem erdos_721.upper_bound : SubexponentialUpperBound 
+934 theorem erdos_934.variants.kmp_h_three_four : 71 ≤ h 3 4 
+1064 theorem erdos_1064 : {n | φ n > φ (n - φ n)}.HasDensity 1 
+1140 theorem erdos_1140 : ¬ {n : ℕ | Erdos1140Prop n}.Infinite 
+264 theorem erdos_264.parts.i : ¬IsIrrationalitySequence (2 ^ ·) 
+270 theorem erdos_270.variants.linear : Irrational (series id) 
+351 theorem erdos_351.variants.X_sq : HasCompleteImage (X ^ 2) 
+368 theorem erdos_368.variants.tendsto : Tendsto F atTop atTop 
+4 theorem erdos_4.variants.rankin : ∃ C > 0, Erdos4For C 
+232 theorem erdos_232.variants.croft_lower_bound : 0.22936 ≤ m₁ 
+787 theorem erdos_787.variants.integers (n : ℕ) : g ℤ n = g ℝ n 
+214 theorem erdos_214.variants.csizmadia_toth : ¬ HasRedCopies 8 
+292 theorem erdos_292.variants.mul : ∀ m ∈ A, ∀ n ∈ A, m * n ∈ A 
+939 theorem erdos_939.variants.seven : (Erdos939Sums 7).Nonempty 
+939 theorem erdos_939.variants.eight : (Erdos939Sums 8).Nonempty 
+241 theorem erdos_241.variants.r_eq_2 : BoseChowlaConjecture 2 
+292 theorem erdos_292.variants.prime_pow : ∀ n ∈ A, ¬ IsPrimePow n 
+292 theorem erdos_292.variants.two_mul : ∀ n ∈ A, 1 < n → 2 * n ∈ A 
+5 theorem erdos_5.variants.erdos_ricci : 0 < volume limitPointSet 
+1070 theorem erdos_1070.parts.ii : ¬ ∀ n : ℕ, (n : ℝ) / 4 ≤ (f n : ℝ) 
+210 theorem erdos_210.lower_bound : ∀ n : ℕ, 3 ≤ n → 3 * n ≤ 7 * f n 
+436 theorem erdos_436.variants.ge_four : ∀ k ≥ 2, ∀ l ≥ 4, Λ k l = ⊤ 
+513 theorem erdos_513.variants.lower_bound : maxTermConstant > 1 / 2 
+1171 theorem k_one : OrdinalMultiColorRamsey (ω_ 1 ^ 2) (ω_ 1 * ω) 3 1 
+318 theorem erdos_318.parts.i : ∃ A : Set ℕ, HasPosDensity A ∧ ¬ P₁ A 
+934 theorem erdos_934.variants.h_one : ∀ d : ℕ, d ≠ 2 → h 1 d = d + 1 
+1148 theorem erdos_1148.variants.weaker : ∀ n, erdos_1148_weaker_prop n 
+1190 theorem erdos_1190.variants.tendsto_zero : Tendsto eps atTop (𝓝 0) 
+252 theorem erdos_252.variants.k_eq_one : Irrational (erdos_252_sum 1) 
+252 theorem erdos_252.variants.k_eq_two : Irrational (erdos_252_sum 2) 
+1107 theorem erdos_1107.variants.two : ∀ᶠ n in atTop, SumOfRPowerful 2 n 
+21 theorem erdos_21.variants.lower (n : ℕ) : (8 / 3 : ℝ) * n - 3 ≤ f n 
+214 theorem erdos_214.variants.juhasz_twelve_points : ¬ HasRedCopies 12 
+252 theorem erdos_252.variants.k_eq_zero : Irrational (erdos_252_sum 0) 
+252 theorem erdos_252.variants.k_eq_four : Irrational (erdos_252_sum 4) 
+436 theorem erdos_436.variants.even_three : ∀ k ≥ 2, Even k → Λ k 3 = ⊤ 
+591 theorem erdos_591 : OrdinalCardinalRamsey (ω ^ ω ^ 2) (ω ^ ω ^ 2) 3 
+767 theorem erdos_767.variants.czipszer (k n : ℕ) : g k n ≤ (k + 1) * n 
+252 theorem erdos_252.variants.k_eq_three : Irrational (erdos_252_sum 3) 
+507 theorem erdos_507.variants.upper_trivial : α ≪ (fun n ↦ 1 / (n : ℝ)) 
+1066 theorem erdos_1066.variants.pollack (n : ℕ) : (n : ℝ) / 4 ≤ (g n : ℝ) 
+210 theorem erdos_210.variants.green_tao : ∀ᶠ n : ℕ in atTop, n ≤ 2 * f n 
+50 theorem erdos_50_schoenberg : ∃ f : ℝ → ℝ, IsDistributionOfPhiRatio f 
+505 theorem erdos_505.small_dim (n : ℕ) (hn : n ≤ 3) : BorsukConjecture n 
+1084 theorem erdos_1084.variants.easy_upper_d2 (hn : n ≠ 0) : f 2 n < 3 * n 
+360 theorem erdos_360 : (fun n : ℕ ↦ (f n : ℝ)) =Θ[atTop] erdos_360.answer 
+399 theorem erdos_399.variants.pollack_shapiro (n x : ℕ) : n ! + 1 ≠ x ^ 4 
+507 theorem erdos_507.variants.lower_erdos : α ≫ (fun n ↦ 1 / (n : ℝ) ^ 2) 
+650 theorem erdos_650.variants.erdos_selfridge (m : ℕ) : f (m ^ 2) ≤ 2 * m 
+902 theorem erdos_902.variants.erdos_lower (n : ℕ) : 2 ^ (n + 1) - 1 ≤ f n 
+939 theorem erdos_939.variants.finite : ¬ ∀ r ≥ 4, (Erdos939Sums r).Finite 
+5 theorem erdos_5.variants.pintz : ∃ c > (0 : ℝ), Icc 0 c ⊆ limitPointSet 
+1182 theorem erdos_1182.variants.F_ge_pred {n : ℕ} (hn : 2 ≤ n) : n - 1 ≤ F n 
+1182 theorem erdos_1182.variants.brandt : ∀ᶠ n : ℕ in atTop, F n ≤ 84 * n 
+590 theorem erdos_590.variants.two : OrdinalCardinalRamsey (ω ^ 2) (ω ^ 2) 3 
+633 lemma erdos_633 : T ∈ erdos_633.answer ↔ ∀ n, IsCuttable n T → IsSquare n := sorry
+767 theorem erdos_767.variants.posa (n : ℕ) (hn : 4 ≤ n) : g 1 n = 2 * n - 4 
+961 theorem erdos_961.sylvester_schur (k : ℕ) (hk : 0 < k) : Erdos961Prop k k 
+1186 theorem erdos_1186.variants.van_der_waerden (k : ℕ) (hk : 2 ≤ k) : 0 < δ k 
+131 theorem erdos_131.variants.elrss (N : ℕ) : (F N : ℝ) < 3 * Real.sqrt N + 1 
+5 theorem erdos_5.variants.goldston_pintz_yildirim : (0 : ℝ) ∈ limitPointSet 
+650 theorem erdos_650.variants.erdos_suranyi (m : ℕ) : Real.sqrt m ≤ (f m : ℝ) 
+878 theorem erdos_878.parts.iii_all : ¬ ∀ x : ℕ, maxUpTo f x = maxUpTo F x 
+210 theorem erdos_210.variants.csima_sawyer : ∀ n : ℕ, 8 ≤ n → 6 * n ≤ 13 * f n 
+70 theorem erdos_rado (n : ℕ) (hn : 2 ≤ n) : RealCardinalRamsey3 (ω + n) 4 
+1066 theorem erdos_1066.variants.swanepoel (n : ℕ) : (8 / 31 : ℝ) * n ≤ (g n : ℝ) 
+1168 theorem under_GCH (hGCH : GCH) : ¬ CardinalCountableColorRamsey (ℵ_ (ω + 1)) 
+851 theorem erdos_851.variants.romanoff : 0 < Set.lowerDensity twoPowAddPrimeSet 
+1026 theorem erdos_1026.variants.upper_bound : 1 ∈ upperBounds admissibleConstants 
+291 theorem erdos_291.parts.ii : { n : ℕ | Nat.gcd (a n) (L n) > 1 }.Infinite 
+513 theorem erdos_513.variants.upper_bound : ∃ c > 0, maxTermConstant ≤ 2 / π - c 
+1186 theorem erdos_1186.variants.prs_bounds : 1675 / 32768 ≤ δ 3 ∧ δ 3 ≤ 117 / 2192 
+345 theorem kthPowers_isAddComplete : ∀ k : ℕ, 0 < k → IsAddComplete (kthPowers k) 
+470 theorem erdos_470.variants.weird_pos_density : {n : ℕ | n.Weird}.HasPosDensity 
+651 theorem nonempty_cardSet {k : ℕ} (hk : 2 ≤ k) (n : ℕ) : (cardSet k n).Nonempty 
+829 theorem mordell : limsup (fun n : ℕ => (sumRep cubes n : ℕ∞)) atTop = (⊤ : ℕ∞) 
+1026 theorem erdos_1026.variants.lower_bound : 1 / Real.sqrt 2 ∈ admissibleConstants 
+150 theorem erdos_150.variants.seymour (m : ℕ) : 3 ^ m ≤ maxMinimalCuts (3 * m + 2) 
+5 theorem erdos_5.variants.hildebrand_maier : ∀ C : ℝ, ∃ x ∈ limitPointSet, C < x 
+138 theorem erdos_138.variants.upper (k : ℕ) : W k ≤ 2 ^ (2 ^ (2 ^ 2 ^ 2 ^ (k + 9))) 
+264 theorem erdos_264.variants.example : IsIrrationalitySequence (fun n ↦ 2 ^ (2 ^ n)) 
+470 theorem erdos_470.variants.odd_weird_10_pow_21 : ∀ n < 10 ^ 21, Odd n → ¬n.Weird 
+652 theorem erdos_652.variants.elekes : ∀ k : ℕ, ∃ a : ℝ, AdmissibleConstant k a 
+1203 theorem erdos_1203.variants.lower_bound : ∀ ε > 0, ∀ᶠ n in atTop, F n ≥ 1 - ε 
+138 theorem monoAP_guarantee_set_nonempty (r k) : (monoAP_guarantee_set r k).Nonempty 
+138 theorem erdos_138.variants.prime (p : ℕ) (hp : p.Prime) : p * (2 ^ p) ≤ W (p + 1) 
+418 theorem erdos_418.variants.sigma : 0 < {n : ℕ | n.IsUntouchable}.lowerDensity 
+593 theorem erdos_593.variants.common_pair_not_obligatory : ¬ commonPair.IsObligatory 
+946 theorem erdos_946.variants.spiro_5040 : {n : ℕ | σ 0 n = σ 0 (n + 5040)}.Infinite 
+120 theorem erdos_120.variants.finite_set {A : Set ℝ} (h : A.Finite) : ¬ Erdos120For A 
+939 theorem erdos_939.variants.infinite_of_six_le : ∀ r ≥ 6, (Erdos939Sums r).Infinite 
+466 theorem erdos_466.variants.graham : ∀ X : ℝ, 1 ≤ X → Real.log X / 10 < N X (1 / 10) 
+876 theorem erdos_876.variants.recip_sum_bounds : 2.064 < maxRecipSum ∧ maxRecipSum < 4 
+934 theorem erdos_934.variants.upper : ∀ t d : ℕ, 1 ≤ t → 2 * h t d ≤ 3 * d ^ t + 2 
+1182 theorem erdos_1182.parts.iii : ¬ Tendsto (fun n : ℕ ↦ (F n : ℝ) / n) atTop atTop 
+1182 theorem erdos_1182.variants.nikiforov_rousseau : ∀ᶠ n : ℕ in atTop, F n < 50 * n 
+188 theorem erdos_188.variants.estimate : (∀ k, k ∈ s → 5 ≤ k) ∧ (∃ k ∈ s, k ≤ 10000000) 
+821 theorem erdos_821.variants.pillai : atTop.limsup (fun n : ℕ ↦ (g n : EReal)) = ⊤ 
+955 theorem erdos_955.variants.pollack_primes : { x | Nat.Prime (s x) }.HasDensity 0 
+1057 theorem erdos_1057.variants.agp_infinite : Tendsto carmichaelCounting atTop atTop 
+393 theorem erdos_393.variants.berend_osgood (m : ℕ) : {n : ℕ | f n = m}.HasDensity 0 
+441 theorem erdos_441.variants.lower_bound : ∃ C : ℝ, ∀ N : ℕ, √(9 / 8 * N) - C ≤ g N 
+675 theorem erdos_675.variants.squarefree : HasTranslationProperty {m : ℕ | Squarefree m} 
+840 theorem erdos_840.variants.erdos_freud_lower : IsQuasiSidonConstant (2 / Real.sqrt 3) 
+961 theorem erdos_961.variants.erdos_upper_bound : ∀ᶠ k in atTop, f k < 3 * k / log k 
+1129 theorem erdos_1129 (n : ℕ) : {x : Fin n → ℝ | IsMinimiser x} = erdos_1129.answer n 
+651 theorem erdos_651.variants.antitone {k : ℕ} (hk : 2 ≤ k) (n : ℕ) : f (k + 1) n ≤ f k n 
+724 theorem erdos_724.variants.bose_parker_shrikhande : ∀ n : ℕ, 7 ≤ n → 2 ≤ maxMOLS n 
+860 theorem erdos_860.variants.ruzsa : Tendsto (fun n : ℕ ↦ (h n : ℝ) / n) atTop atTop 
+232 theorem erdos_232.variants.hexagonal_lower_bound : Real.pi / (8 * Real.sqrt 3) ≤ m₁ 
+1028 theorem erdos_1028.variants.lower_bound : ∀ᶠ n : ℕ in atTop, (n : ℝ) / 4 ≤ (H n : ℝ) 
+346 theorem erdos_346.variants.f_isAddStronglyCompleteNatSeq : IsAddStronglyCompleteNatSeq f 
+683 theorem erdos_683.variant.sylvester_schur : ∀ n k : ℕ, 0 < k ∧ k ≤ n / 2 → P n k > k 
+1084 theorem erdos_1084.variants.upper_d2 : ∃ c > (0 : ℝ), ∀ n > 0, f 2 n < 3 * n - c * sqrt n 
+21 theorem erdos_21.variants.small_values : f 1 = 1 ∧ f 2 = 3 ∧ f 3 = 6 ∧ f 4 = 9 ∧ f 5 = 13 
+210 theorem erdos_210.variants.even_upper_bound : ∀ᶠ n : ℕ in atTop, Even n → 2 * f n ≤ n 
+338 theorem erdos_338.variants.kelly (A : Set ℕ) (hA : HasOrder A 2) : HasRestrictedOrder A 4 
+504 theorem erdos_504 {n : ℕ} (hn : 3 ≤ n) : minimaxAngle (2 ^ n) = (1 - 1 / (n : ℝ)) * π 
+709 theorem erdos_709.variants.ersu_upper : f =O[atTop] fun n : ℕ ↦ (n : ℝ) ^ (1 / 2 : ℝ) 
+1005 theorem erdos_1005 : ∃ c : ℝ, 0 < c ∧ Tendsto (fun n : ℕ => (f n : ℝ) / n) atTop (𝓝 c) 
+1022 theorem erdos_1022.variants.lovasz : IsGreatest {c : ℝ | SparseImpliesPropertyB 2 c} 1 
+1207 theorem erdos_1207 : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (P 2 n : ℝ) < (n : ℝ) ^ (1 - c) 
+210 theorem erdos_210.parts.ii : (fun n : ℕ => (f n : ℝ)) =Θ[atTop] (fun n : ℕ => (n : ℝ)) 
+267 theorem erdos_267.variants.fibonacci_inverse_sum : Irrational <| ∑' k, 1 / (Nat.fib k) 
+329 theorem erdos_329.variants.turan_1941 : ∀ (A : Set ℕ), IsSidon A → sidonUpperDensity A ≤ 1 
+697 theorem erdos_697.variants.delta_lt (m : ℕ) (α : ℝ) (hm : 0 < m) : δ m α < (m ^ α + 1) / m 
+697 theorem erdos_697.parts.i {α : ℝ} (hα : α < 1 / log (2 : ℝ)) : Tendsto (δ · α) atTop (𝓝 0) 
+121 theorem erdos_121.variants.three : (fun N : ℕ => (F 3 N : ℝ)) ~[atTop] fun N : ℕ => (N : ℝ) 
+186 theorem erdos_186 : Tendsto (fun N : ℕ ↦ Real.log (F N) / Real.log N) atTop (𝓝 (1 / 4)) 
+210 theorem erdos_210.variants.green_tao_odd : ∀ᶠ n : ℕ in atTop, Odd n → 3 * (n / 4) ≤ f n 
+441 theorem erdos_441.variants.chen : (fun N : ℕ ↦ (g N : ℝ)) ~[atTop] fun N ↦ √(9 / 8 * N) 
+697 theorem erdos_697.parts.ii {α : ℝ} (hα : 1 / log (2 : ℝ) < α) : Tendsto (δ · α) atTop (𝓝 1) 
+757 theorem erdos_757.variants.lowerBound {A : Set ℝ} : 1 / (2 : ℝ) < sSup {c | IsAdmissible c} 
+757 theorem erdos_757.variants.upperBound {A : Set ℝ} : sSup {c | IsAdmissible c} < 3 / (5 : ℝ) 
+946 theorem erdos_946.variants.upper_bound : erdos946Count =O[atTop] (fun x => x / √x.log.log ) 
+590 theorem erdos_590.variants.finite_cardinal (m : ℕ) : OrdinalCardinalRamsey (ω ^ ω) (ω ^ ω) m 
+782 theorem erdos_782.variants.no_four_term_ap : Set.IsAPOfLengthFree {n : ℕ | IsSquare n} 4 
+1182 theorem erdos_1182.variants.befrs_lower {n : ℕ} (hn : 4 ≤ n) : n + (2 * n + 1) / 15 ≤ F n 
+150 theorem erdos_150.variants.erdos_nesetril : ¬ ∀ m : ℕ, maxMinimalCuts (3 * m + 2) = 3 ^ m 
+329 theorem erdos_329.variants.lower_bound : ∃ (A : Set ℕ), IsSidon A ∧ sidonUpperDensity A ≥ 1/2 
+36 theorem erdos_36.variants.exists : ∃ c, atTop.Tendsto MinOverlapQuotient (𝓝 c) ∧ c < 0.385694 
+441 theorem erdos_441.variants.erdos_upper_bound : ∃ C : ℝ, ∀ N : ℕ, (g N : ℝ) ≤ √(4 * N) + C 
+830 theorem erdos_830.variants.pomerance : ∀ᶠ x in atTop, A x ≤ x * rexp (- Real.nthRoot 3 x.log) 
+1022 theorem erdos_1022.variants.lt_two : ∀ (t : ℕ) (c : ℝ), SparseImpliesPropertyB t c → c < 2 
+1182 theorem erdos_1182.parts.ii : (fun n : ℕ ↦ (F n : ℝ)) =Θ[atTop] erdos_1182.parts.ii.answer 
+12 theorem erdos_12.variants.erdos_sarkozy_density_0 (A : Set ℕ) (hA : IsGood A) : A.HasDensity 0 
+195 theorem erdos_195.variants.leq_5_bound : 5 ≥ sSup {k : ℕ | ∀ f : ℕ ≃ ℤ, HasMonotoneAP f k} 
+195 theorem erdos_195.variants.leq_4_bound : 4 ≥ sSup {k : ℕ | ∀ f : ℕ ≃ ℤ, HasMonotoneAP f k} 
+790 theorem erdos_790.parts.ii : Tendsto (fun n : ℕ ↦ (l n : ℝ) / Real.sqrt (n : ℝ)) atTop atTop 
+127 theorem erdos_127.variants.alon_upper : ∃ C : ℝ, ∀ m : ℕ, (f m : ℝ) ≤ C * (m : ℝ) ^ (1 / 4 : ℝ) 
+437 theorem erdos_437.variants.little_o : (fun x : ℕ ↦ (L x : ℝ)) =o[atTop] fun x : ℕ ↦ (x : ℝ) 
+629 theorem erdos_629.variants.hmt_recursion (k : ℕ) (hk : 2 ≤ k) : n k ≤ k * n (k - 2) + 2 ^ k 
+771 theorem erdos_771 : (fun n : ℕ ↦ (f n : ℝ)) ~[atTop] fun n : ℕ ↦ (n : ℝ) / (2 * Real.log n) 
+934 theorem erdos_934.variants.ccjk_conjecture_false : ¬ ∀ d : ℕ, h 3 d + d ^ 2 ≤ d ^ 3 + d + 2 
+977 theorem erdos_977.variants.schinzel : ∀ n : ℕ, 12 < n → 2 * n < Nat.maxPrimeFac (2 ^ n - 1) 
+1100 theorem erdos_1100.parts.i : ∀ C : ℝ, {n : ℕ | (tauPerp n : ℝ) ≤ C * (ω n : ℝ)}.HasDensity 0 
+503 theorem erdos_503.variants.R2 : IsGreatest {(A.ncard) | (A : Set ℝ²) (hA : A.IsIsosceles)} 6 
+503 theorem erdos_503.variants.R3 : IsGreatest {(A.ncard) | (A : Set ℝ³) (hA : A.IsIsosceles)} 8 
+756 theorem erdos_756 : (fun n : ℕ => (n : ℝ)) =O[atTop] (fun n : ℕ => (maxRichDistances n : ℝ)) 
+877 theorem erdos_877.variants.cameron_erdos : ∀ᶠ n : ℕ in atTop, (2 : ℝ) ^ ((n : ℝ) / 4) < fm n 
+107 theorem ersz_bounds : ∀ n ≥ 3, 2^(n - 2) + 1 ≤ f n ∧ f n ≤ Nat.choose (2 * n - 4) (n - 2) + 1 
+413 theorem erdos_413.parts.ii : (∃ ε > (0 : ℝ), { n | IsBarrier (fun n => ε * ω n) n }.Infinite) 
+418 theorem erdos_418.variants.soln : { 2 ^ (k + 1) * 509203 | k } ⊆ { (n - n.totient : ℕ) | n }ᶜ 
+1099 theorem erdos_1099.variants.factorial : ∀ α : ℝ, 1 < α → ∃ C : ℝ, ∀ n : ℕ, h α n.factorial ≤ C 
+1100 theorem erdos_1100.variants.eq_omega (k : ℕ) : ∃ n : ℕ, Squarefree n ∧ ω n = k ∧ tauPerp n = k 
+36 theorem minimum_overlap.variants.lower.white_2022 : 0.379005 ≤ atTop.liminf MinOverlapQuotient 
+821 theorem erdos_821.variants.erdos : ∃ c > (0 : ℝ), { n : ℕ | (n : ℝ) ^ c < (g n : ℝ) }.Infinite 
+1 theorem erdos_1.variants.least_N_9 : IsLeast { N | ∃ A, IsSumDistinctSet A N ∧ A.card = 9 } 161 
+1084 theorem erdos_1084.variants.triangular_optimal_d2 : f 2 (3 * n ^ 2 + 3 * n + 1) = 9 * n ^ 2 + 3 * n 
+133 theorem erdos_133.variants.lower_bound : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (1 - ε) * √n ≤ f n 
+36 theorem minimum_overlap.variants.upper.MRS_1956 : atTop.limsup MinOverlapQuotient ≤ (2 : ℝ) / 5 
+454 theorem erdos_454.variants.two_le_limsup : 2 ≤ limsup (fun n => (f n - 2 * n.nth Prime : ℕ∞)) atTop 
+651 theorem erdos_651.variants.planar : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (1 + c) ^ n < (f 2 n : ℝ) 
+709 theorem erdos_709.variants.ersu_lower : ∃ c > (0 : ℝ), (fun n : ℕ ↦ Real.log n ^ c) =O[atTop] f 
+727 theorem erdos_727.variants.k_1 : letI k := 1 Set.Infinite {n : ℕ | (n + k)! ^ 2 ∣ (2 * n)!} 
+893 theorem erdos_893.variants.unbounded : ¬ BddAbove (Set.range fun n : ℕ => (f (2 * n) : ℝ) / f n) 
+917 theorem erdos_917.variants.dirac (n : ℕ) (hn : 1 ≤ n) : 4 * n ^ 2 + 8 * n + 3 ≤ f 6 (4 * n + 2) 
+1085 theorem erdos_1085.variants.upper_d2 : (fun n ↦ (f 2 n : ℝ)) =O[atTop] (fun n ↦ (n : ℝ) ^ (4/3 : ℝ)) 
+1221 theorem erdos_1221.variants.mu_ge {r : ℕ} (hr : 1 ≤ r) : ENNReal.ofReal (1 + 1 / (r : ℝ)) ≤ mu r 
+30 theorem erdos_30.variants.lindstrom (N : ℕ) : (h N : ℝ) ≤ (N : ℝ).sqrt + (N : ℝ) ^ (4⁻¹ : ℝ) + 1 
+687 theorem erdos_687.variants.iwaniec : (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop] (fun x : ℕ ↦ (x : ℝ) ^ 2) 
+789 theorem erdos_789.variants.isBigO_sq : (fun n ↦ (subsetSumThreshold n : ℝ)) =O[atTop] fun n ↦ √n 
+92 theorem erdos_92.variants.weak : ¬ ∃ o : ℕ → ℝ, o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ n, (f n : ℝ) ≤ n^(o n) 
+92 theorem erdos_92.variants.strong : ¬ ∃ c > 0, ∀ᶠ n in atTop, (f n : ℝ) ≤ n^(c / (n : ℝ).log.log) 
+283 theorem erdos_283.variants.van_doorn_linear : ∀ b : ℤ, 1 ≤ b → b ≤ 5000 → Condition (X + C (b : ℚ)) 
+30 theorem erdos_30.variants.singer : ∀ ε > (0 : ℝ), ∀ᶠ N : ℕ in atTop, (1 - ε) * (N : ℝ).sqrt ≤ h N 
+30 theorem erdos_30.variants.isEquivalent_sqrt : (fun N => (h N : ℝ)) ~[atTop] fun N => (N : ℝ).sqrt 
+368 theorem erdos_368.variants.subpower : ∀ δ : ℝ, 0 < δ → ∃ᶠ n : ℕ in atTop, (F n : ℝ) ≤ (n : ℝ) ^ δ 
+597 theorem erdos_597.variants.erdos_hajnal : OrdinalCardinalRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) * ω) 3 
+748 theorem erdos_748.variants.green_sapozhenko : ∃ C : ℝ, ∀ n : ℕ, (f n : ℝ) ≤ C * 2 ^ ((n : ℝ) / 2) 
+955 theorem erdos_955.variants.empty_preimage : ∃ A : Set ℕ, 0 < A.lowerDensity ∧ { x | s x ∈ A } = ∅ 
+1136 theorem erdos_1136.variants.mueller : AvoidsPowersOfTwo muellerSet ∧ muellerSet.HasDensity (1 / 2) 
+1186 theorem erdos_1186.variants.probabilistic (k : ℕ) (hk : 2 ≤ k) : δ k ≤ 1 / (((k : ℝ) - 1) * 2 ^ k) 
+123 theorem erdos_123.variants.erdos_lewin_3_5_7 : IsDComplete (↑(powers 3) * ↑(powers 5) * ↑(powers 7)) 
+202 theorem erdos_202.variants.erdos_szemeredi : (fun N => (f N : ℝ)) =o[atTop] (fun N : ℕ => (N : ℝ)) 
+651 theorem erdos_651 : ¬ ∀ k : ℕ, 3 ≤ k → ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (1 + c) ^ n < (f k n : ℝ) 
+979 theorem erdos_979.variants.k2 : Filter.limsup (fun n => (solutionSet n 2).encard) Filter.atTop = ⊤ 
+1057 theorem erdos_1057.variants.agp_lower_bound : ∀ᶠ x in atTop, carmichaelCounting x > x ^ (2 / 7 : ℝ) 
+205 theorem erdos_205.parts.i : ¬ ∀ᶠ n : ℕ in atTop, IsRepresentable (fun m => Real.log (Real.log m)) n 
+539 theorem erdos_539.variants.sq_isBigO : (fun n : ℕ ↦ √n) =O[atTop] fun n ↦ (cofactorThreshold n : ℝ) 
+787 theorem erdos_787.variants.klarner : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * Real.log n ≤ (g ℝ n : ℝ) 
+878 theorem erdos_878.variants.H_div_self_liminf_finite : ∃ C : ℝ, ∃ᶠ x : ℕ in atTop, H x / (x : ℝ) ≤ C 
+889 theorem erdos_889.variants.v0_gt_1 : ∀ n : ℕ, n ∉ ({0, 1, 2, 3, 4, 7, 8, 16} : Finset ℕ) → 1 < v₀ n 
+1109 theorem erdos_1109.variants.erdos_sarkozy_lower : (fun N : ℕ => Real.log N) ≪ fun N : ℕ => (f N : ℝ) 
+185 theorem erdos_185.variants.moser : (fun n : ℕ => (3 : ℝ) ^ n / √n) =O[atTop] fun n : ℕ => (f3 n : ℝ) 
+447 theorem erdos_447.parts.i : (fun n : ℕ => (maxUnionFree n : ℝ)) =o[atTop] (fun n : ℕ => (2 : ℝ) ^ n) 
+494 theorem erdos_494.variants.gordon_fraenkel_straus : ∀ k > 2, ∀ᶠ card in atTop, Erdos494Unique k card 
+824 theorem erdos_824.variants.pollack_pomerance : Tendsto (fun x : ℕ ↦ (h x : ℝ) / (x : ℝ)) atTop atTop 
+946 theorem erdos_946.variants.heathbrown_lower_bound : (fun x => x / (x.log)^7) =O[atTop] erdos946Count 
+964 theorem erdos_964.variants.eberhard (q : ℚ) (hq : 0 < q) : {n : ℕ | 0 < n ∧ tauRatio n = q}.Infinite 
+1028 theorem erdos_1028.variants.upper_bound : (fun n => (H n : ℝ)) ≪ (fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ)) 
+1189 theorem erdos_1189.parts.iv : {n : ℕ | IsIrreducibleCoveringSet (n.divisors.filter (1 < ·))}.Infinite 
+121 theorem erdos_121.variants.two : (fun N : ℕ => (F 2 N : ℝ)) ~[atTop] fun N : ℕ => 6 / Real.pi ^ 2 * N 
+283 theorem erdos_283.variants.van_doorn_quadratic : ∀ b : ℤ, 1 ≤ b → b ≤ 800 → Condition (X^2 + C (b : ℚ)) 
+696 theorem erdos_696 : ¬ ∀ M : ℝ, {n : ℕ | (h n : ℝ) > 0 ∧ (H n : ℝ) / (h n : ℝ) > M}.HasDensity 1 
+878 theorem erdos_878.variants.H_div_self_limsup_infinite : ∀ C : ℝ, ∃ᶠ x : ℕ in atTop, C ≤ H x / (x : ℝ) 
+1066 theorem erdos_1066.variants.pach_toth : ∀ ε > (0 : ℝ), ∃ᶠ n : ℕ in atTop, (g n : ℝ) ≤ (5 / 16 + ε) * n 
+1099 theorem erdos_1099.variants.lcm : ∀ α : ℝ, 1 < α → ∃ C : ℝ, ∀ n : ℕ, h α ((Finset.Icc 1 n).lcm id) ≤ C 
+1162 theorem erdos_1162.variants.pyber : (fun n : ℕ ↦ Real.log (f n : ℝ)) =Θ[atTop] fun n : ℕ ↦ (n : ℝ) ^ 2 
+390 theorem erdos_390.variants.theta : (fun n => f n - 2 * n : ℕ → ℝ) =Θ[atTop] (fun n => n / log (n : ℝ)) 
+560 theorem erdos_560.variants.lower_bound : ∀ (n : ℕ), 6 ≤ n → (1 / 60 : ℝ) * (n : ℝ) ^ 2 * 2 ^ n < r̂(n) 
+596 theorem erdos_596.variants.C4_C6_finite_ramsey : HasFiniteRamseyProperty (cycleGraph 4) (cycleGraph 6) 
+917 theorem erdos_917.parts.iii : ¬ ∀ k : ℕ, 6 ≤ k → (fun n : ℕ ↦ (f k n : ℝ)) ~[atTop] conjecturedValue k 
+955 theorem erdos_955.variants.troupe_sum_of_two_squares : { x | ∃ a b : ℕ, s x = a^2 + b^2 }.HasDensity 0 
+1028 theorem erdos_1028.variants.erdos_spencer : (fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ)) ≪ (fun n => (H n : ℝ)) 
+107 theorem su_bound : ∃ r : ℕ → ℝ, r =o[atTop] (fun n => (n : ℝ)) ∧ ∀ n ≥ 3, (f n : ℝ) ≤ 2^(n + r n) 
+1087 theorem erdos_1087.variants.upper : (fun n : ℕ ↦ (f n : ℝ)) =O[atTop] fun n : ℕ ↦ (n : ℝ) ^ (7 / 2 : ℝ) 
+1136 theorem erdos_1136.variants.upper_bound (A : Set ℕ) (hA : AvoidsPowersOfTwo A) : A.lowerDensity ≤ 1 / 2 
+420 theorem erdos_420.variants.pow_four_ninths : ∀ᶠ n : ℕ in atTop, 2 ≤ F (fun m ↦ (m : ℝ) ^ (4 / 9 : ℝ)) n 
+787 theorem erdos_787.variants.choi : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (g ℝ n : ℝ) ≤ (n : ℝ) ^ (2 / 5 + ε) 
+790 theorem erdos_790.variants.upper_bound : (fun n ↦ (l n : ℝ)) =O[atTop] (fun n : ℕ ↦ (n : ℝ) / Real.log n) 
+812 theorem erdos_812.variants.lower_bound : ∀ n : ℕ, n ≥ 2 → (R (n + 1) : ℤ) - (R n : ℤ) ≥ 4 * (n : ℤ) - 8 
+821 theorem erdos_821.variants.lichtman : ∃ c > (0.71568 : ℝ), { n : ℕ | (n : ℝ) ^ c < (g n : ℝ) }.Infinite 
+858 theorem erdos_858.variants.positive : ∃ c : ℝ, 0 < c ∧ Tendsto (fun N : ℕ ↦ M N / log N) atTop (nhds c) 
+902 theorem erdos_902.variants.szekeres_lower : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * n * 2 ^ n ≤ (f n : ℝ) 
+1182 theorem erdos_1182.variants.chvatal {n : ℕ} (T : SimpleGraph (Fin n)) (hT : T.IsTree) : IsTriangleGood T 
+272 theorem erdos_272.variants.isBigO_sq : (fun N ↦ (maxArithInterCard N : ℝ)) =O[atTop] fun N ↦ (N : ℝ) ^ 2 
+50 theorem erdos_50_singular (f : ℝ → ℝ) (hf : IsDistributionOfPhiRatio f) : IsPurelySingularOn f (Icc 0 1) 
+946 theorem erdos_946.variants.hildebrand_lower_bound : (fun x => x / (x.log.log)^3) =O[atTop] erdos946Count 
+980 theorem erdos_980 (k : ℕ) (hk : 2 ≤ k) : ∃ c > (0 : ℝ), residueSum k ~[atTop] fun x ↦ c * x / Real.log x 
+1057 theorem erdos_1057.variants.lichtman_lower_bound : ∀ᶠ x in atTop, carmichaelCounting x > x ^ (0.3389 : ℝ) 
+1100 theorem erdos_1100.variants.erdos_tenenbaum_g (k : ℕ) : (g k : ℝ) ≤ 3 * (3 / (2 : ℝ) ^ ((2 : ℝ) / 3)) ^ k 
+118 theorem erdos_118 : ¬ ∀ α : Ordinal.{0}, OrdinalRamsey α α 3 → ∀ n : ℕ, 3 ≤ n → OrdinalRamsey α α n 
+160 theorem erdos_160.known_upper : (fun n => (erdos_160.h n : ℝ)) =O[atTop] fun n => (n : ℝ) ^ ((2 : ℝ) / 3) 
+168 theorem erdos_168.variants.limit_exists : ∃ x, Filter.Tendsto (fun N => (F N / N : ℝ)) Filter.atTop (𝓝 x) 
+36 theorem minimum_overlap.variants.upper.haugland_2022 : atTop.limsup MinOverlapQuotient ≤ 0.3809268534330870 
+456 theorem erdos_456.variants.linniks_theorem : ∃ L : ℝ, (fun n ↦ (p n : ℝ)) =O[atTop] (fun n ↦ (n : ℝ) ^ L) 
+590 theorem erdos_590.variants.ge_three_false {n : ℕ} (h : 3 ≤ n) : ¬ OrdinalCardinalRamsey (ω ^ n) (ω ^ n) 3 
+709 theorem erdos_709.variants.van_doorn_lower : (fun n : ℕ ↦ Real.log n / Real.log (Real.log n)) =O[atTop] f 
+787 theorem erdos_787.variants.sanders : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, Real.log n ^ (1 + c) ≤ (g ℝ n : ℝ) 
+944 theorem erdos_944.variants.dirac_conjecture.k_eq_5 : ∃ (V : Type u) (G : SimpleGraph V), G.IsErdos944 5 1 
+1024 theorem erdos_1024 : (fun n ↦ (Hypergraph.linearIndependenceNumber n : ℝ)) =Θ[atTop] erdos_1024.answer 
+1087 theorem erdos_1087.variants.lower : (fun n : ℕ ↦ (n : ℝ) ^ 3 * Real.log n) =O[atTop] fun n : ℕ ↦ (f n : ℝ) 
+1204 theorem erdos_1204.variants.B_upper : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, B k ≤ (1 / 2 + ε) * k * Real.log k 
+186 theorem erdos_186.variants.bosznay : ∃ c : ℝ, 0 < c ∧ ∀ᶠ N : ℕ in atTop, c * (N : ℝ) ^ ((1 : ℝ) / 4) ≤ F N 
+629 theorem erdos_629.variants.ert_bounds (k : ℕ) (hk : 1 ≤ k) : 2 ^ (k - 1) < n k ∧ n k < k ^ 2 * 2 ^ (k + 2) 
+888 theorem erdos_888.variants.sarkozy : (fun n ↦ (Nat.findGreatest (p n) n : ℝ)) =o[atTop] (Nat.cast : ℕ → ℝ) 
+890 theorem erdos_890.variants.omega_limsup : limsup (fun n ↦ (ω n : EReal) * (log (log n) / log n)) atTop = 1 
+968 theorem erdos_968.variants.decreasing_steps_pos_lower_density : 0 < {n : ℕ | u n > u (n + 1)}.lowerDensity 
+10 theorem erdos_10.variants.gallagher (ε : ℝ) (hε : 0 < ε) : ∃ k, 1 - ε ≤ (sumPrimeAndTwoPows k).lowerDensity 
+1057 theorem erdos_1057.variants.harman_lower_bound : ∀ᶠ x in atTop, carmichaelCounting x > x ^ (0.33336704 : ℝ) 
+1106 theorem erdos_1106.parts.i : Tendsto (fun n ↦ #(∏ i ∈ Icc 1 n, partitionNumber i).primeFactors) atTop atTop 
+1154 theorem erdos_1154.variants.group {a : ℝ≥0∞} (ha : a ∈ Icc 0 1) : ∃ R : AddSubgroup ℝ, dimH (R : Set ℝ) = a 
+133 theorem erdos_133.variants.hanson_seyffarth : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (f n : ℝ) ≤ (√2 + ε) * √n 
+504 theorem erdos_504.variants.endpoint {n : ℕ} (hn : 3 ≤ n) : minimaxAngle (2 ^ n - 1) = (1 - 1 / (n : ℝ)) * π 
+560 theorem erdos_560.variants.upper_bound : ∀ (n : ℕ), 1 ≤ n → (r̂(n) : ℝ) < (3 / 2 : ℝ) * (n : ℝ) ^ 3 * 2 ^ n 
+672 lemma erdos_672.variants.oblath : Erdos672With 5 2 ∧ Erdos672With 3 3 ∧ Erdos672With 3 4 ∧ Erdos672With 3 5 
+944 theorem erdos_944.variants.dirac_conjecture : ∀ k ≥ 4, ∃ (V : Type u) (G : SimpleGraph V), G.IsErdos944 k 1 
+1023 theorem erdos_1023.variants.hunter : (fun n : ℕ => (F n : ℝ)) ~[atTop] (fun n : ℕ => (n.choose (n / 2) : ℝ)) 
+1129 theorem erdos_1129.variants.unique (n : ℕ) (hn : 2 ≤ n) : ∃! x : Fin n → ℝ, IsCanonical x ∧ Equioscillates x 
+1204 theorem erdos_1204.variants.A_upper : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (A k : ℝ) ≤ (1 + ε) * k * Real.log k 
+133 theorem erdos_133.variants.furedi_seress : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (f n : ℝ) ≤ (2 / √3 + ε) * √n 
+36 theorem minimum_overlap.variants.upper.haugland_1996 : atTop.limsup MinOverlapQuotient ≤ 0.38200298812318988 
+387 theorem erdos_387.variants.schinzel : ∀ᶠ k in atTop, ¬ IsPrimePow k → ∃ n : ℕ, ∀ i < k, ¬ n - i ∣ n.choose k 
+596 theorem erdos_596.variants.C4_free_countable_escape : HasCountableRamseyEscape (cycleGraph 4) (cycleGraph 6) 
+819 theorem erdos_819.variants.erdos_freud_lower : ∀ ε > (0 : ℝ), ∀ᶠ N : ℕ in atTop, (3 / 8 - ε) * N ≤ (f N : ℝ) 
+829 theorem mahler : ∃ C > (0 : ℝ), ∃ᶠ (n : ℕ) in atTop, C * (Real.log n) ^ ((1 : ℝ) / 4) ≤ (sumRep cubes n : ℝ) 
+860 theorem erdos_860.variants.erdos_selfridge_lower : ∀ ε > (0 : ℝ), ∃ᶠ n : ℕ in atTop, (3 - ε) * n ≤ (h n : ℝ) 
+955 theorem erdos_955.variants.positive_density : ∃ A : Set ℕ, A.HasDensity 0 ∧ (∃ d > 0, (s '' A).HasDensity d) 
+1062 theorem erdos_1062.variants.lebensold_bounds : ∀ᶠ n in atTop, (0.6725 : ℝ) * n ≤ f n ∧ f n ≤ (0.6736 : ℝ) * n 
+1086 theorem erdos_1086.variants.raz_sharir : (fun n : ℕ ↦ (g n : ℝ)) =O[atTop] fun n : ℕ ↦ (n : ℝ) ^ (20 / 9 : ℝ) 
+1190 theorem erdos_1190.variants.lower_bound : ∀ ε : ℝ, 0 < ε → ∀ᶠ m : ℕ in atTop, scaleL m ^ (-1 - ε : ℝ) < eps m 
+329 theorem erdos_329.variants.kruckeberg_1961 : ∃ (A : Set ℕ), IsSidon A ∧ sidonUpperDensity A = 1 / Real.sqrt 2 
+423 theorem erdos_423.variants.infinite_complement : ∀ a : ℕ → ℕ, IsHofstadterSeq a → Set.Infinite (Set.range a)ᶜ 
+920 theorem erdos_920.variants.k_eq_3 : (fun n ↦ (f 3 n : ℝ)) =Θ[atTop] (fun n ↦ ((n : ℝ) / log n) ^ (1 / 2 : ℝ)) 
+294 theorem erdos_294.variants.erdos_graham_upper : (fun N : ℕ => (t N : ℝ)) ≪ (fun N : ℕ => (N : ℝ) / Real.log N) 
+61 theorem erdos_61.variants.p5 : ∃ c > (0 : ℝ), IsErdosHajnalLowerBound (pathGraph 5) (fun n : ℕ => (n : ℝ) ^ c) 
+669 theorem erdos_669.variants.k_two (n : ℕ) : maxLinesExactly 2 n = n.choose 2 ∧ maxLinesAtLeast 2 n = n.choose 2 
+827 theorem erdos_827.variants.martinez_roldan_pensado : (fun k : ℕ ↦ (n k : ℝ)) =O[atTop] fun k : ℕ ↦ (k : ℝ) ^ 9 
+917 theorem erdos_917.parts.i : ∀ k : ℕ, 4 ≤ k → ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ 2 ≤ (f k n : ℝ) 
+1100 theorem erdos_1100.parts.ii : ¬ ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (tauPerp n : ℝ) < Real.exp (Real.log n ^ ε) 
+141 theorem erdos_141.variants.first_cases : (∀ k ≥ 3, k ≤ 10 → ∃ (s : Set ℕ), s.IsAPAndPrimeProgressionOfLength k) 
+423 theorem erdos_423.variants.unbounded : ∀ a : ℕ → ℕ, IsHofstadterSeq a → ∀ M : ℕ, ∀ᶠ n in atTop, M + n ≤ a n 
+433 theorem erdos_433 : ∀ k, 2 ≤ k → Tendsto (fun n : ℕ => (g k n : ℝ) / ((n : ℝ) ^ 2 / ((k : ℝ) - 1))) atTop (𝓝 1) 
+61 theorem erdos_61.variants.c5 : ∃ c > (0 : ℝ), IsErdosHajnalLowerBound (cycleGraph 5) (fun n : ℕ => (n : ℝ) ^ c) 
+829 theorem stewart : ∃ C > (0 : ℝ), ∃ᶠ (n : ℕ) in atTop, C * (Real.log n) ^ ((11 : ℝ) / 13) ≤ (sumRep cubes n : ℝ) 
+876 theorem erdos_876.variants.density_zero (A : Set ℕ) (hA : A.Infinite) (hs : IsSubsetSumFree A) : A.HasDensity 0 
+912 theorem erdos_912.variants.selfridge : (fun n => (h n : ℝ)) =Θ[atTop] (fun n => (n / Real.log n) ^ (1 / 2 : ℝ)) 
+929 theorem erdos_929.variants.rosser : ∀ ε : ℝ, 0 < ε → ∀ᶠ k : ℕ in atTop, (k : ℝ) ^ ((1 : ℝ) / 2 - ε) ≤ (S k : ℝ) 
+1085 theorem erdos_1085.variants.lower_d2 : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (1 + c / log (log n)) < f 2 n 
+1204 theorem erdos_1204.variants.A_lower : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (1 / 2 - ε) * k * Real.log k ≤ (A k : ℝ) 
+19 theorem erdos_19.variants.large_n : ∀ᶠ n in atTop, ∀ (V : Type) (C : EFLConfig V n), C.graph.chromaticNumber = n 
+402 theorem erdos_402 (A : Finset ℕ) (h₁ : 0 ∉ A) (h₂ : A.Nonempty) : ∃ᵉ (a ∈ A) (b ∈ A), a.gcd b ≤ (a / A.card : ℚ) 
+798 theorem erdos_798.variants.lower_bound : (fun n : ℕ => (n : ℝ) ^ (2 / 3 : ℝ)) =O[atTop] (fun n : ℕ => (t n : ℝ)) 
+852 theorem erdos_852.variants.tendsto_atTop : ∀ H : ℕ, ∀ᶠ x : ℝ in atTop, ∃ n : ℕ, (n : ℝ) < x ∧ DistinctGapRun n H 
+882 theorem erdos_882.variants.greedy : ∀ᶠ n : ℕ in Filter.atTop, (Real.logb 3 n - 1 : ℝ) ≤ (maxAntichainCard n : ℝ) 
+1095 theorem erdos_1095.variants.lower_solved : ∃ c > 0, (fun k : ℕ ↦ exp (c * log k ^ 2)) =O[atTop] fun k ↦ (g k : ℝ) 
+19 theorem erdos_19.variants.lt_ten : ∀ (V : Type) (n : ℕ) (C : EFLConfig V n), n < 10 → C.graph.chromaticNumber = n 
+269 theorem erdos_269.variants.infinite (P : Set ℕ) (h : ∀ p ∈ P, p.Prime) (h_inf : P.Infinite) : Irrational (series P) 
+30 theorem erdos_30.variants.obryant : ∀ᶠ N in atTop, (h N : ℝ) ≤ (N : ℝ).sqrt + (0.99703 : ℝ) * (N : ℝ) ^ (4⁻¹ : ℝ) 
+413 theorem erdos_413.variants.hasPosDensity_barrier_expProd : { n | IsBarrier (fun m => expProd m) n }.HasPosDensity 
+835 theorem chromaticNumber_johnson_2k_k_lower_bound (hk : 3 ≤ k) (hk' : k ≤ 8) : k + 1 < J(2 * k, k).chromaticNumber 
+90 theorem erdos_90.variants.sawin_explicit : {n : ℕ | (n : ℝ) ^ (1.014114 : ℝ) ≤ (maxUnitDistances n : ℝ)}.Infinite 
+30 theorem erdos_30.variants.erdos_turan : ∃ C : ℝ, ∀ᶠ N in atTop, (h N : ℝ) ≤ (N : ℝ).sqrt + C * (N : ℝ) ^ (4⁻¹ : ℝ) 
+305 theorem erdos_305.variants.bleicher_erdos : ∃ C : ℝ, 0 < C ∧ ∀ᶠ b : ℕ in atTop, (Dmax b : ℝ) ≤ C * b * (log b) ^ 2 
+357 theorem erdos_357.variants.weisenberg : ∃ o : ℕ → ℝ, o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ᶠ n in atTop, (2 + o n) * √n ≤ f n 
+360 theorem erdos_360.variants.vu : (fun n : ℕ ↦ (n : ℝ) ^ (1 / 3 : ℝ) / Real.log n) =O[atTop] (fun n : ℕ ↦ (f n : ℝ)) 
+968 theorem erdos_968.variants.infinite_increasingTriples : {n : ℕ | u n < u (n + 1) ∧ u (n + 1) < u (n + 2)}.Infinite 
+968 theorem erdos_968.variants.infinite_decreasingTriples : {n : ℕ | u n > u (n + 1) ∧ u (n + 1) > u (n + 2)}.Infinite 
+1081 theorem erdos_1081 : ¬ ∃ c > (0 : ℝ), (fun x : ℝ ↦ (A x : ℝ)) ~[atTop] fun x ↦ c * x / Real.sqrt (Real.log x) 
+3 theorem erdos_3.variants.green_tao : ∃ c > (0 : ℝ), (fun N ↦ (r 4 N : ℝ)) ≪ fun N : ℕ ↦ (N : ℝ) * Real.log N ^ (-c) 
+305 theorem erdos_305.variants.prime_lower_bound : ∃ c : ℝ, 0 < c ∧ ∀ᶠ p : ℕ in atTop, p.Prime → c * p * log p ≤ Dmax p 
+394 theorem erdos_394.variants.lower_bound : (fun x ↦ x ^ 2 / Real.log x) ≪ (fun x ↦ ∑ n ∈ Icc 1 ⌊x⌋₊, (t 2 n : ℝ)) 
+5 theorem erdos_5.variants.merikoski (β : Fin 4 → ℝ) (hβmono : Monotone β) : ∃ i j, i < j ∧ β j - β i ∈ limitPointSet 
+813 theorem erdos_813.variants.bucic_sudakov : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (5 / 12 - ε : ℝ) ≤ (h n : ℝ) 
+865 theorem erdos_865.variants.upper_bound (k : ℕ) (hk : 3 ≤ k) : ∃ ε > 0, ∀ᶠ N in atTop, (f N k : ℝ) ≤ (2 / 3 - ε) * N 
+1000 theorem erdos_1000.variants.liminf_eq_zero : ∃ n : ℕ → ℕ, StrictMono n ∧ 0 < n 0 ∧ atTop.liminf (phiAvg n) = 0 
+1129 theorem erdos_1129.variants.free_nodes_not_unique (n : ℕ) (hn : 3 ≤ n) : ¬ {x : Fin n → ℝ | IsMinimiser x}.Countable 
+1189 theorem erdos_1189.variants.simpson (M : Finset ℕ) (hM : IsIrreducibleCoveringSet M) : ∀ n ∈ M, n ≤ 2 ^ (M.card - 1) 
+151 theorem erdos_151.variants.sqrt_bound (n : ℕ) (G : SimpleGraph (Fin n)) : cliqueTransversalNumber G ≤ n - Nat.sqrt n 
+244 theorem erdos_244.variants.Romanoff {C : ℕ} (hC : 1 < C) : 0 < { p + ⌊C ^ k⌋₊ | (p) (k) (_ : p.Prime) }.lowerDensity 
+470 theorem erdos_470.variants.odd_weird_prime_div : ∀ n : ℕ, Odd n → n.Weird → 6 ≤ {m | m ∈ n.divisors ∧ m.Prime}.ncard 
+525 theorem erdos_525.variants.kashin (δ : ℝ) (hδ : 0 < δ) : Tendsto (fun n : ℕ ↦ prob n fun f ↦ m f < δ) atTop (nhds 1) 
+556 theorem erdos_556.variants.kss_large_odd : ∀ᶠ n : ℕ in atTop, Odd n → multicolourRamsey (cycleGraph n) 3 = 4 * n - 3 
+633 lemma exists_isSimiliCuttable_iff_ne_zero_two_three_five : ∃ T, ∀ n, IsSimiliCuttable n T ↔ n ≠ 0 ∧ n ≠ 2 ∧ n ≠ 3 ∧ n ≠ 5 := sorry
+78 theorem erdos_78.variants.nonconstructive : ∃ C > (1 : ℝ), ∀ᶠ k in atTop, C ^ k < (SimpleGraph.diagonalRamsey k : ℝ) 
+975 theorem erdos_975.variants.n2_plus_1_strong : (fun x ↦ Erdos975Sum (X ^ 2 + 1) x - (3 / π) * x * log x) =O[atTop] id 
+1013 theorem erdos_1013.variants.upper : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (h3 k : ℝ) ≤ (2 + ε) * k ^ 2 * Real.log k 
+420 theorem erdos_420.variants.log_frequently_lt_two : ∀ c > (0 : ℝ), ∃ᶠ n : ℕ in atTop, F (fun m ↦ c * Real.log m) n < 2 
+5 theorem erdos_5.variants.merikoski_measure : ∀ T > (0 : ℝ), ENNReal.ofReal (T / 3) ≤ volume (limitPointSet ∩ Icc 0 T) 
+667 theorem erdos_667.variants.ramsey_bounds (p : ℕ) (hp : 3 ≤ p) : 1 / ((p : ℝ) - 1) ≤ c p 1 ∧ c p 1 ≤ 2 / ((p : ℝ) + 1) 
+80 theorem erdos_80.parts.i : ¬ ∀ c : ℝ, 0 < c → c < 1 / 2 → ∃ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ ε < f c n 
+888 theorem erdos_888.variants.primes : (fun n : ℕ ↦ (Nat.findGreatest (p n) n : ℝ)) ≫ (fun n : ℕ ↦ (n : ℝ) / Real.log n) 
+934 theorem erdos_934.variants.kmp_liminf : ∀ ε > (0 : ℝ), ∀ᶠ d : ℕ in atTop, (253 / 225 - ε) * (d : ℝ) ^ 3 ≤ (h 3 d : ℝ) 
+1085 theorem erdos_1085.variants.lower_d3 : (fun n : ℕ ↦ (n : ℝ) ^ (4/3 : ℝ) * log (log n)) =O[atTop] (fun n ↦ (f 3 n : ℝ)) 
+186 theorem erdos_186.variants.pham_zakharov : ∀ ε : ℝ, 0 < ε → ∀ᶠ N : ℕ in atTop, (F N : ℝ) ≤ (N : ℝ) ^ ((1 : ℝ) / 4 + ε) 
+377 theorem erdos_377.variants.ub : ∃ c < (1 : ℝ), ∀ᶠ n in atTop, sumInvPrimesNotDvdCentralBinom n ≤ c * (n : ℝ).log.log 
+5 theorem erdos_5.variants.westzynthius : ∃ n : ℕ → ℕ, StrictMono n ∧ Tendsto (fun i => normalizedGap (n i)) atTop atTop 
+787 theorem erdos_787.variants.beker : ∀ c : ℝ, 0 < c → c < 1 / 68 → ∀ᶠ n : ℕ in atTop, Real.log n ^ (1 + c) ≤ (g ℝ n : ℝ) 
+882 theorem erdos_882 : Filter.Tendsto (fun n : ℕ => (maxAntichainCard n : ℝ) / Real.logb 2 n) Filter.atTop (nhds 1) 
+945 theorem erdos_945.variants.lower_bound : (fun (x : ℕ) => (log x).sqrt /(log x).log) =O[atTop] fun (n : ℕ) => (F n : ℝ) 
+1154 theorem erdos_1154.variants.analytic_ring {R : Subring ℝ} (hR : AnalyticSet (R : Set ℝ)) : R = ⊤ ∨ dimH (R : Set ℝ) = 0 
+387 theorem erdos_387 : ¬ ∃ c : ℝ, 0 < c ∧ ∀ n k : ℕ, 1 ≤ k → k < n → ∃ d : ℕ, (d : ℝ) ∈ Set.Ioc (c * n) n ∧ d ∣ n.choose k 
+477 theorem erdos_477.variants.S_sq : letI f := X ^ 2 ∀ A : Set ℤ, ∃ z, ¬ ∃! a ∈ A ×ˢ (Set.range f.eval), z = a.1 + a.2 
+694 theorem erdos_694.variants.inf_unique (h : ∃ n > 0, ∃! m, Nat.totient m = n) : { n | ∃! m, Nat.totient m = n }.Infinite 
+902 theorem erdos_902.variants.erdos_upper : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (f n : ℝ) ≤ (Real.log 2 + ε) * n ^ 2 * 2 ^ n 
+930 theorem erdos_930.variants.consecutive_integers : ∀ n k, 0 ≤ n → 2 ≤ k → ¬ IsPower (∏ m ∈ Icc (n + 1) (n + k), m) 
+983 theorem erdos_983.variants.upper_bound (n : ℕ) : f (Nat.primeCounting n + 1) n ≤ 2 * Nat.primeCounting (Nat.sqrt n) + 1 
+1142 theorem erdos_1142.variants.mientka_weitzenkamp : { n : ℕ | n ≤ 2 ^ 44 ∧ Erdos1142Prop n } = {4, 7, 15, 21, 45, 75, 105} 
+1190 theorem erdos_1190.variants.upper_bound : ∀ ε : ℝ, 0 < ε → ∀ᶠ m : ℕ in atTop, eps m < scaleL m ^ (-(sqrt 3 / 2) + ε : ℝ) 
+400 theorem erdos_400.variants.upper_bound (k : ℕ) (hk : k ≥ 2) : (fun n : ℕ ↦ (g k n : ℝ)) ≪ (fun n : ℕ ↦ Real.log (n : ℝ)) 
+5 theorem erdos_5.variants.merikoski_bounded_gaps : ∃ C ≥ (0 : ℝ), ∀ T ≥ (0 : ℝ), (limitPointSet ∩ Icc T (T + C)).Nonempty 
+596 theorem erdos_596.variants.K4_K3_finite_ramsey : HasFiniteRamseyProperty (completeGraph (Fin 4)) (completeGraph (Fin 3)) 
+716 theorem erdos_716 : (fun n ↦ (Hypergraph.configurationExtremalNumber n 3 6 3 : ℝ)) =o[atTop] (fun n ↦ (n : ℝ) ^ 2) 
+787 theorem erdos_787.variants.ruzsa : ∃ C > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (g ℝ n : ℝ) ≤ Real.exp (C * Real.sqrt (Real.log n)) 
+1013 theorem erdos_1013.variants.lower : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (1 / 2 - ε) * k ^ 2 * Real.log k ≤ (h3 k : ℝ) 
+1070 theorem erdos_1070.variants.matolcsi_ruzsa_varga_zsamboki : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (f n : ℝ) ≤ (1 / 4 + ε) * n 
+116 theorem erdos_116.variants.polya (n : ℕ) (z : Fin n → ℂ) : volume {w : ℂ | ‖∏ i, (w - z i)‖ < 1} ≤ ENNReal.ofReal Real.pi 
+1182 theorem erdos_1182.variants.befrs_upper : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (F n : ℝ) < (27 / 4 + ε) * n * Real.log n ^ 2 
+1195 theorem erdos_1195.variants.exists_set : ∃ S : Set ℝ, MeasurableSet S ∧ S ⊆ Set.Ioi 0 ∧ volume S = ⊤ ∧ IntegerRatioFree S 
+143 theorem erdos_143.parts.i : ∀ (A : Set ℝ), WellSeparatedSet A → liminf (fun x => (A ∩ (Set.Icc 1 x)).ncard / x) atTop = 0 
+30 theorem erdos_30.variants.balogh_furedi_roy : ∀ᶠ N in atTop, (h N : ℝ) ≤ (N : ℝ).sqrt + (0.998 : ℝ) * (N : ℝ) ^ (4⁻¹ : ℝ) 
+349 theorem complete_for_alpha_in_Ioo_one_to_goldenRatio : ¬ ∀ t α : ℝ, 0 < t → α ∈ Set.Ioo 1 ((1 + √5) / 2) → IsGoodPair t α 
+813 theorem erdos_813.variants.lower : ∃ c₁ > (0 : ℝ), (fun n : ℕ ↦ (n : ℝ) ^ (1 / 3 + c₁ : ℝ)) =O[atTop] (fun n ↦ (h n : ℝ)) 
+817 theorem erdos_817.variants.bdd_power : ∃ O > (0 : ℝ), (fun (n : ℕ) => (3 ^ n : ℝ) / n ^ O) =O[atTop] fun n => (g 3 n : ℝ) 
+877 theorem erdos_877.variants.balogh_liu_sharifzadeh_treglown : Tendsto (fun n : ℕ ↦ logb 2 (fm n) / n) atTop (nhds (1 / 4)) 
+920 theorem erdos_920.variants.lower_bound_k_eq_4 : (fun n ↦ f 4 n) ≫ (fun n ↦ (n : ℝ) ^ (2 / 3 : ℝ) / (log n) ^ (4 / 3 : ℝ)) 
+1092 theorem f_asymptotic_2 : ¬ ∃ g : ℕ → ℕ, IsAdmissible 2 g ∧ (fun n : ℕ => (n : ℝ)) =O[atTop] (fun n : ℕ => (g n : ℝ)) 
+597 theorem erdos_597.variants.baumgartner : ¬ OrdinalGraphRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) * ω) (completeBipartiteGraph ℕ ℕ) 
+6 theorem erdos_6.variants.increasing (m : ℕ) : {n | ∀ i ∈ Finset.range m, primeGap (n + i) < primeGap (n + i + 1)}.Infinite 
+6 theorem erdos_6.variants.decreasing (m : ℕ) : {n | ∀ i ∈ Finset.range m, primeGap (n + i) > primeGap (n + i + 1)}.Infinite 
+633 lemma IsSimiliCuttable.of_ne_zero_two_three_five (hn₀ : n ≠ 0) (hn₂ : n ≠ 2) (hn₃ : n ≠ 3) (hn₅ : n ≠ 5) : IsSimiliCuttable n T := sorry
+724 theorem erdos_724.variants.wilson : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ ((1 : ℝ) / 17) ≤ (maxMOLS n : ℝ) 
+724 theorem erdos_724.variants.beth : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ ((1 : ℝ) / 14.8) ≤ (maxMOLS n : ℝ) 
+772 theorem erdos_772.variants.alon_erdos (k : ℕ) (hk : 1 ≤ k) : ∃ c > 0, ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ (2 / 3 : ℝ) ≤ H k n 
+785 theorem erdos_785.variants.danzer : ∃ A B : Set ℕ, A.Infinite ∧ B.Infinite ∧ 0 ∉ A ∧ 0 ∉ B ∧ IsExactAdditiveComplement A B 
+945 theorem erdos_945.variants.upper_bound : (fun (n : ℕ) => (F n : ℝ).log) =O[atTop] fun (x : ℕ) => (log x).sqrt /(log x).log 
+97 theorem erdos_97.variants.three_unit_distance : ∃ A : Finset ℝ², A.Nonempty ∧ ConvexIndep A ∧ HasNUnitDistanceProperty 3 A 
+1136 theorem erdos_1136.variants.multiples_of_three : AvoidsPowersOfTwo {n : ℕ | 3 ∣ n} ∧ Set.HasDensity {n : ℕ | 3 ∣ n} (1 / 3) 
+1162 theorem erdos_1162.variants.roney_dougal_tracey : (fun n : ℕ ↦ Real.logb 2 (f n : ℝ)) ~[atTop] fun n : ℕ ↦ (n : ℝ) ^ 2 / 16 
+180 theorem erdos_180 : ¬ ∀ family : Finset FiniteGraph, family.Nonempty → IsCyclicFamily family → IsCompactFamily family 
+772 theorem erdos_772.variants.upper_bound : ∃ C : ℝ, ∀ k ≥ 4, ∀ᶠ n : ℕ in atTop, (H k n : ℝ) ≤ C * (n : ℝ) ^ (2 / 3 : ℝ) 
+934 theorem erdos_934.variants.h_two : (∀ d : ℕ, 4 * h 2 d ≤ 5 * d ^ 2 + 4) ∧ ∀ d : ℕ, Even d → 4 * h 2 d = 5 * d ^ 2 + 4 
+975 theorem erdos_975.variants.n2_plus_1 : ∃ c > (0 : ℝ), Tendsto (fun x ↦ Erdos975Sum (X ^ 2 + 1) x / (x * log x)) atTop (𝓝 c) 
+107 theorem hmpt_bound : ∃ r : ℕ → ℝ, r =O[atTop] (fun n => Real.sqrt (n * Real.log n)) ∧ ∀ n ≥ 3, (f n : ℝ) ≤ 2^(n + r n) 
+1085 theorem erdos_1085.variants.lower_d4_lenz (hd : 4 ≤ d) : ∃ C : ℝ, ∀ n : ℕ, ↑(d / 2 - 1) / (2 * ↑(d / 2)) * n ^ 2 - C ≤ f d n 
+1095 theorem erdos_1095.variants.upper_conjecture : ∃ f : ℕ → ℝ, Tendsto f atTop (𝓝 0) ∧ ∀ᶠ k in atTop, g k ≤ exp (k * (1 + f k)) 
+1130 theorem erdos_1130.variants.erdos_sqrt (n : ℕ) (hn : 2 ≤ n) (x : Fin n → ℝ) (hx : IsNodeSet x) : upsilon x < Real.sqrt n 
+416 theorem erdos_416.variants.Erdos : ∃ f : ℝ → ℝ, f =o[atTop] (1 : ℝ → ℝ) ∧ ∀ᶠ x in Filter.atTop, V x = x * x.log ^ (-1 + f x) 
+445 theorem erdos_445.variants.heath_brown : ∀ c : ℝ, c > 3 / 4 → ∀ᶠ p : ℕ in atTop, p.Prime → ∀ n : ℕ, Erdos445Prop c p n 
+651 theorem erdos_651.variants.subexponential {k : ℕ} (hk : 3 ≤ k) : ∀ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (f k n : ℝ) ≤ (1 + c) ^ n 
+82 theorem erdos_82.variants.F_upper_bound : (fun n => (F n : ℝ)) =O[atTop] (fun n => Real.sqrt n * (Real.log n) ^ (3 / 4 : ℝ)) 
+1221 theorem erdos_1221.variants.bigLambda_ge {r : ℕ} (hr : 1 ≤ r) : ENNReal.ofReal (1 / Real.log (1 + 1 / (r : ℝ))) ≤ bigLambda r 
+165 theorem erdos_165.variants.upper : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (R(3, k) : ℝ) ≤ (1 + ε) * (k : ℝ) ^ 2 / Real.log k 
+170 lemma erdos170.existing_bounds : ∃ x ∈ Set.Icc lower_bound upper_bound, Filter.Tendsto (fun N => F N / √N) Filter.atTop (𝓝 x) 
+174 theorem erdos_174.variants.brick {n : ℕ} (a : Fin n → ℝ) : IsRamsey {x : EuclideanSpace ℝ (Fin n) | ∀ i, x i = 0 ∨ x i = a i} 
+205 theorem erdos_205.parts.ii : ¬ ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, IsRepresentable (fun m => ε * Real.log (Real.log m)) n 
+940 theorem erdos_940.variants.three_powerful : ∀ᶠ x in atTop, ∃ (S : Multiset ℕ), S.card ≤ 3 ∧ (∀ s ∈ S, (2).Full s) ∧ x = S.sum 
+1140 theorem erdos_1140.variants.at_most_one_exception : ({n : ℕ | Erdos1140Prop n} \ {2, 5, 7, 13, 31, 61, 181, 199}).Subsingleton 
+539 theorem erdos_539.variants.isBigO_sq_cube_root : (fun n ↦ (cofactorThreshold n : ℝ)) =O[atTop] fun n ↦ (n : ℝ) ^ ((2 : ℝ) / 3) 
+771 theorem erdos_771.variants.erdos_graham_lower : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (1 / 2 - ε) * ((n : ℝ) / Real.log n) ≤ f n 
+835 theorem johnsonGraph_2k_k_chromaticNumber_known_cases (k : ℕ) (hk : 3 ≤ k) (hk' : k ≤ 8) : J(2 * k, k).chromaticNumber > k + 1 
+878 theorem erdos_878.variants.H_upper_triple_log : H =O[atTop] fun x : ℕ ↦ (x : ℝ) * Real.log (Real.log (Real.log (x : ℝ))) 
+969 theorem erdos_969.variants.prime_number_theorem : (fun x => |squarefreeCountingError x|) =o[atTop] (fun x : ℕ => (x : ℝ).sqrt) 
+1130 theorem erdos_1130.parts.i : ∃ C : ℝ, 0 < C ∧ ∀ (n : ℕ) (x : Fin n → ℝ), 2 ≤ n → IsNodeSet x → upsilon x ≤ C * Real.log n 
+1169 theorem hajnal_under_ch (hCH : 𝔠 = ℵ_ 1) : ∀ k : ℕ, 3 ≤ k → ¬ OrdinalRamsey ((ω_ 1) ^ (2 : ℕ)) ((ω_ 1) ^ (2 : ℕ)) (k : Ordinal) 
+186 theorem erdos_186.variants.erdos_sarkozy : ∃ C : ℝ, 0 < C ∧ ∀ᶠ N : ℕ in atTop, (F N : ℝ) ≤ C * Real.sqrt ((N : ℝ) * Real.log N) 
+503 theorem erdos_503.variants.upper_bound (n : ℕ) : ∀ m ∈ {(A.ncard) | (A : Set (ℝ^n)) (hA : A.IsIsosceles)}, m ≤ (n + 2).choose 2 
+503 theorem erdos_503.variants.lower_bound (n : ℕ) : ∃ m ∈ {(A.ncard) | (A : Set (ℝ^n)) (hA : A.IsIsosceles)}, (n + 1).choose 2 ≤ m 
+556 theorem erdos_556.variants.odd_lower_bound (n : ℕ) (hn : 3 ≤ n) (hodd : Odd n) : 4 * n - 3 ≤ multicolourRamsey (cycleGraph n) 3 
+556 theorem erdos_556.variants.benevides_skokan_large_even : ∀ᶠ n : ℕ in atTop, Even n → multicolourRamsey (cycleGraph n) 3 = 2 * n 
+669 theorem erdos_669.variants.upper_bound (k n : ℕ) (hk : 2 ≤ k) : (maxLinesAtLeast k n : ℝ) ≤ (n.choose 2 : ℝ) / (k.choose 2 : ℝ) 
+977 theorem erdos_977.variants.lai : ∀ C : ℝ, C < 1 + 9 * Real.log 2 → ∃ᶠ n : ℕ in atTop, C * n < Nat.maxPrimeFac (n.factorial + 1) 
+16 theorem erdos_16.variant.romanoff : let S := { n : ℕ | Odd n ∧ ∃ k p : ℕ, p.Prime ∧ n = 2 ^ k + p } positive_lower_density S 
+17 theorem erdos_17.variants.upper_BES {A : ℝ} (hA : 0 < A) : (fun x ↦ (clusterPrimeCount x : ℝ)) =O[atTop] fun x ↦ x / (log x) ^ A := by sorry
+18 theorem erdos_18_vose : ∃ C : ℝ, 0 < C ∧ ∃ᶠ m in atTop, Nat.IsPractical m ∧ (practicalH m : ℝ) < C * (log m) ^ (1 / 2 : ℝ) 
+338 theorem erdos_338.variants.kelly_lowerDensity (A : Set ℕ) (hA : HasOrder A 2) (hd : 0 < A.lowerDensity) : HasRestrictedOrder A 3 
+36 theorem minimum_overlap.variants.lower.haugland_1996 : (4 - 15 ^((1 : ℝ) / 2)) ^ ((1 : ℝ) / 2) < atTop.liminf MinOverlapQuotient 
+413 theorem erdos_413.variants.bigOmega_largest_barrier_lt_100k : IsGreatest {n : ℕ | n < 10 ^ 5 ∧ IsBarrier (fun m => Ω m) n} 99840 
+507 theorem erdos_507.variants.upper_cpz24 : ∃ (o : ℕ → ℝ), Tendsto o atTop (𝓝 0) ∧ α ≪ (fun n ↦ upperBarrier n * (n : ℝ) ^ o n) 
+781 theorem erdos_781.variants.brown_erdos_freedman (k : ℕ) (hk : 1 ≤ k) : k ^ 2 - k + 1 ≤ f k ∧ (f k : ℚ) ≤ (k ^ 3 - 4 * k + 9) / 3 
+840 theorem erdos_840.variants.pikhurko (c : ℝ) (hc : IsQuasiSidonConstant c) : c ≤ (1 / 4 + 1 / (Real.pi + 2) ^ 2) ^ (-(1 : ℝ) / 2) 
+926 theorem erdos_926.variants.aks : ∃ C : ℝ, ∀ k : ℕ, 4 ≤ k → ∀ n : ℕ, (extremalNumber n (H k) : ℝ) ≤ C * k * (n : ℝ) ^ (3 / 2 : ℝ) 
+940 theorem erdos_940.variants.two : {n : ℕ | ∃ (S : Multiset ℕ), S.card ≤ 2 ∧ (∀ s ∈ S, (2).Full s) ∧ n = S.sum}.HasDensity 0 
+985 theorem erdos_985 : ∀ᵉ (p : ℕ) (hp_prime : p.Prime) (hp_nontrivial : p ≠ 2), ∃ q, q.Prime ∧ q < p ∧ orderOf (q : ZMod p) = p - 1 
+1086 theorem erdos_1086.variants.erdos_purdy_lower : (fun n : ℕ ↦ (n : ℝ) ^ 2 * Real.log (Real.log n)) =O[atTop] fun n : ℕ ↦ (g n : ℝ) 
+1194 theorem erdos_1194.variants.limsup_eq_top : ∀ A : Set ℕ, IsPerfectDifferenceSetInt A → ∀ C : ℝ, HasLargeElement A (fun n ↦ C * n) 
+165 theorem erdos_165.variants.lower : ∀ ε > (0 : ℝ), ∀ᶠ k : ℕ in atTop, (1 / 2 - ε) * (k : ℝ) ^ 2 / Real.log k ≤ (R(3, k) : ℝ) 
+304 theorem erdos_304.variants.upper_1985 : (fun b => (smallestCollectionTo b : ℝ)) =O[atTop] (fun b => Real.sqrt (Real.log b)) 
+445 theorem erdos_445.variants.heilbronn : ∃ c₀ < 1, ∀ c : ℝ, c > c₀ → ∀ᶠ p : ℕ in atTop, p.Prime → ∀ n : ℕ, Erdos445Prop c p n 
+890 theorem erdos_890.variants.liminf_lower_bound (k : ℕ) : liminf (fun n ↦ (∑ i ∈ range k, (ω (n + i) : EReal))) atTop ≥ k + π k - 1 
+944 theorem erdos_944.variants.dirac_conjecture.k_ge_five (k : ℕ) (hk : 5 ≤ k) : ∃ (V : Type u) (G : SimpleGraph V), G.IsErdos944 k 1 
+1023 theorem erdos_1023.variants.erdos_kleitman : (fun n : ℕ => (F n : ℝ)) =Θ[atTop] (fun n : ℕ => (2 : ℝ) ^ n / (n : ℝ) ^ (1 / 2 : ℝ)) 
+11 theorem erdos_11.variants.finite_bound1 (n : ℕ) (hn : Odd n) (h : n < 10^7) (hn' : 1 < n) : ∃ k l : ℕ , Squarefree k ∧ n = k + 2^l 
+11 theorem erdos_11.variants.finite_bound2 (n : ℕ) (hn : Odd n) (h : n < 2^50) (hn' : 1 < n) : ∃ k l : ℕ , Squarefree k ∧ n = k + 2^l 
+156 theorem erdos_156.variants.greedy_lower_bound : (fun N ↦ ((Finset.greedySidonBelow N).card : ℝ)) ≫ (fun N ↦ (N : ℝ) ^ (1 / 3 : ℝ)) 
+297 theorem erdos_297 : (∃! l : ℝ, massIntegral l = 1) ∧ Tendsto (fun N : ℕ => Real.logb 2 (count 1 N) / N) atTop (𝓝 erdos_297.answer) 
+299 theorem erdos_299.variants.density : ∀ (A : Set ℕ), 0 ∉ A → 0 < A.upperDensity → ∃ S : Finset ℕ, ↑S ⊆ A ∧ ∑ n ∈ S, (1 : ℝ) / n = 1 
+318 theorem erdos_318.variants.contain_single_even {A : Set ℕ} (hA : A.Infinite) (hA' : {n | n ∈ A \ {0} ∧ Even n}.ncard = 1) : ¬ P₁ A 
+535 theorem erdos_535.variants.lower_bound : ∃ c > (0 : ℝ), ∀ᶠ (N : ℕ) in atTop, (N : ℝ) ^ (c / log (log (N : ℝ))) ≤ (f 3 N : ℝ) 
+997 theorem erdos_997.variants.lacunary (n : ℕ → ℕ) (h : IsLacunary n) : ∀ᵐ α, ¬ IsWellDistributed (fun k ↦ Int.fract (α * (n k : ℝ))) 
+1109 theorem erdos_1109.variants.konyagin_lower : (fun N : ℕ => Real.log (Real.log N) * (Real.log N) ^ 2) ≪ fun N : ℕ => (f N : ℝ) 
+321 theorem erdos_321.variants.lower (N k : ℕ) (hk : 4 ≤ k) (hkN : k ≤ log^[k] N) : N / log N * ∏ i ∈ Finset.Icc 3 k, (log^[i] N) ≤ R N 
+441 theorem erdos_441.variants.chen_dai_infinitely_often : ∃ᶠ N : ℕ in atTop, (erdosConstruction N).card + Real.iteratedLog N ≤ g N + 2 
+481 theorem erdos_481 {r : ℕ} (a b : Fin r → ℕ) (ha : ∀ i, 0 < a i) (hab : 1 < ∑ i, (1 : ℝ) / a i) : ∃ k, ¬ ((T a b)^[k] [1]).Nodup 
+697 theorem density_exists (m : ℕ) (α : ℝ) : ∃ δ, HasDensity {n : ℕ | ∃ d, d ≡ 1 [MOD m] ∧ (d : ℝ) ∈ Set.Ioo 1 (exp (m ^ α)) ∧ d ∣ n} δ 
+798 theorem erdos_798.variants.upper_bound : (fun n : ℕ => (t n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ (2 / 3 : ℝ) * Real.log n) 
+1109 theorem erdos_1109.variants.erdos_sarkozy_upper : (fun N : ℕ => (f N : ℝ)) ≪ fun N : ℕ => (N : ℝ) ^ ((3 : ℝ) / 4) * Real.log N 
+373 theorem erdos_373.variants.of_lower_bound (H : ∀ᶠ (n : ℕ) in Filter.atTop, 4*(n : ℝ).log < (n*(n-1 : ℕ)).maxPrimeFac) : S.Finite 
+499 lemma vanDerWaerden (n : ℕ) (M : Matrix (Fin n) (Fin n) ℝ) (hM : M ∈ doublyStochastic ℝ (Fin n)) : n ^ (- n : ℤ) * n ! ≤ M.permanent 
+588 theorem erdos_588.variants.three_not_isLittleO : ¬ (fun n : ℕ ↦ (numLinesWithPointsMax 3 n : ℝ)) =o[atTop] (fun n : ℕ ↦ (n : ℝ) ^ 2) 
+627 theorem erdos_627.variants.theta : (fun n : ℕ ↦ maxChromaticCliqueRatio n) =Θ[atTop] (fun n : ℕ ↦ (n : ℝ) / Real.logb 2 n ^ 2) 
+67 theorem erdos_67 (f : ℕ → ({-1, 1} : Finset ℝ)) (C : ℝ) (hC : 0 < C) : ∃ᵉ (d ≥ 1) (m ≥ 1), C < |∑ k ∈ Finset.Icc 1 m, (f (k * d)).1| 
+755 theorem erdos_755.variants.any_size_cdl : (fun n : ℕ => (TAnySize 6 n : ℝ)) ~[atTop] (fun n : ℕ => (1 / 27 : ℝ) * (n : ℝ) ^ 3) 
+771 theorem erdos_771.variants.alon_freiman_upper : ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, (f n : ℝ) ≤ (1 / 2 + ε) * ((n : ℝ) / Real.log n) 
+1046 theorem erdos_1046.variants.diameter : ∀ f : ℂ[X], f.Monic → IsConnected (closedLemniscate f) → 2 ≤ Metric.ediam (closedLemniscate f) 
+114 theorem erdos_114.variants.two (p : ℂ[X]) (hp : p.Monic) (hdeg : p.natDegree = 2) : lemniscateLength p ≤ lemniscateLength (X ^ 2 - 1) 
+174 theorem erdos_174.variants.spherical {n : ℕ} (A : Set (EuclideanSpace ℝ (Fin n))) (hA : IsRamsey A) : EuclideanGeometry.Cospherical A 
+856 theorem erdos_856.variants.tang_zhang_three_lower (ε : ℝ) (hε : 0 < ε) : ∀ᶠ N : ℕ in atTop, Real.log N ^ (Real.log 1.551 - ε) ≤ f 3 N 
+89 theorem erdos_89.variants.n_dvd_log_n : (fun (n : ℕ) => n/(n : ℝ).log) =O[atTop] (fun n => (minimalDistinctDistances ℝ² n : ℝ)) 
+997 theorem erdos_997.variants.irrational : ∃ α : ℝ, Irrational α ∧ ¬ IsWellDistributed (fun n ↦ Int.fract (α * (n.nth Nat.Prime))) 
+137 theorem erdos_137.variants.perfect_power (k : ℕ) (hk : k ≥ 2) (n : ℕ) (x l : ℕ) (hl : 2 ≤ l) : (∏ x ∈ Finset.Ioc n (n + k), x) ≠ x ^ l 
+934 theorem erdos_934.variants.lower_liminf : ∀ t : ℕ, 2 ≤ t → ∀ ε > (0 : ℝ), ∀ᶠ d : ℕ in atTop, (1 - ε) * (d : ℝ) ^ t ≤ (h t d : ℝ) 
+994 theorem erdos_994 : ¬ ∀ E ⊆ Ioo (0 : ℝ) 1, MeasurableSet E → ∀ᵐ α : ℝ, Tendsto (visitAverage E α) atTop (nhds (volume E).toReal) 
+1109 theorem erdos_1109.variants.konyagin_upper : ∀ ε > (0 : ℝ), (fun N : ℕ => (f N : ℝ)) ≪ fun N : ℕ => (N : ℝ) ^ ((11 : ℝ) / 15 + ε) 
+19 theorem erdos_19.variants.kahn : ∀ ε > (0 : ℝ), ∀ᶠ n in atTop, ∀ (V : Type) (C : EFLConfig V n), C.graph.Colorable ⌊(1 + ε) * n⌋₊ 
+724 theorem erdos_724.variants.chowla_erdos_straus : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ ((1 : ℝ) / 91) ≤ (maxMOLS n : ℝ) 
+917 theorem erdos_917.variants.not_asymptotic (k : ℕ) (hk : 6 ≤ k) (h3 : ¬ 3 ∣ k) : ¬ (fun n : ℕ ↦ (f k n : ℝ)) ~[atTop] conjecturedValue k 
+1129 theorem erdos_1129.variants.canonical (n : ℕ) : {x : Fin n → ℝ | IsCanonical x ∧ IsMinimiser x} = {x | IsCanonical x ∧ Equioscillates x} 
+969 theorem erdos_969.variants.evelyn_linfoot : ¬(fun x => |squarefreeCountingError x|) =o[atTop] (fun x : ℕ => (x : ℝ) ^ (1 / 4 : ℝ)) 
+151 theorem erdos_151.variants.cliqueFree_three (n : ℕ) (G : SimpleGraph (Fin n)) (hG : G.CliqueFree 3) : cliqueTransversalNumber G ≤ n - H n 
+405 theorem erdos_405 : Set.Finite { x : ℕ × ℕ × ℕ | let (a, k, p) := x; p.Prime ∧ Odd p ∧ Nat.factorial (p - 1) + a ^ (p - 1) = p ^ k} 
+600 theorem erdos_600.variants.ruzsa_szemeredi_upper_bound : ∀ r : ℕ, (fun (n : ℕ) ↦ (eFunction n r : ℝ)) =o[atTop] (fun (n : ℕ) ↦ (n : ℝ)^2) 
+156 theorem erdos_156.variants.ruzsa_upper_bound : (fun N ↦ (minMaximalSidonSet N : ℝ)) ≪ (fun N ↦ ((N : ℝ) * Real.log N) ^ (1 / 3 : ℝ)) 
+395 theorem erdos_395.variants.sharp : ∃ C : ℝ, ∀ n : ℕ, 0 < n → ∃ z : Fin n → ℂ, (∀ i, ‖z i‖ = 1) ∧ (signedSumCount z √2 : ℝ) / 2 ^ n ≤ C / n 
+466 theorem erdos_466.variants.sarkozy : ∃ δ₀ : ℝ, 0 < δ₀ ∧ ∀ δ : ℝ, 0 < δ → δ < δ₀ → ∀ᶠ X : ℝ in atTop, X ^ (1 / 2 - δ ^ (1 / 7 : ℝ)) < N X δ 
+642 theorem erdos_642.variants.upper_bound_n_pow_three_halves : (fun n : ℕ => (maxEdges n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) ^ (3 / 2 : ℝ)) 
+642 theorem erdos_642.variants.upper_bound_n_log_pow_eight : (fun n : ℕ => (maxEdges n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) * Real.log n ^ 8) 
+651 theorem erdos_651.variants.pohoata_zakharov {k : ℕ} (hk : 3 ≤ k) : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (f k n : ℝ) ≤ (2 : ℝ) ^ (ε * (n : ℝ)) 
+124 lemma erdos124.zero : ∀ D : Finset ℕ, (∀ d ∈ D, 3 ≤ d) → 1 ≤ ∑ d ∈ D, (d - 1 : ℚ)⁻¹ → ∀ᶠ n in atTop, n ∈ ∑ d ∈ D, sumsOfDistinctPowers d 0 := sorry
+325 theorem erdos_325.variants.wooley : (fun x : ℕ => (x : ℝ) ^ (0.91709477 : ℝ)) =O[atTop] (fun x => (cardIsSumThreePowerBelow 3 x : ℝ)) 
+338 theorem erdos_338.variants.squares : basisOrder (Set.range fun k : ℕ ↦ k ^ 2) = 4 ∧ restrictedOrder (Set.range fun k : ℕ ↦ k ^ 2) = 5 
+367 theorem erdos_367.parts.ii : ¬ ∀ k : ℕ, 1 ≤ k → (fun n ↦ ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ)) =O[atTop] fun n ↦ (n : ℝ) ^ (2 : ℝ) 
+525 theorem erdos_525.variants.konyagin_schlag : ∃ C : ℝ, ∀ ε : ℝ, 0 < ε → limsup (fun n : ℕ ↦ prob n fun f ↦ m f ≤ ε / √n) atTop ≤ C * ε 
+1048 theorem erdos_1048.variants.diam_ge_two_is_best (n : ℕ) (hn : 1 ≤ n) : Metric.ediam (connectedComponentIn (levelSet ((X : ℂ[X]) ^ n)) 0) = 2 
+1182 theorem erdos_1182.variants.f_lower : ∃ A > (0 : ℝ), ∀ᶠ n : ℕ in atTop, A * (n : ℝ) ^ (3 / 2 : ℝ) * Real.sqrt (Real.log n) < (f n : ℝ) 
+1189 theorem erdos_1189.variants.sun (p : ℕ) (hp : p.Prime) (hodd : Odd p) : IsIrreducibleCoveringSet ((2 ^ (p - 1) * p).divisors.filter (1 < ·)) 
+205 theorem erdos_205.parts.iii : ¬ ∃ f : ℕ → ℝ, f =o[atTop] (fun m : ℕ => Real.log (Real.log m)) ∧ ∀ᶠ n : ℕ in atTop, IsRepresentable f n 
+372 theorem erdos_372 : {n : ℕ | Nat.maxPrimeFac n > Nat.maxPrimeFac (n + 1) ∧ Nat.maxPrimeFac (n + 1) > Nat.maxPrimeFac (n + 2)}.Infinite 
+588 theorem erdos_588.variants.sylvester : (fun n : ℕ ↦ (numLinesWithPointsMax 3 n : ℝ) - (n : ℝ) ^ 2 / 6) =O[atTop] (fun n : ℕ ↦ (n : ℝ)) 
+588 theorem erdos_588.variants.three_lower : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (1 / 6 - ε) * (n : ℝ) ^ 2 ≤ (numLinesWithPointsMax 3 n : ℝ) 
+601 theorem erdos_hajnal_milner_1970 : ∀ α : Ordinal.{0}, Order.IsSuccLimit α → α < ω_ 1 ^ (ω + 2) → HasPathOrIndepSetOfType α 
+675 theorem erdos_675.parts.iii : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, Real.exp ((n : ℝ) ^ c) < (minTranslation {m : ℕ | Squarefree m} n : ℝ) 
+887 theorem erdos_887.variants.rosenfeld_infinite : ∃ C > (0 : ℝ), Infinite {n : ℕ | 4 ≤ #{ d ∈ Ioo ⌊√n⌋₊ ⌈√n + C * n^((1 : ℝ) / 4)⌉₊ | d ∣ n }} 
+1032 theorem erdos_1032.variants.dirac_six : ∃ᶠ n : ℕ in atTop, ∃ G : SimpleGraph (Fin n), IsKCritical G 6 ∧ (n : ℝ) / 2 < (G.minDegree : ℝ) 
+114 theorem erdos_114.variants.large_n : ∀ᶠ n in atTop, ∀ p : ℂ[X], p.Monic → p.natDegree = n → lemniscateLength p ≤ lemniscateLength (X ^ n - 1) 
+150 theorem erdos_150.variants.lower_bound (α : ℝ) (hα : Tendsto (fun n : ℕ ↦ (maxMinimalCuts n : ℝ) ^ (1 / n : ℝ)) atTop (𝓝 α)) : 1.4457 ≤ α 
+200 theorem erdos_200.variants.upper : ∃ (o : ℕ → ℝ) (_ : o =o[atTop] (1 : ℕ → ℝ)), ∀ n, longestPrimeArithmeticProgressions n ≤ (1 + o n) * log n 
+302 theorem erdos_302.parts.ii (f : ℕ → ℕ) (hf : ∀ N, IsMaxNoTripleCard N (f N)) : ¬ Tendsto (fun N : ℕ => (f N : ℝ) / N) atTop (𝓝 ((1 : ℝ) / 2)) 
+304 theorem erdos_304.variants.upper_1950 : (fun b => (smallestCollectionTo b : ℝ)) =O[atTop] (fun b => Real.log b / Real.log (Real.log b)) 
+556 theorem erdos_556.variants.luczak_asymptotic : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (multicolourRamsey (cycleGraph n) 3 : ℝ) ≤ (4 + ε) * n 
+573 theorem erdos_573.variants.c4_c5 : ∃ C : ℝ, ∀ᶠ n : ℕ in atTop, (cycleExtremalNumber {4, 5} n : ℝ) ≤ ((n : ℝ) / 2) ^ (3 / 2 : ℝ) + C * n 
+587 theorem erdos_587.variants.nguyen_vu : ∃ᵉ (O > 0) (O' > 0), ∀ᶠ N in Filter.atTop, (MaxNotSqSum N : ℝ) ≤ O' * Real.nthRoot 3 N * (N : ℝ).log^O 
+683 theorem erdos_683.variant.erdos_log : ∃ c > 0, ∀ n k : ℕ, 0 < k ∧ k ≤ n / 2 → (P n k : ℝ) ≥ min (↑(n - k + 1) : ℝ) (c * k * Real.log k) 
+1003 theorem erdos_1003.variants.eps87 : ∀ᶠ x in atTop, {(n : ℕ) | (n ≤ x) ∧ φ n = φ (n + 1)}.ncard ≤ x / Real.exp ((x.log) ^ ((1 : ℝ) / 3)) 
+1182 theorem erdos_1182.variants.f_upper : ∃ B > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (f n : ℝ) < B * (n : ℝ) ^ (5 / 3 : ℝ) * Real.log n ^ (2 / 3 : ℝ) 
+124 lemma erdos124.ne_zero_three_four_seven : ∀ᶠ n in atTop, n ∈ sumsOfDistinctPowers 3 1 + sumsOfDistinctPowers 4 1 + sumsOfDistinctPowers 7 1 := sorry
+305 theorem erdos_305.variants.yokota : ∃ C : ℝ, 0 < C ∧ ∀ᶠ b : ℕ in atTop, (Dmax b : ℝ) ≤ C * b * log b * log (log b) ^ 4 * log (log (log b)) ^ 2 
+627 theorem erdos_627.variants.upper : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, maxChromaticCliqueRatio n ≤ (4 + ε) * ((n : ℝ) / Real.logb 2 n ^ 2) 
+1041 theorem exists_connected_component_contains_two_roots : ∃ C, C ⊆ {z | ‖f.eval z‖ < 1} ∧ IsConnected C ∧ 2 ≤ (f.roots.filter (· ∈ C)).card 
+292 theorem erdos_292.variants.martin : (fun x : ℕ ↦ ((Aᶜ ∩ Set.Icc 1 x).ncard : ℝ) / x) =Θ[atTop] fun x ↦ Real.log (Real.log x) / Real.log x 
+298 theorem erdos_298.variants.natural_density : (∀ (A : Set ℕ), 0 ∉ A → A.HasPosDensity → ∃ (S : Finset ℕ), ↑S ⊆ A ∧ ∑ n ∈ S, (1 / n : ℚ) = 1) 
+357 theorem erdos_357.variants.infinite_set_lower_density (A : ℕ → ℕ) (hA : StrictMono A) (hA : HasDistinctSums A) : (Set.range A).lowerDensity = 0 
+373 theorem erdos_373.variants.of_limit (H : Filter.atTop.Tendsto (fun (n : ℕ) => (n*(n+1)).maxPrimeFac / (n : ℝ).log) Filter.atTop) : S.Finite 
+399 theorem erdos_399.variants.sum_two_squares : ∀ {n x y : ℕ}, 1 < x * y → n ! = x ^ 2 + y ^ 2 → n = 6 ∧ (x = 12 ∧ y = 24 ∨ x = 24 ∧ y = 12) 
+5 theorem erdos_5.variants.hildebrand_maier_measure : ∃ c > (0 : ℝ), ∀ᶠ T : ℝ in atTop, ENNReal.ofReal (c * T) ≤ volume (limitPointSet ∩ Icc 0 T) 
+704 theorem erdos_704.variants.larman_rogers : ∀ C > (3 : ℝ), ∀ᶠ n : ℕ in atTop, ∃ k : ℕ, (unitDistanceGraph n).Colorable k ∧ (k : ℝ) ≤ C ^ n 
+89 theorem erdos_89.variants.grid_upper_bound : (fun n => (minimalDistinctDistances ℝ² n : ℝ)) =O[atTop] (fun (n : ℕ) => n/(n : ℝ).log.sqrt) 
+980 theorem erdos_980.variants.erdos_two : residueSum 2 ~[atTop] fun x ↦ (∑' i : ℕ, (Nat.nth Nat.Prime i : ℝ) / 2 ^ (i + 1)) * x / Real.log x 
+999 theorem erdos_999 : ∀ f : ℕ → ℝ, (∀ q, 0 ≤ f q) → ((∀ᵐ x : ℝ, IsApproximable f x) ↔ ¬ Summable fun q : ℕ ↦ (Nat.totient q : ℝ) * f q / q) 
+1010 theorem erdos_1010.variants.rademacher : ∀ n : ℕ, ∀ G : SimpleGraph (Fin n), G.edgeFinset.card = n ^ 2 / 4 + 1 → n / 2 ≤ (G.cliqueFinset 3).card 
+1130 theorem erdos_1130.variants.log_bound : ∃ C : ℝ, ∀ (n : ℕ) (x : Fin n → ℝ), 1 ≤ n → IsNodeSet x → upsilon x ≤ 2 / Real.pi * Real.log n + C 
+1154 theorem erdos_1154.variants.continuumHypothesis_field {a : ℝ≥0∞} (ha : a ∈ Icc 0 1) [Fact (ℵ₁ = 𝔠)] : ∃ R : Subfield ℝ, dimH (R : Set ℝ) = a 
+3 theorem erdos_3.variants.gowers (k : ℕ) (hk : 3 ≤ k) : ∃ c > (0 : ℝ), (fun N ↦ (r k N : ℝ)) ≪ fun N : ℕ ↦ (N : ℝ) * Real.log (Real.log N) ^ (-c) 
+629 theorem erdos_629.variants.radhakrishnan_srinivasan : ∃ c > (0 : ℝ), ∀ᶠ k : ℕ in atTop, c * 2 ^ k * Real.sqrt (k / Real.log k) ≤ (n k : ℝ) 
+793 theorem erdos_793 : ∃ c : ℝ, Tendsto (fun n : ℕ ↦ ((F n : ℝ) - Nat.primeCounting n) / ((n : ℝ) ^ ((2 : ℝ) / 3) / (log n) ^ 2)) atTop (𝓝 c) 
+856 theorem erdos_856.variants.erdos_upper (k : ℕ) (hk : 3 ≤ k) : ∃ C > (0 : ℝ), ∀ᶠ N : ℕ in atTop, f k N ≤ C * (Real.log N / Real.log (Real.log N)) 
+1013 theorem erdos_1013.variants.graver_yackel : ∃ c > (0 : ℝ), ∀ᶠ k : ℕ in atTop, c * (Real.log k / Real.log (Real.log k)) * k ^ 2 ≤ (h3 k : ℝ) 
+1092 theorem f_asymptotic_general : ¬ ∀ r : ℕ, 2 ≤ r → ∃ g : ℕ → ℕ, IsAdmissible r g ∧ (fun n : ℕ => (n : ℝ)) =O[atTop] (fun n : ℕ => (g n : ℝ)) 
+11 theorem erdos_11.variants.granville_soundararajan (H : type_of% erdos_11.variants.all_odd) : {p : ℕ | p.Prime ∧ ¬ 2 ^ p ≡ 2 [MOD p ^ 2]}.Infinite 
+148 theorem erdos_148.variants.upper_bound : ∃ o : ℕ → ℝ, o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ᶠ k : ℕ in atTop, (F k : ℝ) ≤ c₀ ^ ((1 / 5 + o k) * 2 ^ k) 
+233 theorem erdos_233.variants.upper_bound_unconditional : (fun N => ((∑ n ∈ Finset.range N, (primeGap n) ^ 2) : ℝ)) =O[atTop] fun N => N * (log N)^4 
+3 theorem erdos_3.variants.kelley_meka : ∃ β > (0 : ℝ), ∃ c > (0 : ℝ), (fun N ↦ (r 3 N : ℝ)) ≪ fun N : ℕ ↦ (N : ℝ) * Real.exp (-c * Real.log N ^ β) 
+395 theorem erdos_395.variants.one : ¬ ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 0 < n → ∀ z : Fin n → ℂ, (∀ i, ‖z i‖ = 1) → c / n ≤ (signedSumCount z 1 : ℝ) / 2 ^ n 
+399 theorem erdos_399.variants.erdos_oblath {n x y k : ℕ} : x.Coprime y → 1 < x * y → 2 < k → k ≠ 4 → n ! ≠ x ^ k + y ^ k ∧ n ! + y ^ k ≠ x ^ k 
+626 theorem erdos_626.variants.h_upper_odd : ∀ m : ℕ, Odd m → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (h m n : ℝ) ≤ (n : ℝ) ^ (2 / ((m : ℝ) + 1) + ε) 
+652 theorem erdos_652.variants.order_sqrt : ∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ᶠ k : ℕ in atTop, c * Real.sqrt k ≤ alpha k ∧ alpha k ≤ C * Real.sqrt k 
+762 theorem erdos_762.variants.steiner : ∃ (n : ℕ) (G : SimpleGraph (Fin n)), G.cliqueNum = 4 ∧ G.cochromaticNumber = 4 ∧ G.chromaticNumber = 7 
+790 theorem erdos_790.variants.lower_bound : (fun n : ℕ ↦ Real.sqrt ((n : ℝ) * Real.log n / Real.log (Real.log n))) =O[atTop] (fun n ↦ (l n : ℝ)) 
+98 theorem erdos_98.variants.upper_bound : ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (h n : ℝ) < (n : ℝ) * Real.exp (c * Real.sqrt (Real.log (n : ℝ))) 
+1184 theorem erdos_1184.variants.upper (α : ℝ) (k n : ℕ) (hk : 2 ≤ k) (hn : (n : ℝ) ≤ (k : ℝ) ^ α - k) : (f n k : ℝ) < k * (α - 1) + k / Real.log k 
+131 theorem erdos_131.variants.pham_zakharov : ∃ f : ℕ → ℝ, Tendsto f atTop (𝓝 0) ∧ ∀ᶠ N : ℕ in atTop, (F N : ℝ) ≤ (N : ℝ) ^ ((1 : ℝ) / 4 + f N) 
+30 theorem erdos_30.variants.carter_hunter_obryant : ∃ C : ℝ, ∀ᶠ N in atTop, (h N : ℝ) ≤ (N : ℝ).sqrt + (0.98183 : ℝ) * (N : ℝ) ^ (4⁻¹ : ℝ) + C 
+367 theorem erdos_367.variants.k_le_two : ∀ k : ℕ, k ≤ 2 → (fun n ↦ ((∏ m ∈ .Ico n (n + k), B 2 m : ℕ) : ℝ)) =O[atTop] fun n ↦ (n : ℝ) ^ (2 : ℝ) 
+554 theorem erdos_554.variants.lower_bound : ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 1 ≤ k → n * 2 ^ k + 1 ≤ multicolourGraphRamsey k (cycleGraph (2 * n + 1)) 
+604 theorem erdos_604.variants.grid_upper_bound : (fun n => (pinnedDistinctDistances n : ℝ)) =O[atTop] (fun n : ℕ => (n : ℝ) / (n : ℝ).log.sqrt) 
+627 theorem erdos_627.variants.lower : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (1 / 4 - ε) * ((n : ℝ) / Real.logb 2 n ^ 2) ≤ maxChromaticCliqueRatio n 
+934 theorem erdos_934.variants.lower_large_t : ∃ t₀ : ℕ, ∀ t : ℕ, t₀ ≤ t → ∃ᶠ d : ℕ in atTop, ((629 : ℝ) / 1000) ^ t * (d : ℝ) ^ t ≤ (h t d : ℝ) 
+1130 theorem erdos_1130.variants.erdos_inequality (n : ℕ) (x y : Fin n → ℝ) (hx : IsNodeSet x) (hy : IsMinimiser y) : upsilon x ≤ lebesgueConstant y 
+160 theorem erdos_160.variants.known_lower : ∃ c > 0, (fun (n : ℕ) => exp (c * log (n : ℝ) ^ ((1 : ℝ) / 12))) =O[atTop] fun n => (erdos_160.h n : ℝ)
+535 theorem erdos_535.variants.abbott_hanson {r : ℕ} (hr : 3 ≤ r) : ∀ ε > (0 : ℝ), ∀ᶠ (N : ℕ) in atTop, (f r N : ℝ) ≤ (N : ℝ) ^ ((1 : ℝ) / 2 + ε) 
+686 theorem erdos_686.variants.four_three : ¬ ∃ᵉ (n : ℕ) (m ≥ n + 3), (4 : ℚ) = (∏ i ∈ Finset.Icc 1 3, (m + i)) / (∏ i ∈ Finset.Icc 1 3, (n + i)) 
+920 theorem erdos_920.variants.upper_bound (k : ℕ) (hk : k ≥ 3) : (fun n ↦ f k n) ≪ (fun n ↦ ((n : ℝ) * log (log n) / log n) ^ (1 - 1 / ((k : ℝ) - 1))) 
+118 theorem larson : OrdinalRamsey (ω ^ ω ^ (2 : Ordinal)) (ω ^ ω ^ (2 : Ordinal)) 3 ∧ ¬ OrdinalRamsey (ω ^ ω ^ (2 : Ordinal)) (ω ^ ω ^ (2 : Ordinal)) 5 
+1221 theorem erdos_1221.variants.r_one : bigLambda 1 = ENNReal.ofReal (1 / Real.log 2) ∧ smallLambda 1 = ENNReal.ofReal (1 / Real.log 4) ∧ mu 1 = 2 
+263 theorem erdos_263.parts.ii : ¬ (∀ a : ℕ → ℕ, IsIrrationalitySequence a → atTop.Tendsto (fun n : ℕ => (a n : ℝ) ^ (1 / (n : ℝ))) atTop) 
+272 theorem erdos_272.variants.szabo : (fun N ↦ (maxArithInterCard N - N ^ 2 / 2 : ℝ)) =O[atTop] fun N : ℕ ↦ N ^ ((5 : ℝ) / 3) * (Real.log N) ^ 3 
+323 theorem erdos_323.variants.k_eq_2 : ∃ c > 0, (fun (x : ℕ) ↦ (f 2 2 x : ℝ)) ~[atTop] (fun (x : ℕ) ↦ c * (x : ℝ) / Real.sqrt (Real.log (x : ℝ))) 
+5 theorem erdos_5.variants.banks_freiberg_maynard (β : Fin 9 → ℝ) (hβ : ∀ i, 0 ≤ β i) (hβmono : Monotone β) : ∃ i j, i < j ∧ β j - β i ∈ limitPointSet 
+690 theorem erdos_690.variants.large_k : ¬ ∃ k ≥ 21, ∀ d : ℕ → ℝ, (∀ p, p.Prime → (kthPrimeFactorSet k p).HasDensity (d p)) → IsUnimodalOnPrimes d 
+732 theorem erdos_732.parts.ii : ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, Real.exp (c * Real.sqrt n * Real.log n) ≤ (Hypergraph.blockSizeProfiles n).card 
+305 theorem erdos_305.variants.liu_sawhney : ∃ C K : ℝ, 0 < C ∧ ∀ᶠ b : ℕ in atTop, (Dmax b : ℝ) ≤ C * b * log b * log (log b) ^ 3 * log (log (log b)) ^ K 
+387 theorem erdos_387.variants.guy : ¬ ∀ c : ℝ, c < 1 → ∀ᶠ n : ℕ in atTop, ∀ k : ℕ, 1 ≤ k → k < n → ∃ d : ℕ, (d : ℝ) ∈ Set.Ioc (c * n) n ∧ d ∣ n.choose k 
+525 theorem erdos_525.variants.konyagin (δ : ℝ) (hδ : 0 < δ) : Tendsto (fun n : ℕ ↦ prob n fun f ↦ m f ≤ (n : ℝ) ^ (-1 / 2 + δ : ℝ)) atTop (nhds 1) 
+626 theorem erdos_626.variants.kostochka : ∀ k : ℕ, 4 ≤ k → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (1 / (4 * Real.log k) - ε) * Real.log n ≤ (g k n : ℝ) 
+661 theorem erdos_661.variants.grid_upper_bound : (fun n => (minimalCrossDistances ℝ² n : ℝ)) =O[atTop] (fun (n : ℕ) => (n : ℝ) / (n : ℝ).log.sqrt) 
+860 theorem erdos_860.variants.erdos_pomerance_upper : (fun n : ℕ ↦ (h n : ℝ)) =O[atTop] fun n : ℕ ↦ (n : ℝ) ^ (3 / 2 : ℝ) / Real.sqrt (Real.log n) 
+933 theorem erdos_933.variants.mahler : ∃ c : ℕ → ℝ, (c =o[atTop] (1 : ℕ → ℝ)) ∧ ∀ᶠ n in atTop, ((2 ^ k n * 3 ^ l n : ℕ) : ℝ) < (n : ℝ) ^ (1 + c n) 
+499 lemma erdos_499.variants.one_le : ∀ n > 0, ∀ M ∈ doublyStochastic ℝ (Fin n), ∃ σ : Equiv.Perm (Fin n), (∀ i, M i (σ i) ≠ 0) ∧ 1 ≤ ∑ i, M i (σ i) 
+626 theorem erdos_626.variants.h_lower : ∃ c > (0 : ℝ), ∀ m : ℕ, 1 ≤ m → ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (c / (m : ℝ) - ε) ≤ (h m n : ℝ) 
+688 theorem erdos_688.variants.lglglg_over_lglg_is_big_o : (fun (n : ℕ) ↦ (log (log (log (n : ℝ)))) / (log (log (n : ℝ)))) =O[atTop] epsilonFunction 
+856 theorem erdos_856.variants.tang_zhang_three_upper (ε : ℝ) (hε : 0 < ε) : ∀ᶠ N : ℕ in atTop, f 3 N ≤ Real.log N ^ (3 / (2 : ℝ) ^ ((2 : ℝ) / 3) - 1 + ε) 
+489 theorem erdos_489.variants.squarefree : ∃ L : ℝ, Tendsto (fun x : ℕ => GapSumSq {n | ∃ p, Nat.Prime p ∧ n = p ^ 2} x / (x : ℝ)) atTop (𝓝 L) 
+535 theorem erdos_535.variants.erdos_upper_bound {r : ℕ} (hr : 3 ≤ r) : ∀ ε > (0 : ℝ), ∀ᶠ (N : ℕ) in atTop, (f r N : ℝ) ≤ (N : ℝ) ^ ((3 : ℝ) / 4 + ε) 
+554 theorem erdos_554.variants.jenssen_skokan : ∀ k : ℕ, 2 ≤ k → ∀ᶠ n : ℕ in atTop, multicolourGraphRamsey k (cycleGraph (2 * n + 1)) = n * 2 ^ k + 1 
+711 theorem erdos_711.parts.ii : ∀ B : ℕ, ∀ᶠ n in atTop, ∃ m Lm Ln : ℕ, IsMinimalIntervalLength n m Lm ∧ IsMinimalIntervalLength n n Ln ∧ B ≤ Lm - Ln 
+820 theorem erdos_820.variants.erdos_lower : ∃ c > (0 : ℝ), ∃ᶠ n : ℕ in atTop, Real.exp ((n : ℝ) ^ (c / Real.log (Real.log (n : ℝ)) ^ 2)) < (H n : ℝ) 
+1141 theorem erdos_1141.variants.mertens_third (n : ℕ) (hn : 3 ≤ n) : 1 / (3 * Real.log n) ≤ ∏ p ∈ (Finset.range (n + 1)).filter Nat.Prime, (1 - 1 / (p : ℝ)) 
+1147 theorem erdos_1147.variants.almost_every : ∀ ε : ℕ → ℝ, Tendsto ε atTop (nhds 0) → ∀ᵐ α : ℝ, 0 < α → ¬ (recurrenceSet α ε).IsAsymptoticAddBasisOfOrder 2 
+627 theorem erdos_627.variants.afm_upper : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, maxChromaticCliqueRatio n ≤ (3.71943 + ε) * ((n : ℝ) / Real.logb 2 n ^ 2) 
+704 theorem erdos_704.variants.davies_lower : ∀ c ∈ Set.Ioo (0 : ℝ) 2, ∀ᶠ n : ℕ in atTop, ∀ k : ℕ, (unitDistanceGraph n).Colorable k → c ^ n ≤ (k : ℝ) 
+961 theorem erdos_961.variants.jutila_ramachandra_shorey_upper_bound : (fun k => (f k : ℝ)) =O[atTop] fun k => log (log (log k)) / log (log k) * (k / log k) 
+12 theorem erdos_12.variants.erdos_sarkozy (f : ℕ → ℕ) (hf : atTop.Tendsto f atTop) : ∃ A, IsGood A ∧ {N : ℕ | (N : ℝ) / f N < (A ∩ Icc 1 N).ncard}.Infinite 
+408 theorem erdos_408.variants.pillai (n : ℕ) (hn : 2 ≤ n) : ⌊(Real.log n - Real.log 2) / Real.log 3⌋₊ + 1 ≤ f n ∧ f n ≤ ⌊Real.log n / Real.log 2⌋₊ + 1 
+67 theorem erdos_67.variants.complex (f : ℕ → Metric.sphere (0 : ℂ) 1) (C : ℝ) (hC : 0 < C) : ∃ᵉ (d ≥ 1) (m ≥ 1), C < ‖∑ k ∈ Finset.Icc 1 m, (f (k * d)).1‖ 
+723 theorem erdos_723.variants.leq_11 {P L : Type} [Membership P L] [Fintype P] [Fintype L] : ∀ pp : ProjectivePlane P L, pp.order ≤ 11 → IsPrimePow pp.order 
+856 theorem erdos_856.variants.tang_zhang_lower (k : ℕ) (hk : 3 ≤ k) (ε : ℝ) (hε : 0 < ε) : ∀ᶠ N : ℕ in atTop, Real.log N ^ (tangZhangExponent k - ε) ≤ f k N 
+241 theorem erdos_241.variants.lower_bound : ∃ ε : ℕ → ℝ, ε =o[atTop] (fun _ ↦ (1 : ℝ)) ∧ ∀ᶠ N in atTop, (1 + ε N) * (N : ℝ) ^ ((1 : ℝ) / 3) ≤ (f N 3 : ℝ) 
+295 theorem erdos_295.variants.erdos_straus : ∃ᵉ (C > 0) (O > 0), ∀ᶠ (N : ℕ) in Filter.atTop, (k N - (rexp 1 - 1)*N) ∈ Set.Ioc (-C) (O * N / (N : ℝ).log)
+441 theorem erdos_441.variants.chen_dai_upper_bound : (fun N : ℕ ↦ (g N : ℝ) - √(9 / 8 * N)) =O[atTop] fun N ↦ √(N / Real.log N) * Real.log (Real.log N) 
+661 theorem erdos_661.variants.lenz (n : ℕ) : ∃ A B : Finset (EuclideanSpace ℝ (Fin 4)), #A = n ∧ #B = n ∧ Disjoint A B ∧ ∀ x ∈ A, ∀ y ∈ B, dist x y = 1 
+704 theorem erdos_704.variants.davies_upper : ∀ C > 3 * Real.sqrt 3 / 2, ∀ᶠ n : ℕ in atTop, ∃ k : ℕ, (unitDistanceGraph n).Colorable k ∧ (k : ℝ) ≤ C ^ n 
+981 theorem erdos_981.variants.first_time (ε : ℝ) (hε : 0 < ε) : ∃ c > (0 : ℝ), Tendsto (fun x ↦ (∑ p : Nat.primesBelow ⌈x⌉₊, f' ε p) * log x / x) atTop (𝓝 c) 
+983 theorem erdos_983.parts.i : ¬ Tendsto (fun n : ℕ ↦ 2 * (Nat.primeCounting (Nat.sqrt n) : ℤ) - (f (Nat.primeCounting n + 1) n : ℤ)) atTop atTop 
+1184 theorem erdos_1184.variants.lower (α : ℝ) (hα : 1 < α) : ∃ ε > 0, ∀ᶠ k : ℕ in atTop, ∀ n : ℕ, (k : ℝ) ^ α - k < n → k * (1 - 1 / α + ε) < (f n k : ℝ) 
+233 theorem erdos_233.variants.upper_bound (h : RiemannHypothesis) : (fun N => ((∑ n ∈ Finset.range N, (primeGap n) ^ 2) : ℝ)) =O[atTop] fun N => N * (log N)^4 
+338 theorem erdos_338.variants.hegyvari_hennecart_plagne : ∀ k : ℕ, 2 ≤ k → ∃ A : Set ℕ, basisOrder A = k ∧ restrictedOrder A = (2 ^ (k - 2) + k - 1 : ℕ) 
+470 theorem erdos_470.variants.prime_gap_imp_inf_prim_weird : (∀ᶠ n in Filter.atTop, primeGap n < √ (n.nth Nat.Prime) / 10) → Set.Infinite PrimitiveWeird 
+556 theorem erdos_556.variants.luczak_asymptotic_even : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, Even n → (multicolourRamsey (cycleGraph n) 3 : ℝ) ≤ (3 + ε) * n 
+593 theorem erdos_593.variants.obligatory_implies_two_colorable : ∀ (W : Type) [Fintype W] (F : UniformHypergraph W 3), F.IsObligatory → F.IsNColorable 2 
+669 theorem erdos_669.variants.burr_grunbaum_sloane_exactly : (fun n : ℕ => (maxLinesExactly 3 n : ℝ) - (n : ℝ) ^ 2 / 6) =O[atTop] (fun n : ℕ => (n : ℝ)) 
+669 theorem erdos_669.variants.burr_grunbaum_sloane_atLeast : (fun n : ℕ => (maxLinesAtLeast 3 n : ℝ) - (n : ℝ) ^ 2 / 6) =O[atTop] (fun n : ℕ => (n : ℝ)) 
+704 theorem erdos_704.variants.frankl_wilson : ∀ ε > (0 : ℝ), ∀ᶠ n : ℕ in atTop, ∀ k : ℕ, (unitDistanceGraph n).Colorable k → (1 - ε) * 1.2 ^ n ≤ (k : ℝ) 
+739 theorem erdos_739.variants.aleph_zero : ∀ (V : Type u) (G : SimpleGraph V), ℵ₀ < G.chromaticCardinal → ∃ H : G.Subgraph, H.coe.chromaticCardinal = ℵ₀ 
+975 theorem erdos_975.variants.upper_bound (f : ℤ[X]) (hf : Irreducible f) (hf_pos : ∀ᶠ n in atTop, 1 ≤ f.eval n) : Erdos975Sum f =O[atTop] (fun x ↦ x * log x) 
+150 theorem erdos_150.variants.upper_bound (α : ℝ) (hα : Tendsto (fun n : ℕ ↦ (maxMinimalCuts n : ℝ) ^ (1 / n : ℝ)) atTop (𝓝 α)) : α ≤ (1 + Real.sqrt 5) / 2 
+174 theorem erdos_174.variants.trapezoid (s t h : ℝ) (hh : h ≠ 0) : IsRamsey ({!₂[-s, 0], !₂[s, 0], !₂[-t, h], !₂[t, h]} : Set (EuclideanSpace ℝ (Fin 2))) 
+349 theorem exists_t_for_k_disjoint_segments (k : ℕ) : ∃ t ∈ Ioo 0 1, let S := {α | 0 < α ∧ IsGoodPair t α} k ≤ (connectedComponentIn S '' S).encard 
+384 theorem erdos_384 (n k : ℕ) (hk : 1 < k) (hkn : k < n - 1) (h₃ : (n, k) ≠ (7, 3)) (h₄ : (n, k) ≠ (7, 4)) : ∃ p : ℕ, p.Prime ∧ p ∣ n.choose k ∧ 2 * p ≤ n 
+547 theorem erdos_547.variants.sufficiently_large : ∀ᶠ n : ℕ in atTop, ∀ T : SimpleGraph (Fin n), T.IsTree → SimpleGraph.diagonalGraphRamsey T ≤ 2 * n - 2 
+578 theorem erdos_578 : Tendsto (fun d : ℕ => binomialRandom (Fin d → Bool) ⟨1 / 2, by norm_num⟩ {G | (hypercube d).IsContained G}) atTop (nhds 1) 
+704 theorem erdos_704.variants.raigorodskii : ∀ c ∈ Set.Ioo (0 : ℝ) 1.239, ∀ᶠ n : ℕ in atTop, ∀ k : ℕ, (unitDistanceGraph n).Colorable k → c ^ n ≤ (k : ℝ) 
+876 theorem erdos_876.variants.recip_sum_lt (A : Set ℕ) (hA : A.Infinite) (hs : IsSubsetSumFree A) : ∃ s : ℝ, s < 103 ∧ HasSum (fun a : A ↦ (1 : ℝ) / (a : ℕ)) s 
+977 theorem erdos_977.variants.stewart : ∃ c : ℝ, 0 < c ∧ ∀ᶠ n : ℕ in atTop, c * (n : ℝ) ^ (1 + 1 / (104 * Real.log (Real.log n))) ≤ Nat.maxPrimeFac (2 ^ n - 1) 
+350 theorem erdos_350.variants.strengthening (A : Finset ℕ) (hA : DecidableDistinctSubsetSums A) (s : ℝ) (hs : 0 < s) : ∑ n ∈ A, (1 / n : ℝ)^s < 1 / (1 - 2^(-s)) 
+500 theorem erdos_500.variants.lower_bound (ε : ℝ) (hε : 0 < ε) : ∀ᶠ n : ℕ in atTop, (5 / 9 - ε) * (n.choose 3 : ℝ) ≤ Hypergraph.cliqueExtremalNumber n 3 4 
+542 theorem erdos_542.variants.log_power : ∃ c > (0 : ℝ), ∃ᶠ n : ℕ in atTop, ∃ A : Finset ℕ, IsLcmFree n A ∧ 1 ∉ A ∧ ((uncovered n A).card : ℝ) ≤ n / (log n) ^ c 
+542 theorem erdos_542.variants.chen (n : ℕ) (hn : 172509 < n) (A : Finset ℕ) (hA : IsLcmFree n A) : ∑ a ∈ A, (1 : ℝ) / a < 1 / 3 + 1 / 4 + 1 / 5 + 1 / 7 + 1 / 11 
+573 theorem erdos_573.variants.kst : (fun n : ℕ ↦ (cycleExtremalNumber ({4} ∪ {k | Odd k ∧ 3 ≤ k}) n : ℝ)) ~[atTop] fun n : ℕ ↦ ((n : ℝ) / 2) ^ (3 / 2 : ℝ) 
+593 theorem erdos_593.variants.two_colorable_implies_obligatory : ¬ ∀ (W : Type) [Fintype W] (F : UniformHypergraph W 3), F.IsNColorable 2 → F.IsObligatory 
+891 theorem erdos_891.variants.schinzel : ∀ k ≥ 2, ∀ᶠ n in atTop, ∃ m ∈ Ico n (n + (∏ i ∈ range (k - 1), i.nth Nat.Prime) * k.nth Nat.Prime), k < ω m 
+376 theorem erdos_376.variants.prime {p q : ℕ} (h₁ : p.Prime) (h₂ : Odd p) (h₃ : q.Prime) (h₄ : Odd q) : { (n : ℕ) | n.centralBinom.Coprime (p * q) }.Infinite 
+554 theorem erdos_554.variants.upper_bound : ∀ n : ℕ, 1 ≤ n → ∀ k : ℕ, 1 ≤ k → multicolourGraphRamsey k (cycleGraph (2 * n + 1)) ≤ 2 * n * (k + 2).factorial 
+652 theorem erdos_652.variants.first (n : ℕ) (hn : 2 ≤ n) : ∃ points : Finset ℝ², points.card = n ∧ ∃ point ∈ points, distinctDistancesFrom points point = 1 
+727 theorem erdos_727.variants.k_1_2 (k : ℕ) (hk : 2 ≤ k) : Set.Infinite {n : ℕ | (Nat.factorial (n + k)) * (Nat.factorial (n + 1)) ∣ Nat.factorial (2 * n)} 
+944 theorem erdos_944.variants.large_k_for_any_r (r : ℕ) (hr : 1 ≤ r) : ∀ᶠ k in Filter.atTop, ∃ (V : Type u) (G : SimpleGraph V), G.IsErdos944 k r end Erdos944
+1085 theorem erdos_1085.variants.upper_d4_erdos (hd : 4 ≤ d) : ∃ g : ℕ → ℝ, Tendsto g atTop (𝓝 0) ∧ ∀ n, f d n ≤ (↑(d / 2 - 1) / (2 * ↑(d / 2)) + g n) * n ^ 2 
+1130 theorem erdos_1130.parts.ii (n : ℕ) : {x : Fin n → ℝ | IsNodeSet x ∧ ∀ y : Fin n → ℝ, IsNodeSet y → upsilon y ≤ upsilon x} = erdos_1130.parts.ii.answer n 
+423 theorem erdos_423.variants.lower_bound : ∀ a : ℕ → ℕ, IsHofstadterSeq a → (fun n : ℕ => Real.log (Real.log n)) =O[atTop] (fun n : ℕ => (a n : ℝ) - n) 
+5 theorem erdos_5.variants.banks_freiberg_maynard_measure : ∀ ε > (0 : ℝ), ∀ᶠ T : ℝ in atTop, ENNReal.ofReal ((1 - ε) * T / 8) ≤ volume (limitPointSet ∩ Icc 0 T) 
+509 theorem erdos_509.variants.Cartan_bound : ∀ (f : ℂ[X]), f.Monic → f.natDegree ≠ 0 → ∃ (ι : Type), Nonempty (BoundedDiscCover {z | ‖f.eval z‖ ≤ 1} (2*rexp 1) ι) 
+588 theorem erdos_588.variants.karteszi : ∀ k : ℕ, 4 ≤ k → ∃ c > (0 : ℝ), ∀ᶠ n : ℕ in atTop, c * (n : ℝ) * Real.log (n : ℝ) ≤ (numLinesWithPointsMax k n : ℝ) 
+656 theorem erdos_656 : ∀ A : Set ℕ, 0 < A.upperDensity → ∃ B ⊆ A, B.Infinite ∧ ∃ t : ℤ, ∀ b₁ ∈ B, ∀ b₂ ∈ B, b₁ ≠ b₂ → ∃ a ∈ A, (a : ℤ) = b₁ + b₂ + t 
+1000 theorem erdos_1000.variants.not_tendsto_zero (n : ℕ → ℕ) (hn : StrictMono n) (hn0 : 0 < n 0) : ¬ Tendsto (fun k : ℕ => (phiSeq n k : ℝ) / (n k : ℝ)) atTop (𝓝 0) 
+1100 theorem erdos_1100.variants.erdos_hall : ∀ ε : ℝ, 0 < ε → ∀ᶠ x : ℝ in atTop, ∃ n : ℕ, (n : ℝ) < x ∧ Real.exp (Real.log (Real.log x) ^ (2 - ε)) < (tauPerp n : ℝ) 
+145 theorem erdos_145.variants.le_two {α : ℝ} (hα : α ∈ Set.Icc 0 2) : ∃ β : ℝ, atTop.Tendsto (fun x : ℝ ↦ 1 / x * ∑ n ∈ A x, (s (n + 1) - s n : ℝ) ^ α) (𝓝 β) 
+1129 theorem erdos_1129.variants.erdos_lower_bound : ∃ C : ℝ, ∀ (n : ℕ) (x : Fin n → ℝ), 1 ≤ n → IsNodeSet x → 2 / Real.pi * Real.log n - C < lebesgueConstant x 
+944 theorem erdos_944.variants.dirac_conjecture.k_sub_one_not_prime (k : ℕ) (hk : 4 ≤ k) (h : ¬ (k - 1).Prime) : ∃ (V : Type u) (G : SimpleGraph V), G.IsErdos944 k 1 
+145 theorem erdos_145.variants.le_three {α : ℝ} (hα : α ∈ Set.Icc 0 3) : ∃ β : ℝ, atTop.Tendsto (fun x : ℝ ↦ 1 / x * ∑ n ∈ A x, (s (n + 1) - s n : ℝ) ^ α) (𝓝 β) 
+338 theorem erdos_338.variants.triangular : basisOrder (Set.range fun k : ℕ ↦ k * (k + 1) / 2) = 3 ∧ restrictedOrder (Set.range fun k : ℕ ↦ k * (k + 1) / 2) = 3 
+394 theorem erdos_394.variants.hall_bound : (fun x ↦ ∑ n ∈ Icc 1 ⌊x⌋₊, (t 2 n : ℝ)) ≪ (fun x ↦ x ^ 2 * (Real.log (Real.log (Real.log x)) / Real.log (Real.log x))) 
+619 theorem erdos_619.variants.h_three_le {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Connected) (hG' : G.CliqueFree 3) : minNewEdges 3 G ≤ Fintype.card V 
+1221 theorem erdos_1221.variants.smallLambda_le {r : ℕ} (hr : 1 ≤ r) : smallLambda r ≤ ENNReal.ofReal ((r : ℝ) / ((r : ℝ) + 1) * (1 / Real.log (1 + 1 / (r : ℝ)))) 
+263 theorem erdos_263.variants.doubly_exponential_all_but_countable : ∀ᶠ (α : ℝ) in .cocountable, α > 1 → IsWeakIrrationalitySequence (fun n : ℕ => ⌊α ^ 2 ^ n⌋₊) 
+44 theorem erdos_44.variants.empty_start : ∀ᵉ (ε > (0 : ℝ)), ∀ᶠ (M : ℕ) in Filter.atTop, ∃ᵉ (A ⊆ Finset.Icc 1 M), IsSidon (A : Set ℕ) ∧ (1 - ε) * Real.sqrt M ≤ A.card 
+775 theorem erdos_775.variants.spencer : ∃ C : ℝ, ∀ n : ℕ, ∃ G : SimpleGraph (Fin n), (n : ℝ) - Real.logb 2 (n : ℝ) - C ≤ ((SimpleGraph.cliqueSizes G).ncard : ℝ) 
+920 theorem erdos_920.variants.lower_bound_k_ge_5 (k : ℕ) (hk : k ≥ 5) : ∃ c > 0, (fun n ↦ f k n) ≫ (fun (n : ℕ) ↦ (n : ℝ) ^ (1 - 1 / ((k : ℝ) - 1)) / (log n) ^ c) 
+1064 theorem erdos_1064.variants.general_function (f : ℕ → ℕ) (hf : (fun n ↦ (f n : ℝ)) =o[atTop] (fun n ↦ (n : ℝ))) : {n : ℕ | φ (n - φ n) + f n < φ n}.HasDensity 1 
+297 theorem erdos_297.variants.steinerberger : ∀ᶠ N : ℕ in atTop, ({A ∈ (Finset.Icc 1 N).powerset | ∑ n ∈ A, (1 / (n : ℕ) : ℚ) ≤ 1}.card : ℝ) ≤ 2 ^ (0.93 * N : ℝ) 
+382 theorem erdos_382.variants.ramachandra : ∀ ε > (0 : ℝ), ∀ᶠ v : ℕ in atTop, ∀ u : ℕ, LargestPrimeRepeated u v → ((v - u : ℕ) : ℝ) ≤ (v : ℝ) ^ ((1 : ℝ) / 2 + ε) 
+41 theorem erdos_41.variants.pairwise (A : Set ℕ) (hA₂ : NtupleCondition A 2) (hA : A.Infinite) : Filter.atTop.liminf (fun N => (A ∩ Icc 1 N).ncard / (N : ℝ).sqrt) = 0 
+830 theorem erdos_830.variants.pomerance_stronger : ∃ o : ℝ → ℝ, o =o[atTop] (1 : ℝ → ℝ) ∧ ∀ᶠ x in atTop, A x ≤ x * rexp (- (1/ 2 + o x) * √(x.log * x.log.log.log)) 
+968 theorem erdos_968.variants.sum_abs_diff_isTheta_log_sq : (fun x : ℕ => ∑ n < Nat.primeCounting' x, |u (n + 1) - u n|) =Θ[atTop] fun x : ℕ => log x ^ 2 
+1198 theorem erdos_1198.variants.hindman : ∀ c : ℕ → Fin 2, ∃ a : ℕ → ℕ, StrictMono a ∧ 0 < a 0 ∧ ∃ col : Fin 2, ∀ T : Finset ℕ, T.Nonempty → c (∑ i ∈ T, a i) = col 

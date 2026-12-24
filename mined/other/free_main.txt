@@ -1,0 +1,198 @@
+531 395
+Arxiv/0805.3777/TensorRank : isGenericRank_of_gt_critical isGenericRank_three_even isGenericRank_three_odd isGenericRank_four isGenericRank_of_eq_critical isMaxRank_two isMaxRank_three isMaxRank_of_le_min isMaxRank_three_three_five_bounds cprank_le_of_square_slices | filePRs: 2
+Arxiv/1103.3808/MultipleErgodicAverages : ii double_recurrence | filePRs: 0
+Arxiv/1609.08688/sIncreasingrTuples : maximalLength_le_isBigO | filePRs: 3
+Arxiv/2001.02665/RingelConjecture : ringel_conjecture_large kotzig_conjecture_large | filePRs: 0
+Arxiv/2005.02797/ZeroPermanent : exponential zero_probability_iff | filePRs: 0
+Arxiv/2209.04540/SpectralSetsAndWeakTiling : isSpectral_right_of_product_one_dimensional isSpectral_right_of_product_two_dimensional | filePRs: 0
+Arxiv/2211.15847/PeriodicTilingConjecture : periodic_tiling_conjecture dim_three dim_le_two euclidean_dim_three openai | filePRs: 0
+Arxiv/2303.01089/FurstenbergTimesPTimesQ : conjecture_1_4 | filePRs: 0
+Arxiv/2312.15956/RainbowTuranDensity : rainbow_turan_density_tree_algebraic | filePRs: 0
+Arxiv/2605.02731/DeanCycles : six_le | filePRs: 1
+Arxiv/2606.03696/BondyLongestCycles : three large_explicit | filePRs: 1
+Arxiv/2608.12783/ArithmeticInvariants : shi_conjecture | filePRs: 0
+Arxiv/math.0301027/FiniteGenerationOfCohomology : cohomologyRing_finiteType_of_isCocomm cohomology_finite_of_isCocomm | filePRs: 0
+Arxiv/math.0608009/DixmierConjecture : poisson_implication | filePRs: 0
+Books/BugeaudDistributionModuloOne/Problem10_32 : adamczewski_faverjon | filePRs: 0
+Books/BugeaudDistributionModuloOne/Problem10_6 : pollington_de_mathan problem_10_6_variant_1 | filePRs: 3
+Books/BugeaudDistributionModuloOne/Problem10_8 : exceptional_set_dimH_zero | filePRs: 1
+GreensOpenProblems/1 : green_1 | filePRs: 48
+GreensOpenProblems/100 : operator_norm helfgott_juschenko | filePRs: 12
+GreensOpenProblems/13 : shi_dong | filePRs: 11
+GreensOpenProblems/14 : green_14_upper_bound_schoen green_14_upper_bound_kelley_meka W_3_8 W_3_10 W_3_11 W_3_12 W_3_13 W_3_14 W_3_15 W_3_16 W_3_17 W_3_18 W_3_19 W_3_20 W_3_22_lower W_3_23_lower W_3_24_lower W_3_25_lower W_3_26_lower W_3_27_lower W_3_28_lower W_3_29_lower W_3_30_lower W_3_30_eq W_3_31_lower W_3_35_lower W_3_36_lower W_3_37_lower W_3_38_lower | filePRs: 19
+GreensOpenProblems/15 : green_15_ap4 | filePRs: 9
+GreensOpenProblems/17 : bklm | filePRs: 22
+GreensOpenProblems/2 : green_2_lower_bound_sanders | filePRs: 49
+GreensOpenProblems/22 : green_sawhney_bound | filePRs: 19
+GreensOpenProblems/23 : green_23 | filePRs: 13
+GreensOpenProblems/25 : lower_ess89 upper_ess89 | filePRs: 14
+GreensOpenProblems/26 : yu25 | filePRs: 22
+GreensOpenProblems/27 : lower_be23 lower_cy26 | filePRs: 6
+GreensOpenProblems/31 : upper_cho25 sidon_01n_clz01 | filePRs: 20
+GreensOpenProblems/35 : c_2_lower c_inf_lower c_inf_upper_ae25 c_inf_upper_ggtw25 | filePRs: 9
+GreensOpenProblems/38 : lower_itty_rosin_carstensen_reichman | filePRs: 17
+GreensOpenProblems/4 : large_green_4 | filePRs: 46
+GreensOpenProblems/40 : upper_bound_f_two arbitrary_subsets_sanity_f_tilde_two | filePRs: 11
+GreensOpenProblems/41 : minCopies_set_nonempty kravitz_leng | filePRs: 4
+GreensOpenProblems/44 : less_than_sqrt | filePRs: 9
+GreensOpenProblems/5 : kedlaya | filePRs: 44
+GreensOpenProblems/51 : lower_ap upper_ap | filePRs: 15
+GreensOpenProblems/54 : green_54_known_case | filePRs: 5
+GreensOpenProblems/56 : s_two_odd_char s_two_char_two | filePRs: 12
+GreensOpenProblems/59 : balog | filePRs: 6
+GreensOpenProblems/68 : voloch | filePRs: 9
+GreensOpenProblems/72 : no_k_in_line_big | filePRs: 8
+GreensOpenProblems/75 : pinchasi | filePRs: 10
+GreensOpenProblems/76 : subset_log_log | filePRs: 9
+GreensOpenProblems/78 : green_78 jing_tran | filePRs: 7
+GreensOpenProblems/82 : green_82_upper_bound | filePRs: 15
+GreensOpenProblems/84 : bbmst | filePRs: 6
+GreensOpenProblems/9 : green_9_i | filePRs: 45
+GreensOpenProblems/91 : all_friendly | filePRs: 4
+GreensOpenProblems/92 : chase_upper | filePRs: 5
+GreensOpenProblems/93 : konyagin bskk_small bskk_large | filePRs: 8
+GreensOpenProblems/97 : simkin bowtell_keevash eberhard_manners_mrazovic | filePRs: 9
+GreensOpenProblems/98 : birch wooley heath_brown cubic_ten | filePRs: 8
+HilbertProblems/17 : hilbert_17th_problem_poly | filePRs: 4
+HilbertProblems/5 : riemannian dimension_three | filePRs: 6
+HilbertProblems/7 : hilbert_7th_problem hilbert_7th_problem_real | filePRs: 8
+Kourovka/17_41 : maximal | filePRs: 0
+Kourovka/18_117 : ore | filePRs: 1
+Kourovka/1_74 : tarski_monster | filePRs: 0
+Kourovka/20_49 : three_generated | filePRs: 0
+Kourovka/20_76 : kourovka_20_76 | filePRs: 0
+Kourovka/8_8 : kourovka_8_8a | filePRs: 1
+Mathoverflow/31809 : mathoverflow_31809 | filePRs: 0
+Millennium/Poincare : poincare_conjecture smooth_known_cases | filePRs: 0
+OEIS/100478 : conjecture: | filePRs: 2
+OEIS/105720 : conjecture | filePRs: 0
+OEIS/109074 : conjecture | filePRs: 0
+OEIS/114216 : conjecture | filePRs: 0
+OEIS/1818 : conjecture2 | filePRs: 0
+OEIS/212496 : conjecture_1 conjecture_2 conjecture_4 conjecture_5 | filePRs: 0
+OEIS/218585 : conjecture_3 conjecture_4 | filePRs: 0
+OEIS/232616 : conjecture_1 | filePRs: 0
+OEIS/247824 : conjecture_2 | filePRs: 0
+OEIS/261680 : conjecture | filePRs: 0
+OEIS/287616 : conjecture | filePRs: 0
+OEIS/38552 : starkHeegner_classNumberOne | filePRs: 1
+OpenQuantumProblems/18 : qubit_binegativity | filePRs: 4
+OpenQuantumProblems/34 : two_binary_settings four_binary_settings | filePRs: 13
+OpenQuantumProblems/38 : dim_ten dim_twenty_one dim_three | filePRs: 3
+OptimizationConstants/10b : grothendieck_set_bounded c10b_lower_bound c10b_upper_bound | filePRs: 0
+OptimizationConstants/14 : c14_ge_4 c14_ge_5 c14_lower_bound c14_le_7910 c14_le_748 c14_le_432 c14_upper_bound | filePRs: 17
+OptimizationConstants/1a : c1a_lower_bound | filePRs: 11
+OptimizationConstants/6a : c6a_lower_bound | filePRs: 6
+OptimizationConstants/7b : irrational_gamma_one_div_four | filePRs: 3
+Other/BorodinKostochkaConjecture : reed large_degree claw_free | filePRs: 0
+Other/ChudnovskySeymourSullivan : le_gamma dunkum_hamburger_por chen_karson_liu_shen liang_xu | filePRs: 1
+Other/EvenOddLatinSquares : prime_add_one prime_sub_one small_orders const_diag_prime | filePRs: 1
+Other/HyperbolicGroupsResiduallyFinite : hyperbolic_residuallyFinite hyperbolic_exists_finiteIndex_ne_top hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top | filePRs: 0
+Other/KahnPermanentConjecture : char_three half three_quarters | filePRs: 1
+Other/RuskeySavage : le_five quadratic five_directions long_cycle | filePRs: 1
+Other/SandsSauerWoodrow : two_colours two_colours_at_each_vertex | filePRs: 0
+Other/SymbolLengthMilnorKTheory : degree_two zero_mem_of_lt | filePRs: 1
+Other/ThomassenLineGraphConjecture : five_connected_minDegree_six | filePRs: 0
+Other/UniformForests : factor_two card_le_eight complete spanning_tree | filePRs: 0
+Other/WoodallConjecture : two dijoin_and_sub_one lucchesi_younger | filePRs: 1
+Paper/AcyclicEdgeColoringConjecture : maxDegree_le_three | filePRs: 0
+Paper/BollobasEldridgeCatlinConjecture : maxDegree_le_two maxDegree_three_large_n | filePRs: 0
+Paper/BranchingVAS : reachability_decidable | filePRs: 0
+Paper/ConjugacyClassSizes : conjClassSizes_iff_sym_three_solvable | filePRs: 0
+Paper/DeGiorgi : DeGiorgi_ge_nine DeGiorgi_two DeGiorgi_three | filePRs: 1
+Paper/EisenbudGreenHarris : caviglia_deStefani | filePRs: 0
+Paper/HallRatioConjecture : hall_ratio_conjecture unbounded | filePRs: 0
+Paper/HotSpots : triangle convex_high_dim | filePRs: 0
+Paper/KaplanskyUInvariant : kaplansky_conjecture even nine two_pow_add_one karpenko | filePRs: 1
+Paper/KoldobskyDiscreteSlicing : koldobsky_discrete_slicing_lower_bound koldobsky_discrete_slicing_freyer_henk | filePRs: 0
+Paper/LatinSquare : oddOrderLeq9LatinSquareTransversal numTransversalsZn growthRateZn maxTransversalsBound | filePRs: 2
+Paper/ManickamMiklosSinghiConjecture : pokrovskiy | filePRs: 0
+Paper/NLSCritical : NLS_apriori | filePRs: 0
+Paper/PartitionParity : even odd even odd even even_explicit odd_explicit odd quadratic odd_bound odd | filePRs: 1
+Paper/PfisterPythagorasNumber : lower_bound | filePRs: 0
+Paper/PudlakFiniteDomainConjectures : exists_of_NP_eq_coNP | filePRs: 1
+Paper/RiemannHypothesisEquivalents : robin_criterion_rhs lagarias_criterion_rhs li_criterion_rhs beurling_nyman_criterion_rhs | filePRs: 2
+Paper/SampleCompression : exponential | filePRs: 0
+Paper/ShelahSpencerZeroOneLaw : zeroOne_irrational zeroOne_rational | filePRs: 0
+Paper/WeaklyFirstCountable : existsWeaklyFirstCountableCompactNotFirstCountable | filePRs: 1
+Paper/ZagierMZV : zagier_upper_bound | filePRs: 0
+Wikipedia/AgohGiuga : _1000_le_digits_length_of_isStrongGiuga _1700_le_digits_length_of_isStrongGiuga _13000_le_digits_length_of_isStrongGiuga isStrongGiuga_growth | filePRs: 1
+Wikipedia/AlspachConjecture : alspach_conjecture even long_cycles | filePRs: 1
+Wikipedia/ArtinTitsGroup : artin_tits_group_torsion_free spherical_torsion_free | filePRs: 0
+Wikipedia/Bloch : blochConstant_upper_bound blochConstant_upper_bound_zhang blochConstant_exact_value univalentBlochConstant_lower_bound landauConstant_lower_bound landauConstant_upper_bound | filePRs: 0
+Wikipedia/BooneHigmanConjecture : boone_higman_characterization boone_higman_conjecture finitely_presented | filePRs: 0
+Wikipedia/BorsukConjecture : eight_parts | filePRs: 2
+Wikipedia/BoundedBurnsideProblem : bounded_burnside_problem | filePRs: 1
+Wikipedia/BrauerKBConjecture : k_gv_theorem | filePRs: 1
+Wikipedia/BusyBeaver : BB_5 | filePRs: 1
+Wikipedia/CarmichaelTotient : carchimaelTotient_bound | filePRs: 0
+Wikipedia/ChowlaLiouvilleConjecture : averaged_two_point_uniform | filePRs: 2
+Wikipedia/ClassNumberProblem : imaginary | filePRs: 1
+Wikipedia/CollatzConjecture : collatz_conjecture_of_le_two_pow_71 le_period_collatzShortcut | filePRs: 0
+Wikipedia/CongruentNumber : Tunnell_odd Tunnell_even | filePRs: 1
+Wikipedia/CramerConjecture : baker_harman_pintz | filePRs: 1
+Wikipedia/CrouzeixConjecture : crouzeix_conjecture crouzeix_palencia crouzeix two_by_two | filePRs: 0
+Wikipedia/CubicPathwidth : upper_bound lower_bound | filePRs: 0
+Wikipedia/DensityHypothesis : guth_maynard_zero_density | filePRs: 2
+Wikipedia/DescartesNumber : descartes_cubeFree_not_dvd_three_primeFactors_gt_million descartes_non_example_factor_gt_ten_pow_twelve descartes_cubeFree_lt_seven_primeFactors_unique | filePRs: 0
+Wikipedia/DiophantineTuple : noIntegralDiophantineFiveTuple hasUniqueExtension_of_1_3_8 | filePRs: 0
+Wikipedia/EllipticCurveRank : avg_rank_lt_0885 _08375_le_density_rank_zero_one _02062_le_density_rank_zero two_le exists_rank_ge_thirtyone thirtyone_le_rank_claudeAlpogeHowell31 thirty_le_rank_ranksunbounded30 twentynine_le_rank_elkiesKlagsbrun29 twentyeight_le_rank_elkies28 | filePRs: 3
+Wikipedia/EllipticDivisibilitySequence : silverman_eds_primitive_prime_divisors | filePRs: 0
+Wikipedia/ErdosHananiConjecture : erdos_hanani_packing erdos_hanani_covering | filePRs: 0
+Wikipedia/ErdosUlamProblem : solymosi_de_zeeuw | filePRs: 1
+Wikipedia/FermatCatalanConjecture : darmon_granville | filePRs: 3
+Wikipedia/Firoozbakht : firoozbakht_conjecture_consequence | filePRs: 0
+Wikipedia/FrobergConjecture : anick_three_variables | filePRs: 0
+Wikipedia/GromovPolynomialGrowth : GromovPolynomialGrowthTheorem | filePRs: 0
+Wikipedia/HasseWeil : exists_hasAnalyticContinuation_rat | filePRs: 0
+Wikipedia/IdonealCompleteness : idoneal_numbers_completeness | filePRs: 0
+Wikipedia/InscribedSquare : exists_inscribed_rectangle_of_smooth | filePRs: 0
+Wikipedia/InverseGalois : complex_rational_functions complex_function_field | filePRs: 1
+Wikipedia/Kakeya : kakeya_3d | filePRs: 2
+Wikipedia/Koethe : amitsur_conjecture | filePRs: 0
+Wikipedia/LinearArboricityConjecture : alon | filePRs: 0
+Wikipedia/LinearizationConjecture : dim_three | filePRs: 0
+Wikipedia/LocalUniformization : local_uniformization_of_charZero local_uniformization_of_trdeg_le_three local_uniformization_after_finite_extension | filePRs: 0
+Wikipedia/LogRankConjecture : lovett_root_rank_bound sudakov_tomon_root_rank_bound | filePRs: 1
+Wikipedia/LonelyRunnerConjecture : up_to_eighteen_runners | filePRs: 2
+Wikipedia/LovaszConjecture : dense | filePRs: 2
+Wikipedia/MarkovNumbers : le_ten_pow_500000 | filePRs: 0
+Wikipedia/Mills : irrational mem_Ioo | filePRs: 0
+Wikipedia/MoserWorm : convex_mosers_worm_problem_bound_attained convex_mosers_worm_problem_lower_bound | filePRs: 0
+Wikipedia/NakaiConjecture : mount_villamayor_curve_theorem | filePRs: 0
+Wikipedia/NiemenmaaConjecture : niemenmaa_finite_nilpotent_inner_mapping | filePRs: 0
+Wikipedia/NoetherProblem : noether_problem forty_seven | filePRs: 0
+Wikipedia/OverfullConjecture : vizing one_factorization | filePRs: 0
+Wikipedia/PerfectNumbers : lower_bound | filePRs: 2
+Wikipedia/PostCorrespondenceProblem : pcp_undecidable pcp_two_decidable pcp_ge_five_undecidable | filePRs: 0
+Wikipedia/PrimesAndPerfectSquares : infinite_sq_add_one_almost_prime | filePRs: 0
+Wikipedia/PropertyB : propertyBNumber_three propertyBNumber_four propertyBNumber_five_bounds | filePRs: 0
+Wikipedia/RamanujanTau : ramanujan_petersson | filePRs: 1
+Wikipedia/RamseyNumbers : ramsey_number_five_five_upper_bound ramsey_number_three_seven ramsey_number_three_eight ramsey_number_three_nine ramsey_number_four_five ramsey_number_six_six_upper_bound | filePRs: 4
+Wikipedia/ResolutionOfSingularities : resolution_of_singularities_of_charZero resolution_of_singularities_of_topologicalKrullDim_le_three | filePRs: 2
+Wikipedia/RiemannZetaValues : exists_irrational_of_five_seven_nine_eleven | filePRs: 1
+Wikipedia/SatoTateConjecture : satoTate_conjecture | filePRs: 1
+Wikipedia/SelfAvoidingWalk : tendsto_connectiveConstant_integerLattice connectiveConstant_hexagonalLattice | filePRs: 1
+Wikipedia/SerreMultiplicityConjectures : supportDim_add_supportDim_le_ringKrullDim intersectionMultiplicity_nonneg intersectionMultiplicity_eq_zero_of_lt intersectionMultiplicity_pos_of_equalCharacteristic intersectionMultiplicity_pos_of_unramified | filePRs: 1
+Wikipedia/SkewesNumber : skewes_crossover_known_bounds | filePRs: 0
+Wikipedia/SnakeInTheBox : snake_small_dimensions coil_small_dimensions coil_upper_bound | filePRs: 0
+Wikipedia/SteinerSystem : infinitely_many_steiner_t4 infinitely_many_steiner_t5 | filePRs: 1
+Wikipedia/SumnerUniversalTournamentConjecture : large_n | filePRs: 2
+Wikipedia/TarskiExponentialFunctionProblem : isDecidable_completeTheory_realExp_of_realSchanuelConjecture | filePRs: 2
+Wikipedia/TotalColoringConjecture : maxDegree_le_five molloy_reed | filePRs: 2
+Wikipedia/Transcendental : transcendental_gamma_one_div_three transcendental_gamma_one_div_four transcendental_gamma_one_div_six | filePRs: 3
+Wikipedia/TuzaConjecture : wang maxDegree_le_ten | filePRs: 0
+Wikipedia/TwinPrimes : chen bounded_gaps | filePRs: 1
+Wikipedia/UnionClosed : univ_card family_card | filePRs: 0
+Wikipedia/WhiteheadGroup : bass_heller_swan_free_abelian hasTrivialWhiteheadGroup_cyclic_iff | filePRs: 1
+WrittenOnTheWallII/GraphConjecture107 : conjecture107 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture128 : conjecture128 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture193 : conjecture193 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture202 : conjecture202 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture204 : conjecture204 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture21 : conjecture21 | filePRs: 1
+WrittenOnTheWallII/GraphConjecture212 : conjecture212 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture22 : conjecture22 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture26 : conjecture26 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture28 : conjecture28 | filePRs: 0
+WrittenOnTheWallII/GraphConjecture326 : conjecture326 | filePRs: 0

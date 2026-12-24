@@ -1,0 +1,155 @@
+bad []
+32 | #9490 open feat(GreensOpenProblems/32): link verified Lean 4 proof for green_32.variants.sz ;; #9779 closed feat(ErdosProblems/32): link formal disproof of erdos_32.variants.log_bound ;; #10257 closed Link Palomar proof for Green32.green_32.variants.sh20_general ;; #8686 closed feat(Wikipedia/RefactorableNumber): prove Zelinsky's Conjecture 32 ;; #8963 closed feat(GreensOpenProblems/14): link Lean proof of W_3_6 : W 3 6 = 32 ;; #7246 closed feat(WrittenOnTheWallII): link Lean refutation of conjecture 32 ;; #5484 closed feat(Books/Bugeaud) Problem 32 (solved) ;; #6954 closed feat(GreensOpenProblems): link formal proofs for Green 32, 40 and 66 ;; #3165 closed solve(ErdosProblems): formally solved erdos_32 log squared, liminf, ruzsa varian ;; #2641 closed solve(ErdosProblems): formally solved erdos_32 log squared, liminf, ruzsa varian
+43 | #9550 open feat(GreensOpenProblems/43): add Lean 4 formal proof for `green_43.variants.gene ;; #9676 closed feat(GreensOpenProblems/43): link Palomar-verified Lean proof of `general_expone ;; #10548 closed Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026- ;; #7998 closed feat(Wikipedia/RamseyNumbers): link the Palomar entry for the formal proof of R(
+50 | #8399 closed feat(ErdosProblems/50): link Lean proof of `erdos_50_singular` ;; #9298 closed feat(ErdosProblems/513): link Palomar proof (PALOMAR-2026-12-05-000047) and add  ;; #7160 closed feat(ErdosProblems/382): prove largestPrimeRepeated_48_50
+65 | #6445 open feat(GreensOpenProblems): formalize problem 65 ;; #8512 open fix(GreensOpenProblems/65): mark the nonzero-square question as solved ;; #10438 closed feat(ErdosProblems/65): link a Lean proof of part i ;; #4448 closed feat(GreensOpenProblems): formalize problem 65 ;; #4514 closed Disprove WOWII Conjecture 65 ;; #4687 closed feat(WrittenOnTheWallII): prove Conjecture 65 ;; #4441 closed Mark WOWII Graph Conjecture 65 solved ;; #2938 closed solve(OEIS): formally solved `a_65`, `a_209`, `a_of_comesFromPrimeQuadruple` in 
+67 | #3044 closed solve(ErdosProblems): formally solved erdos_67 and complex variant in 67 ;; #2647 closed solve(ErdosProblems): formally solved erdos_67 and complex variant in 67
+88 | #9141 open feat(GreensOpenProblems/88): link proof of Green88.green_88 ;; #11600 open feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62,  ;; #10548 closed Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026- ;; #4714 closed Formalize Green's Open Problem 88 ;; #3368 closed solve(ErdosProblems): prove explicit pairs (87,88) and (607,608) in 730
+107 | #8489 closed feat(ErdosProblems/107): link the formal proof of ersz_bounds ;; #11208 closed Add Lean 4 formal_proof links for WOWII #107, Erdős #23 (n5_tight), and Erdős #6 ;; #7302 closed feat(ErdosProblems/107): link verified existence of a convex-polygon threshold ;; #4210 closed feat(ErdosProblems/107): prove `f_three_eq` ;; #3173 closed solve(ErdosProblems): formally solved nonempty_cardSet, ersz_bounds, su_bound, h ;; #2651 closed solve(ErdosProblems): formally solved nonempty_cardSet, ersz_bounds, su_bound, h
+116 | #11048 closed feat(ErdosProblems/116): link a Lean proof of variants.log ;; #6155 closed Add Erdős Problem 116 (area of polynomial lemniscates), link the formal proof
+124 | #8279 closed feat(ErdosProblems/124): solved variants for one power block plus a part with re ;; #4692 closed fix(Erdős 124): correct the BEGL96 special case and link Lean proof ;; #3050 closed solve(ErdosProblems): formally solved practical number variants in 124 ;; #2526 closed solve(ErdosProblems): formally solved practical number variants in 124
+147 | #6184 closed Add Erdős Problem 147 (the Erdős–Simonovits conjecture on bipartite Turán number
+165 | #9279 closed feat(WrittenOnTheWallII): add 8 conjectures (6 open, 165 solved, 269 refuted)
+166 | #8524 closed feat(WrittenOnTheWallII/GraphConjecture166): add disproved Conjecture 166 and li ;; #6090 closed Erdős 166 and 986: link the formal proofs of the off-diagonal Ramsey lower bound
+180 | #4715 closed ErdosProblems: add 146, 180, 183 with openai/ten-proofs formal_proof links
+186 | #8976 closed feat(ErdosProblems/186): link Lean proof of `bosznay`
+191 | #9662 closed feat(ErdosProblems/191): link Palomar-verified Lean proof of `three_colours` ;; #6178 closed Add Erdős Problem 191 (Rödl's theorem on monochromatic sets of large logarithmic
+202 | 
+214 | #11600 open feat(Palomar): link PALOMAR-2026-12-23-000111 (WrittenOnTheWallII 3, 6, 60, 62,  ;; #10146 closed feat(ErdosProblems/214): prove erdos_214.variants.egmrss ;; #10149 closed feat(ErdosProblems/214): prove erdos_214.variants.juhasz_twelve_points
+228 | #3058 closed solve(ErdosProblems): formally solved erdos_228 with answer True in 228 ;; #2533 closed solve(ErdosProblems): formally solved erdos_228 with answer True in 228
+229 | #9300 closed feat(ErdosProblems/1038): link Palomar proof (PALOMAR-2026-12-05-000054) and add ;; #3176 closed solve(ErdosProblems): formally solved erdos_229 and theorem_1 in 229 ;; #2654 closed solve(ErdosProblems): formally solved erdos_229 and theorem_1 in 229
+230 | #6160 closed Add Erdős Problem 230 (unimodular polynomials and Kahane's ultraflat polynomials
+233 | #10154 closed feat(CramerConjecture, ErdosProblems/233): link Palomar proof for Cramér 1936 RH ;; #3738 closed Full Lean proof for erdos_233.variants.lower_bound ;; #3059 closed solve(ErdosProblems): formally solved prime gap sum bounds in 233 ;; #2534 closed solve(ErdosProblems): formally solved prime gap sum bounds in 233
+238 | #3060 closed solve(ErdosProblems): formally solved variant in 238 ;; #2535 closed solve(ErdosProblems): formally solved variant in 238
+240 | 
+252 | #7366 open feat(WrittenOnTheWallII): add disproof of conjecture 252 ;; #9145 closed feat(ErdosProblems/252): link proof of Erdos252.erdos_252 and k_ge_five ;; #8923 closed feat(ErdosProblems/252): mark as solved and link Palomar proof ;; #3071 closed solve(ErdosProblems): formally solved irrationality variants in 252 ;; #2546 closed solve(ErdosProblems): formally solved irrationality variants in 252
+254 | #4578 closed ErdosProblems 130 254 267 394 489 521 769 796 1188: Star Fleet Math formal_proof
+258 | #5034 closed Add formal proof for Erdős Problem 258 constant-base variant ;; #3889 closed chore: link formal proof of erdos-258 ;; #3084 closed solve(ErdosProblems): formally solved Monotone and Constant variants in 258 ;; #2560 closed solve(ErdosProblems): formally solved Monotone and Constant variants in 258
+283 | #5994 closed Fix Erdős 283 formal proof reference ;; #6957 closed feat(ErdosProblems): link formal proofs for ten number-theory variants (10, 16,  ;; #4246 closed feat(ErdosProblems/283): Mark as formally solved and add additional variants. ;; #3094 closed solve(ErdosProblems): formally solved variants.graham in 283 ;; #2570 closed solve(ErdosProblems): formally solved variants.graham in 283
+285 | #8891 closed feat(ErdosProblems/285): link Lean proof of `lb` ;; #3095 closed solve(ErdosProblems): formally solved erdos_285 and variants.lb in 285 ;; #2571 closed solve(ErdosProblems): formally solved erdos_285 and variants.lb in 285
+294 | 
+297 | #8983 closed feat(ErdosProblems/297): link Lean proof of `steinerberger`
+305 | #8884 closed feat(ErdosProblems/305): link Lean proof of `prime_lower_bound` ;; #10548 closed Link Palomar proofs for Erdos 43, 61, 88, 121, 193, 305, 418, 636 (PALOMAR-2026- ;; #6310 closed Add Erdős Problem 305 (least denominators of Egyptian fractions), link the forma
+310 | #8793 closed Prove Written on the Wall II Conjecture 310 ;; #6190 closed Add Erdős Problem 310 (unit fraction sums with bounded denominator in dense sets
+319 | #4890 closed feat(ErdosProblems/319): prove the linear upper bound ;; #3098 closed solve(ErdosProblems): formally solved variants.lb in 319 ;; #2574 closed solve(ErdosProblems): formally solved variants.lb in 319
+323 | 
+325 | #3100 closed solve(ErdosProblems): formally solved variants.wooley in 325 ;; #2576 closed solve(ErdosProblems): formally solved variants.wooley in 325
+337 | #5996 closed feat(ErdosProblems/337): prove the Ruzsa-Turjányi variant
+348 | #2887 closed solve(ErdosProblems): formally solved `erdos_348.variants.known_result` in 348
+357 | #6744 closed fix(ErdosProblems/357): mark `erdos_357.variants.hegyvari` as solved ;; #4967 closed Mark three Erdős 357 growth targets as solved ;; #4918 closed Mark Erdős Problem 357 lower Big-O variant as solved ;; #3275 closed solve(ErdosProblems): formally solved erdos_357.variants.weisenberg and infinite ;; #2754 closed solve(ErdosProblems): formally solved erdos_357.variants.weisenberg and infinite ;; #3266 closed solve(ErdosProblems): formally solved weisenberg and lower_density variants in 3 ;; #2745 closed solve(ErdosProblems): formally solved weisenberg and lower_density variants in 3
+368 | #8981 closed feat(ErdosProblems/368): link Lean proof of `subpower` ;; #6891 closed feat(ErdosProblems): formalize problem 368 and solved variants
+375 | #3122 closed solve(ErdosProblems): formally solved bounded_gap and log variants in 375 ;; #2598 closed solve(ErdosProblems): formally solved bounded_gap and log variants in 375
+377 | #9787 closed feat(WrittenOnTheWallII): add tree total domination conjectures 356 (open), 377  ;; #3278 closed solve(ErdosProblems): formally solved erdos_377 limit and ae variants in 377 ;; #2757 closed solve(ErdosProblems): formally solved erdos_377 limit and ae variants in 377 ;; #2748 closed solve(ErdosProblems): formally solved limit/ae/ub variants in 377
+392 | #6957 closed feat(ErdosProblems): link formal proofs for ten number-theory variants (10, 16,  ;; #3179 closed solve(ErdosProblems): formally solved erdos_392, lower, implication variants in  ;; #2657 closed solve(ErdosProblems): formally solved erdos_392, lower, implication variants in  ;; #2389 closed chore: link to formal solution of edos_392
+402 | #3183 closed solve(ErdosProblems): formally solved erdos_402, equality, szegedy_zaharescu_wea ;; #2661 closed solve(ErdosProblems): formally solved erdos_402, equality, szegedy_zaharescu_wea ;; #263 closed chore(ErdosProblems/402): fix misformalisation
+405 | #3881 closed feat(ErdosProblems/405): Formalize the statements in Erdos Problem 405
+408 | #8885 closed feat(ErdosProblems/408): link Lean proof of `pillai` ;; #8926 closed feat(ErdosProblems/408): mark parts i and ii as solved and link Palomar proof
+420 | 
+437 | #6319 closed Add Erdős Problem 437 (square partial products), link the formal proof
+442 | #3188 closed solve(ErdosProblems): formally solved erdos_442 and tao variant in 442 ;; #2666 closed solve(ErdosProblems): formally solved erdos_442 and tao variant in 442 ;; #74 closed feat: add answer(sorry) to all solved problems from 442 onwards
+445 | #10652 closed Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMA
+447 | 
+448 | #4274 closed Add formalisation of Erdos Problem 448
+505 | 
+516 | #6442 closed Mark Erdős 516 Fejér-gap variant as solved ;; #3201 closed solve(ErdosProblems): formally solved erdos_516 Fabry gaps and limsup_ratio in 5 ;; #2679 closed solve(ErdosProblems): formally solved erdos_516 Fabry gaps and limsup_ratio in 5
+522 | #6611 closed Erdős 522: link two Lean 4 proofs ;; #6608 closed Mark Erdős Problem 522 and its 0/1 variant as solved ;; #3203 closed solve(ErdosProblems): formally solved erdos_522 number_real_roots and yakir_solu ;; #2681 closed solve(ErdosProblems): formally solved erdos_522 number_real_roots and yakir_solu ;; #351 closed Feat: formalize Erdos Problem 522
+533 | #8974 closed feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`
+547 | #5945 closed ErdosProblems/547: sync solved status ;; #6028 closed feat(ErdosProblems): add Erdős 557 (solved) and mark Erdős 547 solved
+556 | #8854 closed feat(ErdosProblems/556): link Lean proof of `odd_lower_bound` ;; #6012 closed feat(ErdosProblems): formalise Erdős Problem 556 (3-colour cycle Ramsey number)
+559 | #10652 closed Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMA ;; #6348 closed Add Erdős Problem 559 (linear size Ramsey numbers of bounded-degree graphs), lin
+570 | 
+578 | 
+590 | #10137 closed feat(ErdosProblems/590): prove erdos_590.variants.ge_three_false ;; #3206 closed solve(ErdosProblems): formally solved erdos_590, two, ge_three_false variants in ;; #2684 closed solve(ErdosProblems): formally solved erdos_590, two, ge_three_false variants in
+594 | 
+596 | 
+599 | 
+601 | #7932 closed feat(ErdosProblems/601): prove the base case at_omega
+603 | 
+615 | #10652 closed Link Palomar proofs for Erdos 18, 318, 445, 559, 579, 595, 615, 619, 620 (PALOMA
+628 | #8651 closed feat(ErdosProblems/628): link formal proofs for k_5_a_3_b_3 and independence_num
+659 | #3291 closed solve(ErdosProblems): formally solved erdos_659 in 659 ;; #2775 closed solve(ErdosProblems): formally solved erdos_659 in 659
+660 | 
+668 | #8835 closed feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii` ;; #4900 closed feat(Wikipedia/Hadamard): link order-668 proof via Palomar
+682 | #9863 closed feat(ErdosProblems/682): prove dickson_counterexample ;; #6416 closed Add Erdős Problem 682 (rough numbers between consecutive primes), link the forma
+683 | #8850 closed feat(ErdosProblems/683): link Lean proof of `sylvester_schur`
+690 | #7422 closed fix(ErdosProblems/690): mark the large-k variant solved following Wang and Crapi ;; #6362 closed Add Erdős Problem 690 (unimodality of k-th prime factor densities), link the for
+694 | #3945 closed feat(ErdosProblems/694): link solution ;; #3212 closed solve(ErdosProblems): formally solved erdos_694 inf_unique variant in 694 ;; #2690 closed solve(ErdosProblems): formally solved erdos_694 inf_unique variant in 694
+703 | #7498 closed feat(ErdosProblems/703): prove zero ;; #6358 closed Add Erdős Problem 703 (forbidden intersections), link the formal proof
+711 | 
+721 | #7506 closed feat(ErdosProblems/721): state the solved upper and lower bounds
+722 | 
+725 | #9404 closed feat(ErdosProblems/725): record answer and link Palomar proof
+731 | 
+732 | 
+742 | #8857 closed feat(ErdosProblems/742): link Lean proof of `plesnik_bound` ;; #8329 closed feat(ErdosProblems/742): mark Murty-Simon conjecture solved and link Palomar pro ;; #2200 closed feat: formalize Erdős Problem 742 (Murty-Simon Conjecture) ;; #2197 closed feat: formalize 4 conjectures (Leinster, periodic groups, Erdős 742, Gottschalk)
+753 | 
+755 | 
+760 | 
+764 | #6245 closed Add Erdős Problem 764 (Erdős–Fuchs theorem for three summands), link the formal 
+765 | #6113 closed Add Erdős Problem 765 (asymptotics of ex(n, C₄)), linked to the formal proof
+775 | #8838 closed feat(ErdosProblems/775): link Lean proof of `moon_moser`
+792 | #8886 closed feat(ErdosProblems/792): link Lean proof of `alon_kleitman`
+793 | #6101 closed Add Erdős Problem 793 (strongly 2-primitive sets), linked to the formal proof
+798 | #8852 closed feat(ErdosProblems/798): link Lean proof of `lower_bound`
+813 | #7103 closed feat(ErdosProblems/813): prove h_seven
+814 | #6385 closed Add Erdős Problem 814 (small induced subgraphs of minimum degree k), link the fo
+818 | 
+821 | #8856 closed feat(ErdosProblems/821): link Lean proof of `pillai` ;; #7314 closed feat(ErdosProblems/821): mark solved and link the formal proof
+827 | 
+830 | #3223 closed solve(ErdosProblems): formally solved erdos_830 erdos, pomerance, pomerance_stro ;; #2701 closed solve(ErdosProblems): formally solved erdos_830 erdos, pomerance, pomerance_stro ;; #599 closed Feat: add formalisation of Erdős Problem 830
+838 | #5984 closed feat(ErdosProblems): formalise Erdős Problem 838
+858 | #5890 closed feat(ErdosProblems): formalise Erdős Problem 858 ;; #6361 closed Add Erdős Problem 858 (harmonic mass of weakly primitive sets), link the formal 
+859 | #3228 closed solve(ErdosProblems): formally solved erdos_859 upper_lower_bounds variant in 85 ;; #2706 closed solve(ErdosProblems): formally solved erdos_859 upper_lower_bounds variant in 85 ;; #3295 closed solve(ErdosProblems): formally solved erdos_859.variants.erdos_upper_lower_bound ;; #2779 closed solve(ErdosProblems): formally solved erdos_859.variants.erdos_upper_lower_bound ;; #3105 closed solve(ErdosProblems): formally solved variants.erdos_upper_lower_bounds in 859 ;; #2581 closed solve(ErdosProblems): formally solved variants.erdos_upper_lower_bounds in 859 ;; #1800 closed feat(ErdosProblems): Add proof to trivial lemma of 859 ;; #1218 closed Formalised Erdos 859
+865 | #6871 closed feat(ErdosProblems/865): prove the k = 2 folklore case ;; #4395 closed fix(ErdosProblems): mark 865 as formally solved ;; #4723 closed ErdosProblems: link Jayyhk/erdos-lean proofs for 512 and 865 ;; #3229 closed solve(ErdosProblems): formally solved erdos_865 k2 and upper_bound in 865 ;; #2707 closed solve(ErdosProblems): formally solved erdos_865 k2 and upper_bound in 865
+868 | #10286 open feat(GreensOpenProblems/14): prove that W(3, 29) ≠ 868 ;; #3525 closed Link formal proofs for five Erdős problem variants (494, 868) ;; #3591 closed updated mismatch to "solved" from open mismatch at lean 868 ;; #3230 closed solve(ErdosProblems): formally solved erdos_868 fixed_ε and Hartter_Nathanson in ;; #2708 closed solve(ErdosProblems): formally solved erdos_868 fixed_ε and Hartter_Nathanson in
+878 | #8888 closed feat(ErdosProblems/878): link Lean proof of `iii_all` ;; #8101 closed Erdős 878(iv), (v): explicit asymptotic equivalents with Lean proofs ;; #7418 closed feat(ErdosProblems/878): link formal refutation of `parts.iii_eventually` ;; #7424 closed Formalize Erdős Problem 878 and record four external Lean proofs ;; #5900 closed feat(ErdosProblems): formalise Erdős Problem 878
+884 | #4391 closed feat(ErdosProblems/884): link formal proof of Larsen's unconditional disproof ;; #3957 closed chore(ErdosProblems/884): mark as solved ;; #4724 closed ErdosProblems: link Jayyhk/erdos-lean proofs for 328, 403, 884
+890 | #8350 closed feat(ErdosProblems/890): link a Lean proof of `erdos_890.variants.omega_limsup` ;; #3235 closed solve(ErdosProblems): formally solved erdos_890 liminf_lower_bound and omega_lim ;; #2713 closed solve(ErdosProblems): formally solved erdos_890 liminf_lower_bound and omega_lim
+891 | #8600 closed feat(ErdosProblems/891): link Palomar formal proof of variants.weisenberg ;; #3236 closed solve(ErdosProblems): formally solved erdos_891 schinzel variant in 891 ;; #2714 closed solve(ErdosProblems): formally solved erdos_891 schinzel variant in 891
+912 | #3109 closed solve(ErdosProblems): formally solved variants.selfridge in 912 ;; #2585 closed solve(ErdosProblems): formally solved variants.selfridge in 912
+926 | #5981 closed feat(ErdosProblems): formalise Erdős Problem 926 ;; #6218 closed Add Erdős Problem 926 (Füredi's theorem on the extremal number of H_k), link the
+932 | #3114 closed solve(ErdosProblems): formally solved variants.one_le in 932 ;; #2590 closed solve(ErdosProblems): formally solved variants.one_le in 932
+933 | #4484 closed feat(ErdosProblems/933): prove variants.lower_bound via Steinerberger's witness 
+940 | #3116 closed solve(ErdosProblems): formally solved variants.two and variants.three_powerful i ;; #2592 closed solve(ErdosProblems): formally solved variants.two and variants.three_powerful i
+946 | #3076 closed solve(ErdosProblems): formally solved divisor count bounds in 946 ;; #2551 closed solve(ErdosProblems): formally solved divisor count bounds in 946
+955 | 
+964 | #5912 closed feat(ErdosProblems): formalise Erdős Problem 964
+969 | #8351 closed feat(ErdosProblems/969): link a Lean proof of `erdos_969.variants.evelyn_linfoot
+971 | #3242 closed solve(ErdosProblems): formally solved erdos_971 infinite_sequence and many_small ;; #2720 closed solve(ErdosProblems): formally solved erdos_971 infinite_sequence and many_small
+976 | #5873 closed feat(ErdosProblems): formalise Erdős Problem 976
+977 | #9926 closed feat(ErdosProblems/977): add `erdos_977.variants.factorial_of_abc` with Palomar  ;; #5914 closed feat(ErdosProblems): formalise Erdős Problem 977 ;; #6255 closed Add Erdős Problem 977 (greatest prime factor of 2^n - 1), link the formal proof
+979 | #5017 closed Add formal proof for Erdős Problem 979 k = 3 ;; #3244 closed solve(ErdosProblems): formally solved erdos_979 k2 and k3 in 979 ;; #2722 closed solve(ErdosProblems): formally solved erdos_979 k2 and k3 in 979
+980 | #5918 closed feat(ErdosProblems): formalise Erdős Problem 980
+981 | #5883 closed feat(ErdosProblems): formalise Erdős Problem 981
+983 | #8694 closed feat(ErdosProblems/983): link a formal proof of upper_bound ;; #7894 closed feat(ErdosProblems/983): prove le_primeCounting ;; #5880 closed feat(ErdosProblems): formalise Erdős Problem 983
+994 | #5956 closed feat(ErdosProblems): formalise Erdős Problem 994
+1003 | #10410 closed feat(ErdosProblems/1003): prove Fermat-product construction, witnesses, and Mers ;; #3067 closed solve(ErdosProblems): formally solved eps87 variant in 1003 ;; #2542 closed solve(ErdosProblems): formally solved eps87 variant in 1003
+1005 | #8508 open feat(Arxiv/1005.5024): formalize Sylvester's simplex conjecture ;; #5881 closed feat(ErdosProblems): formalise Erdős Problem 1005 ;; #6106 closed Add Erdős Problem 1005 (similarly ordered Farey fractions), linked to the formal
+1014 | 
+1038 | #9300 closed feat(ErdosProblems/1038): link Palomar proof (PALOMAR-2026-12-05-000054) and add ;; #5293 closed feat(Erdos/1038): prove the quadratic sublevel case and elementary sup/inf bound ;; #3303 closed solve(ErdosProblems): formally solved `erdos_1038.parts.ii`, `erdos_1038.variant ;; #2787 closed solve(ErdosProblems): formally solved `erdos_1038.parts.ii`, `erdos_1038.variant ;; #2509 closed solve(ErdosProblems): formally solved monic polynomial sublevel set bounds in 10
+1042 | #9271 closed feat(ErdosProblems/1042): link Palomar proofs for parts.i, chebyshev_segment, an ;; #5930 closed feat(ErdosProblems): formalise Erdős Problem 1042
+1043 | #3248 closed solve(ErdosProblems): formally solved erdos_1043 and weak variant in 1043 ;; #2726 closed solve(ErdosProblems): formally solved erdos_1043 and weak variant in 1043
+1046 | #5925 closed feat(ErdosProblems): formalise Erdős Problem 1046 ;; #6262 closed Add Erdős Problem 1046 (Pommerenke's disc bound for connected lemniscates), link
+1057 | #9672 closed feat(ErdosProblems/1057): link Palomar-verified Lean proof of `upper_bound`
+1062 | #9346 closed feat(ErdosProblems/1062): link formal proof of Erdos1062.erdos_1062.parts.ii ;; #3310 closed solve(ErdosProblems): formally solved `erdos_1062.variants.lebensold_bounds` in  ;; #2794 closed solve(ErdosProblems): formally solved `erdos_1062.variants.lebensold_bounds` in  ;; #3036 closed solve(ErdosProblems): formally solved lower_bound variant in 1062 ;; #2499 closed solve(ErdosProblems): formally solved Lebensold bounds for fork-free sets in 106 ;; #1495 closed feat(ErdosProblems/1062) : prove `erdos_1062.lower_bound`
+1066 | #8862 closed feat(ErdosProblems/1066): disprove higher-dimensional variant of Erdős Problem 1 ;; #9185 closed feat(ErdosProblems/1066): link Palomar formal proof of `variants.pollack` and `v ;; #5876 closed feat(ErdosProblems): formalise Erdős Problem 1066
+1067 | #3251 closed solve(ErdosProblems): formally solved erdos_1067 and infinite_edge_connectivity  ;; #2729 closed solve(ErdosProblems): formally solved erdos_1067 and infinite_edge_connectivity 
+1081 | #5934 closed feat(ErdosProblems): formalise Erdős Problem 1081
+1086 | #5867 closed feat(ErdosProblems): formalise Erdős Problem 1086
+1095 | #6742 closed fix(ErdosProblems/1095): mark `erdos_1095.variants.upper_conjecture` as solved ;; #3325 closed solve(ErdosProblems): formally solved `erdos_1095.variants.lower_solved` in 1095 ;; #2809 closed solve(ErdosProblems): formally solved `erdos_1095.variants.lower_solved` in 1095 ;; #2502 closed solve(ErdosProblems): formally solved Konyagin lower bound for g(k) in 1095
+1100 | #10147 closed feat(ErdosProblems/1100): prove erdos_1100.variants.erdos_tenenbaum_g ;; #8889 closed feat(ErdosProblems/1100): link Lean proof of `eq_omega` ;; #7903 closed feat(ErdosProblems/1100): prove omega_le ;; #5869 closed feat(ErdosProblems): formalise Erdős Problem 1100
+1106 | #3332 closed solve(ErdosProblems): formally solved `erdos_1106.variants.partition_pos` in 110 ;; #2816 closed solve(ErdosProblems): formally solved `erdos_1106.variants.partition_pos` in 110
+1107 | #3333 closed solve(ErdosProblems): formally solved `erdos_1107.variants.two` in 1107 ;; #2817 closed solve(ErdosProblems): formally solved `erdos_1107.variants.two` in 1107 ;; #2503 closed solve(ErdosProblems): formally solved Heath-Brown sum of powerful numbers in 110 ;; #1327 closed Formalize Erdős Problem 1107
+1111 | #10668 closed Erdős 1111: Lean formalization of Liu and Meng’s disproof for ω < 4 and c = 7 ;; #8004 closed feat(ErdosProblems/1111): link a formal proof of Wagon's bound ;; #5892 closed feat(ErdosProblems): formalise Erdős Problem 1111
+1115 | #5950 closed feat(ErdosProblems): formalise Erdős Problem 1115
+1130 | #8519 closed feat(ErdosProblems/1130): link a formal proof of Erdős's √n bound
+1147 | #5939 closed feat(ErdosProblems): formalise Erdős Problem 1147 ;; #6266 closed Add Erdős Problem 1147 (quadratic recurrence sets as additive bases), link the f
+1164 | #5920 closed feat(ErdosProblems): formalise Erdős Problem 1164
+1165 | #5936 closed feat(ErdosProblems): formalise Erdős Problem 1165
+1166 | #8515 closed feat(ErdosProblems/1166): link a formal proof of the Erdős–Taylor theorem ;; #5933 closed feat(ErdosProblems): formalise Erdős Problem 1166
+1168 | 
+1169 | 
+1177 | 
+1186 | #8820 closed feat(ErdosProblems/1186): link Lean proofs of `van_der_waerden` and `probabilist
+1189 | #9333 closed feat(ErdosProblems/1189): link proof of erdos_1189.parts.iii ;; #8978 closed feat(ErdosProblems/1189): link Lean proofs of `variants.sun` and `parts.iv`
+1192 | #8477 closed feat(ErdosProblems/1192): link formal proof of variants.ruzsa

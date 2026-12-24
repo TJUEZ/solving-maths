@@ -1,0 +1,470 @@
+Arxiv/0805.3777/TensorRank : isGenericRank_of_gt_critical isGenericRank_three_even isGenericRank_three_odd isGenericRank_four isGenericRank_cube isGenericRank_of_eq_critical isMaxRank_two cprank_le_of_three_slices isMaxRank_three isMaxRank_of_le_min isMaxRank_three_three_five_bounds isMaxRank_three_three_five isMaxRank_le_two_mul_isGenericRank cprank_le_of_square_slices
+Arxiv/0911.2077/Conjecture6_3 : conjecture6_3
+Arxiv/1609.08688/sIncreasingrTuples : maximalLength_ge_of_isSquare maximalLength_le_isBigO maximalLength_pow maximalLength_pow_eventually
+Arxiv/2001.02665/RingelConjecture : ringel_conjecture_large kotzig_conjecture_large
+Arxiv/2107.00295/IndependentDomination : independentDominationEven independentDominationOdd
+Arxiv/2208.14736/ZariskiCancellation : zariski_cancellation_problem false_complex_four dim_one dim_two false_pos_card
+Arxiv/2209.04540/SpectralSetsAndWeakTiling : isSpectral_right_of_product_one_dimensional isSpectral_right_of_product_two_dimensional isSpectral_right_of_product_three_dimensional
+Arxiv/2303.01089/FurstenbergTimesPTimesQ : conjecture_1_4
+Arxiv/2402.13202/CirculantHadamard : circulant_hadamard_conjecture
+Arxiv/2504.17644/Margulis : huang_shi_theorem_1_2
+Arxiv/2507.17780/1 : tx_graffiti_conjecture_1
+Arxiv/2507.17780/2 : tx_graffiti_conjecture_2
+Arxiv/2602.05192/FirstProof4 : four four_2 four_3
+Arxiv/2602.05192/FirstProof6 : epsilon_light_subset_exists
+Arxiv/2604.08040/Conjecture5_5 : solvable_of_cyc_lt nilpotent_of_cyc_lt solvable_of_cyc_lt_two_pow_succ
+Arxiv/2605.02731/DeanCycles : three four six_le
+Arxiv/2605.12342/Conjecture1 : conjecture_1 rank_3_3 rank_4_3 rank_4_4
+Arxiv/2605.18081/FisherInformationConvexity : fisherInformationConvexity smooth
+Arxiv/2606.03696/BondyLongestCycles : one two three large_explicit
+Arxiv/2607.03582/LpRogersShephard : volume_lpSum_le volume_lpSum_eq_of_isParallelogramAtOrigin isParallelogramAtOrigin_of_volume_lpSum_eq
+Arxiv/2607.05349/MicroscopicWeighting : microscopic_weighting_iff_finite_concentration hasFiniteConcentration_of_hasMicroscopicWeighting hasMicroscopicWeighting_iff_of_isUnit
+Arxiv/2607.05739/TanArctanSum : kernel_dvd_of_eq_intCast exists_near_half_pi exceptional_ncard_le
+Arxiv/2607.08366/MinModulus : exists_isValidMod_minModulus
+Arxiv/2607.27197/MaxwellConjecture : counterexample_morse counterexample phiZero_critical_points iterated three_equal_magnitudes
+Arxiv/math.0110202/BanachMazurRotation : finite_dimensional
+Arxiv/math.0301027/FiniteGenerationOfCohomology : cohomologyRing_finiteType_of_isCocomm cohomology_finite_of_isCocomm cohomologyRing_finiteType_monoidAlgebra
+Arxiv/math.0608009/DixmierConjecture : dixmier_conjecture dimension_three dimension_ge_three jacobian_implication poisson_implication
+Arxiv/math.0608009/PoissonConjecture : poisson_conjecture dimension_two dimension_three dimension_ge_two jacobian_implication
+Books/BorweinSineSeries : borwein_sine_series
+Books/BugeaudDistributionModuloOne/NormalAndRich : isNormalInBase_iff_isEquidistributedModuloOne
+Books/BugeaudDistributionModuloOne/Problem10_32 : adamczewski_faverjon
+Books/BugeaudDistributionModuloOne/Problem10_4 : spectrum_xi_alpha_pow_countable
+Books/BugeaudDistributionModuloOne/Problem10_5 : problem_10_5 problem_10_5_moreover
+Books/BugeaudDistributionModuloOne/Problem10_53 : problem_10_53 all_bases uncountable temur
+Books/BugeaudDistributionModuloOne/Problem10_6 : pollington_de_mathan furstenberg_two_three boshernitzan exists_dense_of_growth exists_dense_of_growth_and_sparsity
+Books/BugeaudDistributionModuloOne/Problem10_61 : almost_every covering_criterion covering_criterion_range two_add_sqrt_five two_add_sqrt_three
+Books/BugeaudDistributionModuloOne/Problem10_8 : quadratic exceptional_set_dimH_zero
+Books/BugeaudDistributionModuloOne/Problem10_9 : measure_zero dimH_lt_one
+Books/UniformDistributionOfSequences/Equidistribution : isEquidistributedModuloOne_transcendental_three_halves_pow isAccumulationPoint_three_halves_pow_infinite
+GreensOpenProblems/1 : green_1
+GreensOpenProblems/100 : i ii operator_norm sofic_isHyperlinear residuallyFinite_isSofic helfgott_juschenko
+GreensOpenProblems/14 : green_14_polynomial green_14_polynomial_k_eq_3 green_14_quadratic green_14_lower_bound_green green_14_lower_bound_hunter green_14_lower_bound_brown_landman_robertson green_14_lower_bound_li_shu green_14_upper_bound_schoen green_14_upper_bound_kelley_meka W_3_3 W_3_4 W_3_5 W_3_6 W_3_7 W_3_8 W_3_9 W_3_10 W_3_11 W_3_12 W_3_13 W_3_14 W_3_15 W_3_16 W_3_17 W_3_18 W_3_19 W_3_20_lower W_3_20 W_3_21_lower W_3_22_lower W_3_23_lower W_3_24_lower W_3_25_lower W_3_26_lower W_3_27_lower W_3_28_lower W_3_29_lower W_3_29_eq W_3_30_lower W_3_30_eq W_3_31_lower W_3_32_lower W_3_33_lower W_3_34_lower W_3_35_lower W_3_36_lower W_3_37_lower W_3_38_lower W_3_39_lower
+GreensOpenProblems/15 : green_15_ap4
+GreensOpenProblems/16 : green_16_lower_bound green_16_upper_bound
+GreensOpenProblems/17 : bklm symmetric
+GreensOpenProblems/18 : bmz_corners
+GreensOpenProblems/19 : green_19
+GreensOpenProblems/2 : green_2_lower_bound_sanders green_2_upper_bound_erdos green_2_upper_bound_choi green_2_upper_bound_ruzsa
+GreensOpenProblems/21 : fox_kleitman
+GreensOpenProblems/22 : green_sawhney_bound moreira_infinite lower_nine
+GreensOpenProblems/23 : green_23
+GreensOpenProblems/24 : upper_HL lower_HL
+GreensOpenProblems/25 : lower_ess89 upper_ess89 upper_pow_23_40
+GreensOpenProblems/26 : green_26 yu25 alm91
+GreensOpenProblems/27 : lower lower_be23 lower_cy26 lower_he26_hy26 upper_be23 previous_lower previous_upper
+GreensOpenProblems/29 : subset_counterexample variant
+GreensOpenProblems/3 : green_3
+GreensOpenProblems/31 : upper_li69 upper_bfr23 upper_cho25 upper_hz26 sidon_01n_clz01
+GreensOpenProblems/32 : sh20_general sh20_sqrt szemeredi_regime dirichlet_regime finite_field
+GreensOpenProblems/35 : upper c_2_lower c_inf_lower c_inf_upper c_inf_upper_ae25 c_inf_upper_ggtw25
+GreensOpenProblems/38 : lower best_lower lower_itty_rosin_carstensen_reichman best_upper
+GreensOpenProblems/4 : large_green_4
+GreensOpenProblems/40 : sanity_f_one upper_bound upper_bound_f_two arbitrary_subsets_sanity_f_tilde_two
+GreensOpenProblems/41 : minCopies_set_nonempty kravitz_leng
+GreensOpenProblems/42 : green_42 dimension_one dimension_eight dimension_twenty_four
+GreensOpenProblems/43 : general_exponent_lt_half
+GreensOpenProblems/44 : less_than_sqrt
+GreensOpenProblems/46 : improve_upper lower upper
+GreensOpenProblems/47 : green_47
+GreensOpenProblems/49 : green_49
+GreensOpenProblems/5 : kedlaya gowers_sl_two
+GreensOpenProblems/51 : lower upper lower_ap upper_ap
+GreensOpenProblems/52 : green_52_log
+GreensOpenProblems/54 : green_54 green_54_known_case
+GreensOpenProblems/57 : z3_functional z3 green_57
+GreensOpenProblems/59 : balog
+GreensOpenProblems/65 : prime_minus_one
+GreensOpenProblems/68 : voloch
+GreensOpenProblems/70 : five_visible empty_pentagon
+GreensOpenProblems/72 : no_three_in_line_le no_k_in_line_big
+GreensOpenProblems/75 : pinchasi alon
+GreensOpenProblems/76 : subset subset_log_log
+GreensOpenProblems/82 : green_82_lower_bound green_82_upper_bound
+GreensOpenProblems/84 : green_84 bbmst golay
+GreensOpenProblems/85 : green_85_loose
+GreensOpenProblems/87 : exists_tendsto order
+GreensOpenProblems/9 : green_9_i
+GreensOpenProblems/91 : green_91 fknss all_friendly
+GreensOpenProblems/92 : chase_upper chase_lower
+GreensOpenProblems/93 : konyagin bskk_small bskk_large breuillard_varju
+GreensOpenProblems/94 : green_94_outer_measure green_94
+GreensOpenProblems/95 : green_95 zakharov three_palindromes lower_bound
+GreensOpenProblems/97 : simkin bowtell_keevash eberhard_manners_mrazovic
+HilbertProblems/17 : hilbert_17th_problem hilbert_17th_problem_poly
+HilbertProblems/5 : riemannian dimension_three hilbert_fifth_problem
+Kourovka/19_25 : kourovka_19_25
+Kourovka/1_74 : tarski_monster
+Kourovka/20_76 : kourovka_20_76
+Kourovka/21_149 : kourovka_21_149 not_inner
+Kourovka/8_8 : kourovka_8_8a
+LittProblems/1 : eisenstein
+Mathoverflow/10799 : mathoverflow_10799 kahn_kalai_conjecture_7 weak_kahn_kalai
+Mathoverflow/1973 : mathoverflow_1973
+Mathoverflow/235893 : mathoverflow_260589
+Mathoverflow/31809 : mathoverflow_31809
+Mathoverflow/34145 : rectangles_pack_square_133_div_132 rectangles_pack_square_501_div_500
+Mathoverflow/347178 : mathoverflow_347178 bounded_iff bounded_only
+Mathoverflow/486451 : exists_semiring_unique_left_maximal_not_unique_right_maximal exists_semiring_unique_left_right_maximal_ne
+Mathoverflow/507128 : exists_isFractionRing_self_ideal_ne_top_invertible
+Mathoverflow/508539 : mathoverflow_508539
+Mathoverflow/75792 : complexity_three_pow
+Millennium/NavierStokes : navier_stokes_breakdown_R3 navier_stokes_breakdown_periodic
+Millennium/Poincare : poincare_conjecture smooth_known_cases
+Millennium/RiemannHypothesis : riemannHypothesis generalized_riemann_hypothesis
+OEIS/100434 : conjecture1 conjecture2 conjecture3
+OEIS/100474 : next_semiprime
+OEIS/100478 : conjecture:
+OEIS/102371 : conjecture
+OEIS/102722 : conjecture
+OEIS/103311 : a_abs_eq_fib
+OEIS/103425 : conjecture
+OEIS/103662 : conjecture
+OEIS/103885 : conjecture
+OEIS/105565 : conjecture
+OEIS/105751 : conjecture
+OEIS/105801 : conjecture
+OEIS/108 : catalanReciprocalSum_fracPart_inj
+OEIS/108081 : count_words_in_x_is_a_shifted
+OEIS/108211 : conjecture
+OEIS/108306 : conjecture
+OEIS/109074 : conjecture
+OEIS/111291 : conjecture
+OEIS/112521 : conjecture
+OEIS/112970 : conjecture1 conjecture1_value conjecture2 conjecture3
+OEIS/113250 : conjecture
+OEIS/113252 : conjecture
+OEIS/113254 : a_odd_is_square
+OEIS/113255 : conjecture
+OEIS/114362 : conjecture2
+OEIS/114831 : conjecture3
+OEIS/1223 : conjecture
+OEIS/129365 : conjecture1 conjecture2 conjecture3 conjecture4
+OEIS/1359 : conjecture
+OEIS/141057 : conjecture1 conjecture2
+OEIS/157225 : conjecture
+OEIS/158110 : conjecture
+OEIS/159829 : conjecture1
+OEIS/175386 : a_ne_one
+OEIS/176477 : conjecture1 conjecture2
+OEIS/181076 : conjecture
+OEIS/181078 : conjecture
+OEIS/181082 : conjecture
+OEIS/181084 : conjecture
+OEIS/181546 : conjecture
+OEIS/1818 : conjecture1 conjecture2
+OEIS/183128 : conjecture
+OEIS/183129 : conjecture
+OEIS/185895 : conjecture_1 conjecture_2 conjecture_3
+OEIS/189286 : conjecture_1
+OEIS/194806 : a_div_prime_counting_bounded
+OEIS/206911 : conjecture_1 conjecture_2
+OEIS/211417 : thirty_mul_sub_one_dvd_a seven_mul_a_dvd_two_mul_add_one a_dvd_three_mul_add_one a_dvd_five_mul_add_one forty_two_mul_a_dvd_product general_divisibility supercongruence
+OEIS/211420 : conjecture_1 conjecture_2 conjecture_3 conjecture_4 conjecture_5 conjecture_6
+OEIS/217703 : conjecture_2 conjecture_3
+OEIS/218585 : conjecture_3 conjecture_4
+OEIS/220119 : conjecture_1
+OEIS/22030 : conjecture
+OEIS/224515 : exists_xor_sq_eq
+OEIS/226163 : conjecture
+OEIS/227582 : a_eq_floor_harmonic_expr
+OEIS/228143 : exists_power_series_eighth_pow_eq
+OEIS/228304 : conjecture_1 conjecture_2
+OEIS/232616 : conjecture_1
+OEIS/234360 : conjecture_2
+OEIS/237271 : conjecture_2 conjecture_1 a_odd_prime_pow conjecture_4 conjecture_5 observation_carmichael
+OEIS/243106 : digits_sum_restricted
+OEIS/2454 : conjecture
+OEIS/247824 : conjecture_2
+OEIS/248802 : a_ten_mul_add_two_eq a_fifty_eight_mul_add_twenty_six_eq
+OEIS/256012 : a_pos_of_gt
+OEIS/258667 : a_is_equivalent_asymptoticTerm
+OEIS/261680 : conjecture
+OEIS/261876 : conjecture_2
+OEIS/267581 : a_recurrence
+OEIS/271591 : maximal_run_lengths
+OEIS/278070 : a_modeq
+OEIS/282779 : periodOfPowerMod_eq
+OEIS/287616 : conjecture
+OEIS/28859 : exists_finset_sequence
+OEIS/289411 : a_symm
+OEIS/2897 : a_eq_coeff
+OEIS/300997 : a_succ_eq
+OEIS/303639 : conjecture counterexample
+OEIS/306424 : forty_three_is_max
+OEIS/306477 : conjecture
+OEIS/307865 : a_eq_zero_of_pseudoprime
+OEIS/309132 : carmichael_iff_squarefree_a
+OEIS/3161 : conjecture
+OEIS/3162 : conjecture
+OEIS/317940 : f_nonnegative
+OEIS/323557 : odd_a_implies_pronic
+OEIS/325046 : odd_a_implies_pronic
+OEIS/340737 : tendsto_exp_one
+OEIS/341254 : a_bounds
+OEIS/357513 : a357513_supercongruence
+OEIS/361033 : conjecture_1
+OEIS/3625 : conjecture
+OEIS/363102 : a_eq_one_or_prime
+OEIS/363347 : exists_a_eq_prime
+OEIS/368626 : conjecture
+OEIS/368628 : conjecture
+OEIS/368629 : conjecture
+OEIS/368630 : conjecture_mod_three conjecture_even conjecture_odd
+OEIS/368633 : conjecture_1
+OEIS/368634 : conjecture
+OEIS/368635 : conjecture
+OEIS/368692 : a_is_int
+OEIS/372761 : exists_unique_a_eq_prime
+OEIS/375439 : conjecture
+OEIS/381355 : conjecture
+OEIS/382590 : kthPrimeFactor_periodic
+OEIS/384222 : conjecture_1 conjecture_formula
+OEIS/38552 : starkHeegner_classNumberOne
+OEIS/396843 : conjecture
+OEIS/397588 : conjecture_parity three_dvd_a
+OEIS/400194 : conjecture
+OEIS/46969 : conjecture2
+OEIS/48153 : conjecture
+OEIS/49473 : conjecture
+OEIS/51293 : tendsto_aReal_asymptotic
+OEIS/51903 : conjecture2 conjecture3
+OEIS/52709 : conjecture
+OEIS/53175 : conjecture
+OEIS/60841 : conjecture2
+OEIS/60957 : counterexample conjecture
+OEIS/62567 : a_three_pow_eq
+OEIS/63880 : exists_primitive_of_a
+OEIS/64169 : conjecture
+OEIS/6697 : conjecture
+OEIS/67857 : conjecture
+OEIS/69004 : conjecture2 upper_bound_false
+OEIS/70823 : conjecture
+OEIS/71532 : conjecture1
+OEIS/76141 : conjecture
+OEIS/78590 : conjecture
+OEIS/80170 : gcdCondition_iff_primePowerCondition
+OEIS/84046 : conjecture
+OEIS/8578 : conjecture
+OEIS/91669 : prime_and_primitive_root_of_dvd
+OEIS/93456 : conjecture
+OEIS/98275 : conjecture_1
+OpenQuantumProblems/13 : mutuallyUnbiasedBases_dim6_bounds upper_five
+OpenQuantumProblems/35 : ame_5_2_exists ame_6_2_exists ame_4_2_not_exists ame_7_2_not_exists ame_7_exists_iff ame_4_3_exists ame_4_6_exists ame_9_6_open ame_9_10_open ame_11_4_open ame_11_5_open ame_11_10_open ame_12_5_open
+OptimizationConstants/14 : c14_ge_4 c14_ge_5 c14_lower_bound c14_le_7910 c14_le_748 c14_le_432 c14_upper_bound
+OptimizationConstants/1a : c1a_lower_bound c1a_upper_bound
+OptimizationConstants/6a : c6a_upper_bound c6a_lower_bound_first c6a_lower_bound_intermediate c6a_lower_bound
+OptimizationConstants/7a : irrationalityExponent_of_algebraic c7a_le_42 c7a_lt_14_797075 c7a_upper_bound c7a_eq_two
+OptimizationConstants/7b : irrational_gamma_one_div_four c7b_upper_bound
+Other/BeaverMathOlympiad : beaver_math_olympiad_problem_3 beaver_math_olympiad_problem_4
+Other/EquationalTheories_677_255 : Equation677_not_implies_Equation255
+Other/GerstenhaberThreeMatrices : finrank_adjoin_pair_le
+Other/HyperbolicGroupsResiduallyFinite : hyperbolic_residuallyFinite hyperbolic_exists_finiteIndex_ne_top hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top
+Other/SchurTruncatedExponential : schur_truncatedExp_galoisGroup_equiv
+Other/SuffixPrefixAvoidance : suffix_prefix_avoidance_bound suffix_prefix_avoidance_weaker_bound
+Other/SymbolLengthMilnorKTheory : degree_two degree_two_ge zero_mem_of_lt
+Other/VCDimConvex : hasAddVCDimAtMost_three_of_convex_r2 exists_infinite_convex_r3_shatters exists_convex_rn_add_two_vc_n_forall_not_hasAddVCNDimAtMost hasAddVCNDimAtMost_two_one_of_convex_r3 exists_hasAddVCNDimAtMost_n_of_convex_rn_add_one
+Paper/AuslanderReiten : auslander_reiten normal
+Paper/BollobasEldridgeCatlinConjecture : sauer_spencer maxDegree_le_two maxDegree_three_large_n
+Paper/BranchingVAS : reachability_decidable
+Paper/BurningNumberConjecture : path norin_turcotte
+Paper/CasasAlvero : prime_power double_prime_power positive_char_counterexample
+Paper/Chvatal : exists_maximal_star
+Paper/ClaudesCycles : cube_hamiltonian_arc_decomposition cube_hamiltonian_arc_decomposition_impossible_m2 cube_hamiltonian_arc_decomposition_even
+Paper/ConjugacyClassSizes : conjClassSizes_iff_sym_three_solvable
+Paper/CourtadeKumar : courtade_kumar courtade_kumar_random_variable
+Paper/DeGiorgi : DeGiorgi_ge_nine DeGiorgi_two DeGiorgi_three
+Paper/DegreeSequencesTriangleFree : theorem1 theorem2 F_three F_four_le F_four_le_fifteen
+Paper/DisjointNPPairs : exists_of_NP_eq_coNP
+Paper/EisenbudGreenHarris : macaulay clements_lindstrom caviglia_deStefani
+Paper/EuclideanRamseyCircle : at_most_five_circle_points_ramsey
+Paper/FiniteLocallyFreeGroupSchemeExponent : killed_by_rank field reduced_base commutative
+Paper/Gourevitch : gourevitch_series_identity
+Paper/HallRatioConjecture : hall_ratio_conjecture hallRatio_le_fractionalChromaticNumber unbounded
+Paper/KaplanskyUInvariant : kaplansky_conjecture not_three not_five not_seven two_pow even nine two_pow_add_one karpenko
+Paper/LatinSquare : oddOrderLeq9LatinSquareTransversal numTransversalsZn growthRateZn maxTransversalsBound
+Paper/ManickamMiklosSinghiConjecture : pokrovskiy quadratic
+Paper/MonochromaticQuantumGraph : eqSystem4_no_solution_nnreal_ge4 eqSystem_no_solution_nnreal_even_ge6_ge3 eqSystem_no_solution_even_ge4_d_eq_n_explicit eqSystem4_no_solution_d4 eqSystem4_no_solution_ge4 eqSystem6_no_solution_d3 eqSystem6_no_solution_d4 eqSystem6_no_solution_d5 eqSystem6_no_solution_d6 eqSystem8_no_solution_d10 eqSystem10_no_solution_d8 eqSystem10_no_solution_d9 eqSystem10_no_solution_d10 eqSystem4_no_solution_ge4_real eqSystem6_no_solution_d5_real eqSystem4_no_solution_ge4_int eqSystem6_no_solution_d3_int eqSystem6_no_solution_d5_int eqSystem6_no_solution_ge3_int eqSystem8_no_solution_d3_int eqSystem10_no_solution_d3_int eqSystem_no_solution_ge6_ge3_int eqSystem4_no_solution_ge4_trinary_int eqSystem6_no_solution_d3_trinary_int eqSystem6_no_solution_d5_trinary_int eqSystem6_no_solution_ge3_trinary_int eqSystem8_no_solution_d3_trinary_int eqSystem10_no_solution_d3_trinary_int eqSystem_no_solution_ge6_ge3_trinary_int
+Paper/NLSCritical : NLS_apriori
+Paper/OneTwoThreeConjecture : one_two_three_conjecture one_to_five one_to_thirty
+Paper/PartitionParity : kolberg even odd even odd even even_explicit odd_explicit odd quadratic odd_bound liminf odd
+Paper/PfisterPythagorasNumber : upper_bound cassels lower_bound
+Paper/PudlakFiniteDomainConjectures : exists_of_NP_eq_coNP
+Paper/RiemannHypothesisEquivalents : robin_criterion robin_criterion_rhs lagarias_criterion lagarias_criterion_rhs li_criterion li_criterion_rhs beurling_nyman_criterion beurling_nyman_criterion_rhs weil_positivity_criterion weil_positivity_criterion_rhs
+Paper/RiemannZetaMoments : moment_isEquiv₁ moment_isEquiv₂
+Paper/RiemannZetaZeros : simple_prop_two_thirds distinct_prop_five_sixths simple_prop_montgomeryTaylor distinct_prop_montgomeryTaylor simple_prop_two_thirds distinct_prop_five_sixths simple_prop_montgomeryTaylor distinct_prop_montgomeryTaylor
+Paper/Rupert : is_every_convex_polyhedron_rupert
+Paper/ShelahSpencerZeroOneLaw : zeroOne_irrational zeroOne_rational
+Paper/SizeOrderConnectedDomination : mukwembi_theorem_2_1
+Paper/StrongSensitivityConjecture : strong_sensitivity_conjecture
+Paper/TuDengConjecture : tu_deng_conjecture
+Paper/VoronovskajaTypeFormula : bernstein_operators bezier_bernstein_operators
+Paper/WeakTiling : problem_4_1 problem_4_3
+Paper/WeaklyFirstCountable : existsWeaklyFirstCountableCompactNotFirstCountable
+Paper/ZagierMZV : zagier_upper_bound
+Wikipedia/AgohGiuga : equivalence isWeakGiuga_iff_prime_dvd isWeakGiuga_iff_sum_primeFactors isStrongGiuga_iff isStrongGiuga_implies_isCarmichael le_primeFactors_card_of_isStrongGiuga _1000_le_digits_length_of_isStrongGiuga _1700_le_digits_length_of_isStrongGiuga _13000_le_digits_length_of_isStrongGiuga isStrongGiuga_growth
+Wikipedia/AlonSaksSeymourConjecture : alon_saks_seymour_conjecture graham_pollak huang_sudakov
+Wikipedia/AlspachConjecture : alspach_conjecture even long_cycles
+Wikipedia/Andrica : ferreira_large_n
+Wikipedia/ArtinPrimitiveRootsConjecture : i ii part_ii_power_squarefreePart_not_modeq_one part_ii_power_squarefreePart_modeq_one
+Wikipedia/BeckFialaConjecture : beck_fiala_theorem
+Wikipedia/BergeFulkersonConjecture : petersen
+Wikipedia/Bloch : blochConstant_lower_bound blochConstant_upper_bound univalentBlochConstant_lower_bound landauConstant_lower_bound landauConstant_upper_bound
+Wikipedia/BorsukConjecture : borsuk_conjecture nine_parts eight_parts two three not_forall not_sixty_five not_sixty_four not_sixty_three not_nine not_of_nine_le
+Wikipedia/BoundedBurnsideProblem : bounded_burnside_problem
+Wikipedia/Brennanconjecture : brennan_universalSpectrum
+Wikipedia/BrocardConjecture : ferreira_large_n
+Wikipedia/BusyBeaver : BB_5
+Wikipedia/ButsonHadamardMatrix : butson_prime_divisibility not_forall_odd_prime_mul_exists
+Wikipedia/CarmichaelTotient : carchimaelTotient_bound
+Wikipedia/Catalan : catalans_conjecture
+Wikipedia/CernyConjecture : shitov_upper_bound
+Wikipedia/ChebyshevBias : littlewood_mod_four_sign_changes knapowski_turan_natural_density_false
+Wikipedia/ChowlaLiouvilleConjecture : averaged_two_point averaged_two_point_uniform logarithmic_two_point
+Wikipedia/ClassNumberProblem : imaginary
+Wikipedia/ColossallyAbundantNumber : infinite_colossallyAbundant alaoglu_erdos_prime_or_semiprime_ratio encard_colossallyAbundant_maximizers_le_four
+Wikipedia/CongruentNumber : Tunnell_odd Tunnell_even
+Wikipedia/CramerConjecture : conditional_rh westzynthius baker_harman_pintz
+Wikipedia/DedekindNumber : M_eq_kisielewiczFormula
+Wikipedia/DensityHypothesis : guth_maynard_zero_density
+Wikipedia/DescartesNumber : descartes_cubeFree_not_dvd_three_primeFactors_gt_million descartes_non_example_factor_gt_ten_pow_twelve descartes_cubeFree_lt_seven_primeFactors_unique
+Wikipedia/DiophantineTuple : noIntegralDiophantineFiveTuple hasUniqueExtension_of_1_3_8
+Wikipedia/DirichletDivisorProblem : divisor_error_hardy
+Wikipedia/ElliottHalberstamConjecture : bombieri_vinogradov friedlander_granville
+Wikipedia/EllipticCurveRank : mordell_weil avg_rank_lt_0885 _08375_le_density_rank_zero_one _02062_le_density_rank_zero two_le exists_rank_ge_thirtyone thirtyone_le_rank_claudeAlpogeHowell31 thirty_le_rank_ranksunbounded30 twentynine_le_rank_elkiesKlagsbrun29 twentyeight_le_rank_elkies28
+Wikipedia/EllipticDivisibilitySequence : silverman_eds_primitive_prime_divisors
+Wikipedia/ErdosUlamProblem : anning_erdos solymosi_de_zeeuw
+Wikipedia/EswarathasanLevineConjecture : eswarathasan_levine_three_elements_subset
+Wikipedia/EulerBrick : cuboidOne cuboid_perfect_euler_brick
+Wikipedia/Falconer : falconer_conjecture_two falconer_conjecture
+Wikipedia/FermatCatalanConjecture : darmon_granville
+Wikipedia/Firoozbakht : firoozbakht_conjecture_consequence
+Wikipedia/Fuglede : dim_3_or_higher
+Wikipedia/GaussCircleProblem : error_le error_not_isLittleO exact_form_floor
+Wikipedia/GoldbachConjecture : ternaryGoldbach
+Wikipedia/GromovPolynomialGrowth : GromovPolynomialGrowthTheorem
+Wikipedia/GyarfasSumnerConjecture : path radius_two
+Wikipedia/Hadamard : first_cases
+Wikipedia/HajosConjecture : hajos_conjecture le_four catlin
+Wikipedia/Hall : danilov
+Wikipedia/HardyLittlewood : not_first_and_secondHardyLittlewoodConjecture
+Wikipedia/HasseWeil : exists_hasAnalyticContinuation_rat
+Wikipedia/HedetniemiConjecture : hedetniemi_conjecture el_zahar_sauer shitov
+Wikipedia/HyperperfectNumber : two_hyperperfect_characterization
+Wikipedia/IdonealCompleteness : idoneal_numbers_completeness
+Wikipedia/InscribedSquare : exists_inscribed_rectangle exists_inscribed_rectangle_of_smooth exists_inscribed_square_of_C2
+Wikipedia/InvariantSubspaceProblem : Invariant_subspace_problem_normal_operator Invariant_subspace_problem_l1
+Wikipedia/InverseGalois : cyclic abelian symmetric_group complex_rational_functions complex_function_field
+Wikipedia/Irrational : irrational_catalanConstant
+Wikipedia/Jacobson : jacobson_conjecture_of_right_noetherian
+Wikipedia/Kakeya : kakeya_2d kakeya_3d kakeya_finite
+Wikipedia/Kaplansky : zero_divisor_conjecture i ii direct_finiteness_conjecture char_two char_zero counter_zero_divisor_conjecture
+Wikipedia/KeithNumber : klazar_luca_keith_counting_bound
+Wikipedia/Koethe : amitsur_conjecture
+Wikipedia/KomlosConjecture : komlos_conjecture banaszczyk
+Wikipedia/LegendreConjecture : bounded_gap_legendre ferreira_large_n
+Wikipedia/LehmerMahlerMeasureProblem : not_reciprocal odd
+Wikipedia/LeinsterGroup : abelian_is_leinster_iff_cyclic_perfect exists_nonabelian_leinster_group dihedral_is_leinster_iff_odd_perfect
+Wikipedia/LinearArboricityConjecture : cubic alon
+Wikipedia/LocalUniformization : local_uniformization_of_charZero local_uniformization_of_trdeg_le_three local_uniformization_after_finite_extension
+Wikipedia/LonelyRunnerConjecture : tao_2017
+Wikipedia/LovaszConjecture : babai dense
+Wikipedia/LovaszPlummerConjecture : lovasz_plummer_conjecture explicit thomassen
+Wikipedia/Mahler32 : flatto_lagarias_pollington
+Wikipedia/MeanValueProblem : mean_value_problem_leq_4 mean_value_problem_of_real_roots mean_value_problem_of_roots_same_norm
+Wikipedia/Mersenne : rotkiewicz_infinite_non_wieferich_of_squarefree_mersenne
+Wikipedia/MeynielConjecture : scott_sudakov tree
+Wikipedia/Mills : exists' exists_least irrational lower_bound_of_RH mem_Ioo
+Wikipedia/MinimalPrime : base_ten_minimal_primes_card base_ten_minimal_primes_eq
+Wikipedia/ModularityConjecture : modularity_conjecture
+Wikipedia/MoserWorm : mosers_worm_problem_upper_bound convex_mosers_worm_problem_bound_attained convex_mosers_worm_problem_upper_bound convex_mosers_worm_problem_lower_bound
+Wikipedia/MovingSofa : isMovingSofa_gerversSofa sofaConstant_eq sofaConstant_eq_volume_gerversSofa volume_eq_sofaConstant_iff_congruent_gerversSofa romiksSofa_area_le_ambidextrousSofaConstant
+Wikipedia/MultivariableMahlerMeasure : lawton_multivariable_mahler_measure_limit smyth_three_variable_linear_mahler_measure
+Wikipedia/NoetherProblem : noether_problem two three four forty_seven
+Wikipedia/OhbaConjecture : ohba_conjecture erdos_rubin_taylor
+Wikipedia/Oppermann : ferreira_large_x
+Wikipedia/PerfectNumbers : lower_bound euler_form
+Wikipedia/PetersenColoringConjecture : normal_five_edge_coloring
+Wikipedia/PierceBirkhoff : pierce_birkhoff_conjecture_dim_one pierce_birkhoff_conjecture_dim_two
+Wikipedia/PompeiuProblem : pompeiu_conjecture ball_not_hasPompeiuProperty not_hasPompeiuProperty_imp_ball
+Wikipedia/PowerfulNumbersDensity : asymptotic_erdos_szekeres asymptotic_bateman_grosswald error_term_improvement
+Wikipedia/RamanujanTau : ramanujan_petersson
+Wikipedia/RamseyNumbers : ramsey_number_five_five_lower_bound ramsey_number_five_five_upper_bound ramsey_number_three_three ramsey_number_three_four ramsey_number_three_five ramsey_number_three_six ramsey_number_three_seven ramsey_number_three_eight ramsey_number_three_nine ramsey_number_four_four ramsey_number_four_five ramsey_number_six_six_lower_bound ramsey_number_six_six_upper_bound
+Wikipedia/ReconstructionConjecture : tree disconnected lovasz mueller
+Wikipedia/RefactorableNumber : refactorable_hasDensity_zero no_three_consecutive_refactorable
+Wikipedia/RegularPrimes : infinitude_of_irregularprimes
+Wikipedia/ResolutionOfSingularities : resolution_of_singularities_of_charZero resolution_of_singularities_of_topologicalKrullDim_le_three
+Wikipedia/RiemannZetaValues : irrational_five irrational_three infinite_irrational_at_odd exists_irrational_of_five_seven_nine_eleven
+Wikipedia/RowlandSequence : rowland_diff_eq_one_or_prime
+Wikipedia/SatoTateConjecture : satoTate_conjecture
+Wikipedia/Sendov : sendov_conjecture le_eight eventually_true
+Wikipedia/SerreMultiplicityConjectures : supportDim_add_supportDim_le_ringKrullDim intersectionMultiplicity_nonneg intersectionMultiplicity_eq_zero_of_lt intersectionMultiplicity_pos_of_equalCharacteristic intersectionMultiplicity_pos_of_unramified
+Wikipedia/SidorenkoConjecture : sidorenko_conjecture sidorenko_conjecture_graphon sidorenko_tree_graphon sidorenko_even_cycle_graphon sidorenko_completeBipartiteGraph_graphon tournament_anti_sidorenko_single_even_degree_tree tournament_anti_sidorenko_spider234 sidorenko_tree complete_bipartite even_cycle path_blakley_roy
+Wikipedia/SierpinskiEgyptianFractionConjecture : sierpinski_counterexamples_hasDensity_zero
+Wikipedia/SixStandardDeviations : six_standard_deviations random_bound universal_bound
+Wikipedia/SkewesNumber : littlewood_pi_minus_li_infinite_sign_changes skewes_crossover_known_bounds
+Wikipedia/SmallCohenMacaulayModules : ringKrullDim_le_two exists_isBalancedBigCohenMacaulay
+Wikipedia/SmithNumber : mcdaniel_infinitely_many_smith_numbers
+Wikipedia/SnakeInTheBox : snake_small_dimensions coil_small_dimensions snake_dim_nine_lower_bound snake_upper_bound coil_upper_bound
+Wikipedia/SquarePacking : least_three_square_packing_in_circle
+Wikipedia/SteinerSystem : steiner_system_5_8_24 infinitely_many_steiner_t4 infinitely_many_steiner_t5
+Wikipedia/SumnerUniversalTournamentConjecture : large_n el_sahili sharp
+Wikipedia/SurjunctiveGroup : gottschalk_surjunctivity_conjecture counter_gottschalk_surjunctivity
+Wikipedia/TarskiExponentialFunctionProblem : isDecidable_completeTheory_real_orderedField isDecidable_completeTheory_realExp_of_realSchanuelConjecture
+Wikipedia/TotalColoringConjecture : maxDegree_le_five complete_graph molloy_reed
+Wikipedia/Transcendental : transcendental_eulerMascheroniConstant_or_gompertzConstant transcendental_gamma_one_div_two transcendental_gamma_one_div_three transcendental_gamma_one_div_four transcendental_gamma_one_div_six
+Wikipedia/TuzaConjecture : haxell
+Wikipedia/UnionClosed : yu univ_card family_card
+Wikipedia/UntouchableNumber : chen_zhao_untouchable_lower_density
+Wikipedia/VizingConjecture : clark_suen suen_tarr
+Wikipedia/WeighingMatrix : asymptotic
+Wikipedia/WilfNumericalSemigroupConjecture : wilf_conjecture_embedding_dim_le_three
+WrittenOnTheWallII/160 : conjecture160
+WrittenOnTheWallII/GraphConjecture1 : conjecture1
+WrittenOnTheWallII/GraphConjecture100 : conjecture100
+WrittenOnTheWallII/GraphConjecture101 : conjecture101
+WrittenOnTheWallII/GraphConjecture109 : conjecture109
+WrittenOnTheWallII/GraphConjecture13 : conjecture13
+WrittenOnTheWallII/GraphConjecture142 : conjecture142
+WrittenOnTheWallII/GraphConjecture144 : conjecture144
+WrittenOnTheWallII/GraphConjecture145 : conjecture145
+WrittenOnTheWallII/GraphConjecture146 : conjecture146
+WrittenOnTheWallII/GraphConjecture16 : conjecture16
+WrittenOnTheWallII/GraphConjecture17 : conjecture17
+WrittenOnTheWallII/GraphConjecture172 : conjecture172
+WrittenOnTheWallII/GraphConjecture176 : conjecture176
+WrittenOnTheWallII/GraphConjecture18 : conjecture18
+WrittenOnTheWallII/GraphConjecture181 : conjecture181
+WrittenOnTheWallII/GraphConjecture19 : conjecture19
+WrittenOnTheWallII/GraphConjecture194 : conjecture194
+WrittenOnTheWallII/GraphConjecture198a : conjecture198a
+WrittenOnTheWallII/GraphConjecture2 : conjecture2
+WrittenOnTheWallII/GraphConjecture20 : conjecture20
+WrittenOnTheWallII/GraphConjecture200 : conjecture200
+WrittenOnTheWallII/GraphConjecture217 : conjecture217
+WrittenOnTheWallII/GraphConjecture23 : conjecture23
+WrittenOnTheWallII/GraphConjecture24 : conjecture24
+WrittenOnTheWallII/GraphConjecture25 : conjecture25
+WrittenOnTheWallII/GraphConjecture291 : conjecture291
+WrittenOnTheWallII/GraphConjecture3 : conjecture3
+WrittenOnTheWallII/GraphConjecture309 : conjecture309
+WrittenOnTheWallII/GraphConjecture31 : conjecture31
+WrittenOnTheWallII/GraphConjecture314 : conjecture314
+WrittenOnTheWallII/GraphConjecture315 : conjecture315
+WrittenOnTheWallII/GraphConjecture316 : conjecture316
+WrittenOnTheWallII/GraphConjecture32 : conjecture32
+WrittenOnTheWallII/GraphConjecture327 : conjecture327
+WrittenOnTheWallII/GraphConjecture33 : conjecture33
+WrittenOnTheWallII/GraphConjecture34 : conjecture34
+WrittenOnTheWallII/GraphConjecture4 : conjecture4
+WrittenOnTheWallII/GraphConjecture430a : conjecture430a
+WrittenOnTheWallII/GraphConjecture438b : conjecture438b
+WrittenOnTheWallII/GraphConjecture5 : conjecture5
+WrittenOnTheWallII/GraphConjecture58 : conjecture58
+WrittenOnTheWallII/GraphConjecture59 : conjecture59
+WrittenOnTheWallII/GraphConjecture6 : conjecture6
+WrittenOnTheWallII/GraphConjecture63 : conjecture63
+WrittenOnTheWallII/GraphConjecture64 : conjecture64
+WrittenOnTheWallII/GraphConjecture7 : conjecture7
+WrittenOnTheWallII/GraphConjecture85 : conjecture85
+WrittenOnTheWallII/GraphConjecture91 : conjecture91
