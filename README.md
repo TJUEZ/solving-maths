@@ -6,15 +6,23 @@
 
 ## 已完成
 
-| 问题 | 文件 | 性质 |
-|---|---|---|
-| Erdős #834 (i):横截意义下的 3-临界 3-一致超图,最小度不可能 ≥7 | [Erdos834i.lean](erdos834/Erdos834i.lean) | 独立复证,**非首个** |
-| Erdős #834 (ii):染色意义下,这样的超图存在 | [Erdos834ii.lean](erdos834/Erdos834ii.lean) | 独立复证,**非首个** |
+"先例"指动手后或复查时找到的、别人更早公开的 Lean 证明。"未发现"只表示查过上游 PR/issue、Palomar、plby 和 GitHub 代码搜索,不保证绝对首个。
+数学结论本身都来自已有文献,这里做的是形式化。
 
-| OEIS A001146 Hasler 猜想(**未解决**):部分结果 | [A1146Partial.lean](oeis1146/A1146Partial.lean) | 未解决;证明了解必为偶数、4∣k 或 5∣k,把猜想等价化为"解都是 2 的幂",并计算验证到 10¹⁰。详见 [notes](oeis1146/notes.md) |
+| 问题 | 文件 | 先例 |
+|---|---|---|
+| Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **未发现** |
+| Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **未发现**(lean-genius 把它当公理用,没有证明) |
+| 自回避行走:整格上连接常数的极限存在 | [SAWLimit](lean436/SAWLimit.lean) | 此语句未发现;同一数学内容有另一种写法的证明(PR #7077) |
+| Sands–Sauer–Woodrow:两色情形 | [SSW2](lean436/SSW2.lean) | 可由已登记的 Shen 定理(PR #11361)直接推出 |
+| WOWII 图论猜想 28、128、326 | [28](lean436/WOWII28.lean) [128](lean436/WOWII128.lean) [326](lean436/WOWII326.lean) | **非首个**,GurdjieffTrader/lean-aportes 更早 |
+| Erdős #834 (i)、(ii) | [i](erdos834/Erdos834i.lean) [ii](erdos834/Erdos834ii.lean) | **非首个** |
+
+未解决题的尝试:OEIS A001146 Hasler 猜想,[部分结果](oeis1146/A1146Partial.lean)(解必为偶数、4∣k 或 5∣k,把猜想等价化为"解都是 2 的幂",
+并计算验证到 10¹⁰),见 [notes](oeis1146/notes.md)。猜想本身仍未解决。
 
 #834 的数学结果属于 R. Li(arXiv:2512.24850)。更早的 Lean 证明见 plby/lean-proofs(两部分)和
-formal-conjectures PR #8130(第 ii 部分)。两个文件都由 AI(Claude)编写、Lean 内核检查,
+formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)编写、Lean 内核检查,
 不含 `sorry`,只依赖 `propext`、`Classical.choice`、`Quot.sound`。
 (i) 中自带一个 Bollobás 集合对不等式的归纳证明,可单独复用。
 
@@ -22,21 +30,27 @@ formal-conjectures PR #8130(第 ii 部分)。两个文件都由 AI(Claude)编写
 
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
+- `lean436/`:证明的正式版本(Lean 4.36)
+- `mined/`:从上游题库挖题的筛选报告和原始数据
+- `bounty/`:悬赏规则核实报告
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
 
 ## 编译
 
-Lean 4.33.1,formal-conjectures@9097e2f。在服务器 186 上:
+当前环境:Lean 4.36.0,formal-conjectures@5f2098d5。在服务器 186 上(`check.sh` 即 [lean436/check.sh](lean436/check.sh)):
 
 ```
-cd /data/workspace/wzx/math/pkgs/formal_conjectures && . ../../env.sh
-lake env lean ../../work/Erdos834i.lean    # 约 10 秒
-lake env lean ../../work/Erdos834ii.lean   # 约 3 分钟
+scp X.lean 186:/data/workspace/wzx/math436/work/
+ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多数约 10 秒,Erdos834ii 约 3 分钟
 ```
+
+`lean436/` 是正式版本:直接 import 上游原题,用 `example : type_of% …` 让 Lean 核对语句一致。
+`mined/` 里的同名文件是最初在 Lean 4.33.1 下写的版本,由 `lean436/port.py` 转换而来。
 
 ## 规则
 
-- 动手前先查重:candidates.md、plby/lean-proofs、formal-conjectures 的 issue/PR、网络搜索。
+- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名和定理名)。
 - 只有编译通过、无 `sorry`、公理检查干净,才算完成。
-- 对外提交、付费、公开推送,都先征得仓库主人同意。
+- 可以推送到本仓库。但有些悬赏(如 BrainChain)规定先公开就作废,这类证明先问仓库主人再推送。
+- 向别人的仓库提 PR/issue、向悬赏平台提交、付费、注册账号,都先征得仓库主人同意。

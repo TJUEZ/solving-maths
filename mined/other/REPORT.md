@@ -1,5 +1,8 @@
 # Mining solved-but-`sorry` statements in formal-conjectures (everything except `ErdosProblems/`)
 
+> **Correction (2026-12-24):** WOWII 28 and 128 are called free below. That is wrong: GurdjieffTrader/lean-aportes
+> had public proofs from 2026-12-18. See REPORT2.md.
+
 Date: 2026-12-24. Nothing here has been committed, pushed or posted.
 
 ## Result
