@@ -4,6 +4,12 @@ Date: 2026-12-24. Scope: only `FormalConjectures/ErdosProblems/`. Nothing was co
 
 ## Result
 
+> **Correction (2026-12-25).** The proof below is not the first. KitaKen1/erdos1039-lean (2026-05-15)
+> already proves the same bound for z^n - 1 (`Rn_upper_bound_pi_div_two_mul`; axiom-clean when recompiled
+> on Lean 4.36). It also claims the main question (rho >= log 2 / n); lefttosolve2/open-math-agents#9133
+> (2026-11-27) adapts that part. erdosproblems.com lists the main result as a claimed proof. The
+> prior-work check below missed this because it did not read the problem's forum thread.
+
 **One new proof:** `Erdos1039.erdos_1039.variants.roots_of_unity` (Erdős–Herzog–Piranian 1958). If
 `f(z) = z^n - 1`, then the largest open disc inside `{|f| < 1}` has radius at most `π/(2n)`.
 
