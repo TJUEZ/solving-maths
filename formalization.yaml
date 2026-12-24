@@ -7,8 +7,8 @@ project:
     most pi/(2n). This is the upper bound of Erdős, Herzog and Piranian recorded with Erdős Problem 1039,
     which asks whether every monic polynomial of degree n with all roots in the closed unit disc has a
     disc of radius at least c/n in the set where its modulus is less than 1. The bound shows that the
-    order 1/n would be best possible. The problem itself is open and is not addressed. The audience is
-    researchers in complex analysis who study polynomial lemniscates.
+    order 1/n would be best possible. The question itself is not addressed. This is not the first Lean proof
+    of the bound: KitaKen1/erdos1039-lean proved it in May 2026. The audience is researchers in complex analysis who study polynomial lemniscates.
   authors:
     - "TJUEZ"
   license: "Apache-2.0"
@@ -39,6 +39,17 @@ sources:
     relationship: "background"
 
 related_formalizations:
+  - id: "https://github.com/KitaKen1/erdos1039-lean/blob/9ae46727eef654665a51e8341961feb0127a2a44/Erdos1039.lean"
+    relationship: "independent"
+    note: >-
+      Earlier Lean proof (May 2026) of the same bound for z^n - 1, `Rn_upper_bound_pi_div_two_mul`, stated
+      with a different definition of the radius. It also proves the lower bound log 2 / n for the question
+      itself. Found after the proof here was written; nothing was taken from it. Recompiled on Lean 4.36
+      without porting: the z^n - 1 bound checks with standard axioms, while parts of the lower bound fail
+      there, so the lower bound was not verified for this package.
+  - id: "https://github.com/lefttosolve2/open-math-agents/blob/1b3f5e503c4e11184a5a13ad896c02e368dafa93/proofs/erdos-1039.lean"
+    relationship: "independent"
+    note: "Adapts the lower-bound part of KitaKen1/erdos1039-lean. Does not state the bound proved here."
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/5f2098d5aa4410777edbbc2d49b5b8671eec7835/FormalConjectures/ErdosProblems/1039.lean"
     relationship: "builds-on"
     note: >-

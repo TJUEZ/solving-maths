@@ -25,7 +25,9 @@ public import Mathlib
 
 For $f(z) = \prod_{i=1}^n (z - z_i)$ let $\rho(f)$ be the radius of the largest disc contained in
 $\{z : \lvert f(z)\rvert < 1\}$. Erdős, Herzog and Piranian asked whether $\rho(f) \gg 1/n$ whenever all
-$\lvert z_i\rvert \le 1$. That question is open and is **not** addressed here. The result here is the upper bound
+$\lvert z_i\rvert \le 1$. That question is **not** addressed here; a proof was
+claimed in 2026 and is formalized in https://github.com/KitaKen1/erdos1039-lean, which also contains an
+earlier Lean proof of the bound below. The result here is the upper bound
 $\rho(z^n - 1) \le \pi/(2n)$, which shows that $1/n$ would be the best possible order.
 
 The definition `ρ` and the statement `erdos_1039.variants.roots_of_unity` are copied from
