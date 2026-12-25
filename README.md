@@ -24,6 +24,9 @@
 未解决题的尝试:OEIS A001146 Hasler 猜想,[部分结果](oeis1146/A1146Partial.lean)(解必为偶数、4∣k 或 5∣k,把猜想等价化为"解都是 2 的幂",
 并计算验证到 10¹⁰),见 [notes](oeis1146/notes.md)。猜想本身仍未解决。
 
+Kimberling 悬赏第 13 题 (3)、(4),[结果](bounty/k13/README.md):前 238 亿 项无反例;换成别的起点,两条都会在很靠后的位置被违反,
+所以不存在对所有起点都成立的证明。两条本身仍未解决。
+
 #834 的数学结果属于 R. Li(arXiv:2512.24850)。更早的 Lean 证明见 plby/lean-proofs(两部分)和
 formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)编写、Lean 内核检查,
 不含 `sorry`,只依赖 `propext`、`Classical.choice`、`Quot.sound`。

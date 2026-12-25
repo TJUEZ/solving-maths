@@ -3399,7 +3399,7 @@
 "tags": "combinatorics, set theory"
 },
 "603": {
-"state": "solved",
+"state": "solved (Lean)",
 "tags": "combinatorics, set theory"
 },
 "604": {
@@ -4371,7 +4371,7 @@
 "tags": "number theory"
 },
 "822": {
-"state": "proved",
+"state": "proved (Lean)",
 "tags": "number theory"
 },
 "823": {
@@ -4731,7 +4731,7 @@
 "tags": "graph theory"
 },
 "903": {
-"state": "proved",
+"state": "proved (Lean)",
 "tags": "combinatorics"
 },
 "904": {
@@ -4979,7 +4979,7 @@
 "tags": "geometry, distances"
 },
 "96": {
-"state": "disproved",
+"state": "disproved (Lean)",
 "tags": "geometry, distances, convex"
 },
 "960": {
@@ -5023,7 +5023,7 @@
 "tags": "number theory"
 },
 "97": {
-"state": "disproved",
+"state": "disproved (Lean)",
 "tags": "geometry, distances, convex"
 },
 "970": {
