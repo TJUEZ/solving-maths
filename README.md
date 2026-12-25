@@ -18,6 +18,10 @@ This package proves the whole statement in Lean. It takes from that work the out
 no code from it. New here are the use of all parts up to 15 and shorter growth bounds, which lower the
 threshold from 100000 to 180, and kernel computations for 21 ≤ n < 180.
 
+Computation also supports the case n ≥ 180. The coefficients to which Abel summation is applied have negative
+partial sums at first. Fifty explicit growth inequalities (the list `cs`) transform them, and the Lean kernel
+verifies that the resulting partial sums are nonnegative. The solution file explains this step in detail.
+
 ## Files
 
 - `PartitionsE3Challenge.lean`: definitions and statement, with `sorry`.

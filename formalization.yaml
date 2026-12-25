@@ -7,8 +7,9 @@ project:
     partition of n, take the multiset of products of three parts at distinct positions. Among the different
     multisets that arise from partitions of n, at least as many have only odd elements as have pairwise
     distinct elements. An earlier Lean theorem by n1ghtr1der365 covers n >= 100000 and leaves the smaller n
-    to a Python program. This proof lowers the analytic threshold to 180 and checks the remaining cases
-    in the Lean kernel, so the full conjecture is formally proved. The audience is researchers in the theory
+    to a Python program. This proof lowers the threshold to 180 and checks the remaining cases in the
+    Lean kernel, so the full conjecture is formally proved. For n >= 180 it uses growth inequalities and Abel
+    summation, with a kernel-checked certificate that the transformed coefficients have nonnegative partial sums. The audience is researchers in the theory
     of integer partitions.
   authors:
     - "TJUEZ"

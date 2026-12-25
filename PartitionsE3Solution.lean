@@ -30,13 +30,35 @@ public import Mathlib
 * **Upper bound** (`D_upper`). Partitions of length at most 3 give at most `1 + T3 n` multisets. In a longer
   one the parts are distinct, and from length 5 on no four parts satisfy `a * d = b * c`, because a fifth part
   would give two equal products. These are the sets counted by `QS n`.
-* **`n ≥ 180`** (`big_case`). Only the condition on the parts up to 15 is used (`QS_good`). Both sides become
-  sums of values of `F 15` with explicit coefficients, compared by Abel summation (`abel`) and by growth
-  bounds for `F 15` (`F_exp`, `F_growth`).
+* **`n ≥ 180`** (`big_case`). Only the condition on the parts up to 15 is used (`QS_good`). This case also
+  rests on kernel computation, for the coefficients below; details follow the list.
 * **`64 ≤ n < 180`** (`chkC_ok`): the same bound, evaluated by the kernel from tables of `F 0` and `F 15`.
 * **`48 ≤ n < 64`** (`chkB_ok`): the sets in `QS n` are counted by a depth-first search (`dfs`).
 * **`21 ≤ n < 48`** (`chkA_ok`): as before, and `o₃(n)` is bounded below by listing odd partitions and counting
   different values of an injective-enough key (`O_low`); equal keys can only lower the count.
+
+## The case `n ≥ 180`
+
+1. *Coefficients.* Split each set by its elements up to 15. Then `F 0 (n-2)` and the bound for `QS n` become
+   `∑ aᵢ F 15 (n-i)` and `∑ bᵢ F 15 (n-i)`, `0 ≤ i ≤ 122`. Here `aᵢ` (`allH`) counts all subsets of `{1,…,15}`
+   with sum `i - 2`, and `bᵢ` (`goodH`) counts the subsets with sum `i` that have no `a * d = b * c`. The kernel
+   checks both lists (`allH_eq`, `goodH_eq`). It remains to bound `∑ Wᵢ F 15 (n-i)` below, where `Wᵢ = aᵢ - bᵢ`.
+2. *Why a preliminary step is needed.* `F 15 (n-i)` is nonincreasing in `i`, so Abel summation gives a lower
+   bound when all partial sums `W₀ + ⋯ + Wᵢ` are nonnegative. They are not: `W₀ = -1`, and the least one is -193.
+3. *Transforming the coefficients.* `F_growth` states, for `m ≥ 16 + 2t`,
+   `F 15 m ≤ F 15 (m-t) + ∑_{1 ≤ i ≤ t} F 15 (m-15-2i)`.
+   A triple `(j, t, c)` in the list `cs` means: use this at `m = n-j`, multiplied by `c`. It adds `c` to the
+   coefficient at `j` and subtracts `c` from those at `j+t` and at `j+15+2i`, `1 ≤ i ≤ t` (`step`). The value of
+   the sum can only decrease (`ev_step`, `ev_steps`), so a lower bound for the new sum holds for the old one.
+   The 50 triples were found by computer; the proof does not depend on how they were found.
+4. *Certificate.* After all 50 steps the kernel evaluates the new coefficient list and verifies that every
+   partial sum is nonnegative and that the total is 9180 (`V_ok`, by `decide +kernel`; `chk` tests the partial
+   sums). It also checks that all indices used stay in the list (`cs_ok`).
+5. *Conclusion.* Abel summation (`abel`) now applies and gives `∑ Wᵢ F 15 (n-i) ≥ 9180 * F 15 (n-122)`
+   (`main_growth`). With `u = ⌊(n-168)/5⌋`, three-element sets give `F 15 (n-122) ≥ u²` (`F15_lower`), and
+   `T3 n ≤ n²/6 ≤ 9180 u²` for `n ≥ 180`. So the surplus covers the partitions of length 3.
+
+## Origin
 
 The lower bound, the condition on four parts and the Abel summation over small parts follow the outline published
 by n1ghtr1der365 (https://github.com/n1ghtr1der365/partitions_e3), whose Lean theorem covers `n ≥ 100000`.
