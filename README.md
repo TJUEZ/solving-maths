@@ -7,10 +7,11 @@
 ## 已完成
 
 "先例"指动手后或复查时找到的、别人更早公开的 Lean 证明。"未发现"只表示查过上游 PR/issue、Palomar、plby 和 GitHub 代码搜索,不保证绝对首个。
-数学结论本身都来自已有文献,这里做的是形式化。
+除 Kimberling 第 4 题的反例外,数学结论都来自已有文献,这里做的是形式化。
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
+| Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | 未发现;尚未经出题人确认。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
