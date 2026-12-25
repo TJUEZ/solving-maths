@@ -14,8 +14,11 @@ Outline. `F k n` counts sets of integers `> k` with sum `n`.
 * `n ≥ 180` (`big_case`): only the parts up to 15 are used, then Abel summation and growth of `F 15`.
 * `21 ≤ n < 180`: kernel computation (`chkA_ok`, `chkB_ok`, `chkC_ok`).
 
-Prior work: https://github.com/n1ghtr1der365/partitions_e3 (24 December 2026) has a proof for all `n ≥ 21`
-whose range `n < 100000` is checked by a Python program; its Lean part covers `n ≥ 100000`.
+Origin of the method: the bounds `1 + F 0 (n-2)` and "no `a * d = b * c`", and the Abel summation over small
+parts, follow the outline published with https://github.com/n1ghtr1der365/partitions_e3 (24 December 2026,
+formal-conjectures PR #11798), which was read before this file was written. That repository proves all `n ≥ 21`
+with `n < 100000` checked by a Python program; its Lean part covers `n ≥ 100000`. New here: parts up to 15 and
+a sharper growth estimate, which bring the threshold down to 180, and kernel checks for `21 ≤ n < 180`.
 
 Compile time about 18 minutes, 24 GB of memory. Written by an AI agent (Claude).
 -/
