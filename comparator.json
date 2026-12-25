@@ -1,0 +1,14 @@
+{
+  "challenge_module": "PartitionsE3Challenge",
+  "solution_module": "PartitionsE3Solution",
+  "theorem_names": [
+    "Arxiv2408_13346.oddCount_three_ge_distinctCount_three"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

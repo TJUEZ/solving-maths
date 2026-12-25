@@ -1,0 +1,98 @@
+version: "v0.4"
+
+project:
+  name: "The Ballantine-Beck-Merca inequality o_3(n) >= d_3(n) for all n >= 21"
+  description: >-
+    Proves Conjecture 1 (ii) of Ballantine, Beck and Merca (arXiv:2408.13346) for every n >= 21. For a
+    partition of n, take the multiset of products of three parts at distinct positions. Among the different
+    multisets that arise from partitions of n, at least as many have only odd elements as have pairwise
+    distinct elements. An earlier Lean theorem by n1ghtr1der365 covers n >= 100000 and leaves the smaller n
+    to a Python program. This proof lowers the analytic threshold to 180 and checks the remaining cases
+    in the Lean kernel, so the full conjecture is formally proved. The audience is researchers in the theory
+    of integer partitions.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05A17", "11P81"]
+
+sources:
+  - title: "Elementary Proof of Ballantine-Beck-Merca Conjecture 1(ii)"
+    authors:
+      - "n1ghtr1der365"
+    id: "https://github.com/n1ghtr1der365/partitions_e3"
+    type: "web page"
+    location: "PROOF.md and formal-conjectures pull request 11798, 24 December 2026"
+    relationship: "adapts"
+    note: >-
+      First announced proof for all n >= 21, with 21 <= n < 100000 checked by a Python program. Its published
+      summary was read before this proof was written. Taken from it: the lower bound 1 + D(n-2) for o_3(n),
+      the exclusion of four parts with ab = cd, and Abel summation over the small parts. Different here: all
+      parts up to 15 are used instead of a set of ten, the growth bounds are new, the threshold is 180
+      instead of 100000, and the finite range is checked in the Lean kernel.
+    author_endorsement: "not-contacted"
+  - title: "Partitions and elementary symmetric polynomials - an experimental approach"
+    authors:
+      - "Cristina Ballantine"
+      - "George Beck"
+      - "Mircea Merca"
+    id: "https://arxiv.org/abs/2408.13346"
+    type: "article"
+    location: "Conjecture 1 (ii)"
+    relationship: "background"
+    note: "States the conjecture."
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/n1ghtr1der365/partitions_e3"
+    relationship: "independent"
+    note: >-
+      PALOMAR-2026-12-24-000294. Lean proof of the same inequality for n >= 100000. The present theorem
+      contains it as a special case. The mathematical outline is shared (see sources); no Lean code was used.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/5f2098d5aa4410777edbbc2d49b5b8671eec7835/FormalConjectures/Arxiv/2408.13346/PartitionsElementarySymmetric.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the definitions `pre`, `oddCount`, `distinctCount` and of the statement, copied with the
+      namespace renamed and without the `@[category]` attribute. The proof there is `sorry`.
+
+status:
+  scope: >-
+    The full Conjecture 1 (ii), for every n >= 21. The other conjectures of the paper are not treated.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent selected the target, read the summary of the earlier proof, found the sharper estimates,
+        and wrote and compiled the Lean proof. The maintainer directed the project and did not write the
+        Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    The namespace `Arxiv.«2408.13346»` is renamed to `Arxiv2408_13346`. No other known divergence from the
+    formal-conjectures statement. A separate brute-force enumeration for n <= 42 agrees with the theorem.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: "No human mathematical review. Statements were compared with formal-conjectures by Lean and as text."
+
+alignment:
+  namespace: "Arxiv2408_13346"
+  statements:
+    - source: "Conjecture 1 (ii) of arXiv:2408.13346"
+      lean: "Arxiv2408_13346.oddCount_three_ge_distinctCount_three"
+      module: "PartitionsE3Solution"
+      status: "proved"
+
+acknowledgements: "n1ghtr1der365 for the published proof outline; Mathlib; the Formal Conjectures authors for the statement."
