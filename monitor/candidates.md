@@ -1,4 +1,4 @@
-# 已解决、但未找到 Lean 证明的 Erdős 问题(2026-12-24)
+# 已解决、但未找到 Lean 证明的 Erdős 问题(2026-12-25)
 
 数据库标为已解决且无 Lean 证明:132;其中在 plby/lean-proofs 或 formal-conjectures 的 open issue/PR 中已有人涉及:132;剩余候选:0。
 

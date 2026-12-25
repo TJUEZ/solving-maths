@@ -11,6 +11,7 @@
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
+| 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
 | Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **已有先例**:[KitaKen1/erdos1039-lean](https://github.com/KitaKen1/erdos1039-lean) 2026-05-15 已证明同一上界(`Rn_upper_bound_pi_div_two_mul`,陈述形式不同) |
 | 自回避行走:整格上连接常数的极限存在 | [SAWLimit](lean436/SAWLimit.lean) | 此语句未发现;同一数学内容有另一种写法的证明(PR #7077) |
@@ -31,7 +32,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
-- `mined/`:从上游题库挖题的筛选报告和原始数据
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT3.md](mined/other/REPORT3.md) 是最新一轮,含自动查重脚本
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研

@@ -146,7 +146,6 @@
 "goodman-coefficient-conjecture-for-p-valent": false,
 "goormaghtigh-conjecture-on-numbers-that-are": false,
 "graceful-trees": false,
-"graham-pebbling-conjecture-for-cartesian": false,
 "graph-reconstruction": false,
 "green-12": false,
 "green-16": false,
@@ -6094,10 +6093,11 @@
 11711
 ],
 "212": [
-11707,
 11355,
 10812,
-10393
+11707,
+10393,
+11791
 ],
 "216": [
 11717
