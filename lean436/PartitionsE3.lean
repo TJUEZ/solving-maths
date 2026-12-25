@@ -20,7 +20,7 @@ formal-conjectures PR #11798), which was read before this file was written. That
 with `n < 100000` checked by a Python program; its Lean part covers `n ≥ 100000`. New here: parts up to 15 and
 a sharper growth estimate, which bring the threshold down to 180, and kernel checks for `21 ≤ n < 180`.
 
-Compile time about 18 minutes, 24 GB of memory. Written by an AI agent (Claude).
+Compile time about 8 minutes, 20 GB of memory. Written by an AI agent (Claude).
 -/
 
 namespace GCPart
@@ -568,16 +568,78 @@ theorem allP_spec (k m L : ℕ) (hL : ∀ j ≤ k, (allP j).length + j ≤ L) (h
 theorem goodH_eq : addL (gh 15 []) (List.replicate 123 0) = goodH := by decide +kernel
 theorem allH_eq : shf 2 (allP 15) = allH := by decide +kernel
 
-/- depth-first count -/
-def dfs : ℕ → ℕ → List ℕ → Bool → ℕ
-  | 0, rem, cur, _ => bif Nat.beq rem 0 && Nat.ble 4 cur.length then 1 else 0
-  | k+1, rem, cur, bad =>
+/- depth-first count; products are kept as bit masks -/
+/-- bit mask of the products `x * d`, `d ∈ l` -/
+def row (x : ℕ) : List ℕ → ℕ
+  | [] => 0
+  | d :: l => Nat.lor (Nat.shiftLeft 1 (x*d)) (row x l)
+
+/-- bit mask of the products of two entries of `l` -/
+def pr : List ℕ → ℕ
+  | [] => 0
+  | x :: l => Nat.lor (pr l) (row x l)
+
+theorem testBit_row {x i : ℕ} {l : List ℕ} (h : (row x l).testBit i = true) : ∃ d ∈ l, x * d = i := by
+  induction l with
+  | nil => simp [row] at h
+  | cons d l ih =>
+    have h' : ((1 <<< (x*d)) ||| row x l).testBit i = true := h
+    rw [Nat.testBit_or, Bool.or_eq_true] at h'
+    rcases h' with h' | h'
+    · rw [Nat.one_shiftLeft, Nat.testBit_two_pow] at h'
+      exact ⟨d, by simp, by simpa using h'⟩
+    · obtain ⟨e, he, h2⟩ := ih h'
+      exact ⟨e, by simp [he], h2⟩
+
+theorem testBit_pr {i : ℕ} {l : List ℕ} (hd : l.Nodup) (h : (pr l).testBit i = true) :
+    ∃ b ∈ l, ∃ c ∈ l, b ≠ c ∧ b * c = i := by
+  induction l with
+  | nil => simp [pr] at h
+  | cons x l ih =>
+    have h' : (pr l ||| row x l).testBit i = true := h
+    rw [Nat.testBit_or, Bool.or_eq_true] at h'
+    rw [List.nodup_cons] at hd
+    rcases h' with h' | h'
+    · obtain ⟨b, hb, c, hc, h1, h2⟩ := ih hd.2 h'
+      exact ⟨b, by simp [hb], c, by simp [hc], h1, h2⟩
+    · obtain ⟨e, he, h2⟩ := testBit_row h'
+      exact ⟨x, by simp, e, by simp [he], fun hh => hd.1 (hh ▸ he), h2⟩
+
+theorem hb_of_mask {x : ℕ} {l : List ℕ} (hx : 0 < x) (hd : l.Nodup)
+    (h : (!Nat.beq (Nat.land (row x l) (pr l)) 0) = true) : hb x l = true := by
+  have h0 : row x l &&& pr l ≠ 0 := by
+    apply Nat.ne_of_beq_eq_false; simpa using h
+  obtain ⟨i, hi⟩ := Nat.exists_testBit_of_ne_zero h0
+  rw [Nat.testBit_and, Bool.and_eq_true] at hi
+  obtain ⟨d, hdl, h1⟩ := testBit_row hi.1
+  obtain ⟨b, hb', c, hc, h2, h3⟩ := testBit_pr hd hi.2
+  unfold hb
+  rw [List.any_eq_true]
+  refine ⟨b, hb', ?_⟩
+  rw [List.any_eq_true]
+  refine ⟨c, hc, ?_⟩
+  have e : b * c = x * d := by rw [h3, h1]
+  have e1 : (b * c) % x = 0 := by rw [e]; exact Nat.mul_mod_right x d
+  have e2 : b * c / x = d := by rw [e]; exact Nat.mul_div_cancel_left d hx
+  rw [e1, e2]
+  have e3 : Nat.beq b c = false := by
+    cases hh : Nat.beq b c with
+    | false => rfl
+    | true => exact absurd (Nat.eq_of_beq_eq_true hh) h2
+  rw [e3]
+  simp only [Bool.not_false, Bool.true_and, Bool.and_eq_true, List.any_eq_true]
+  exact ⟨rfl, d, hdl, Nat.beq_refl d⟩
+
+def dfs : ℕ → ℕ → List ℕ → ℕ → Bool → ℕ
+  | 0, rem, cur, _, _ => bif Nat.beq rem 0 && Nat.ble 4 cur.length then 1 else 0
+  | k+1, rem, cur, M, bad =>
     bif Nat.beq rem 0 then (bif Nat.ble 4 cur.length then 1 else 0)
     else bif Nat.blt ((k+1)*(k+2)) (2*rem) then 0
-    else dfs k rem cur bad + bif Nat.ble (k+1) rem then
-        (bif bad || hb (k+1) cur then
-          (bif Nat.ble 4 cur.length || !(Nat.beq rem (k+1)) then 0 else dfs k (rem-(k+1)) ((k+1) :: cur) true)
-        else dfs k (rem-(k+1)) ((k+1) :: cur) false)
+    else dfs k rem cur M bad + bif Nat.ble (k+1) rem then
+        (bif bad || !Nat.beq (Nat.land (row (k+1) cur) M) 0 then
+          (bif Nat.ble 4 cur.length || !(Nat.beq rem (k+1)) then 0
+            else dfs k (rem-(k+1)) ((k+1) :: cur) (Nat.lor M (row (k+1) cur)) true)
+        else dfs k (rem-(k+1)) ((k+1) :: cur) (Nat.lor M (row (k+1) cur)) false)
       else 0
 
 def Q (T : Finset ℕ) : Prop := 4 ≤ T.card ∧ (T.card = 4 ∨ ¬ HasBad T)
@@ -620,7 +682,7 @@ open Classical in
 theorem dfs_spec (k rem : ℕ) (cur : List ℕ) (bad : Bool) (hl : ∀ y ∈ cur, k < y) (hd : cur.Nodup)
     (hbad : bad = true → HasBad cur.toFinset) :
     (((Icc 1 k).powerset).filter (fun A => ∑ x ∈ A, x = rem ∧ Q (A ∪ cur.toFinset))).card
-      ≤ dfs k rem cur bad := by
+      ≤ dfs k rem cur (pr cur) bad := by
   induction k generalizing rem cur bad with
   | zero =>
     rw [dfs]
@@ -705,17 +767,17 @@ theorem dfs_spec (k rem : ℕ) (cur : List ℕ) (bad : Bool) (hl : ∀ y ∈ cur
           have main : ∀ b : Bool, (b = true → HasBad ((k+1) :: cur).toFinset) →
               (((Icc 1 k).powerset).filter
               (fun A => ∑ x ∈ insert (k+1) A, x = rem ∧ Q (insert (k+1) A ∪ cur.toFinset))).card ≤
-              dfs k (rem-(k+1)) ((k+1) :: cur) b := by
+              dfs k (rem-(k+1)) ((k+1) :: cur) (Nat.lor (pr cur) (row (k+1) cur)) b := by
             intro b hb'
             refine le_trans (card_le_card hsubs) (ih _ _ b hl' hd' hb')
-          cases hc : (bad || hb (k+1) cur) with
+          cases hc : (bad || !Nat.beq (Nat.land (row (k+1) cur) (pr cur)) 0) with
           | false => simpa using main false (by simp)
           | true =>
             have hB : HasBad ((k+1) :: cur).toFinset := by
               rw [Bool.or_eq_true] at hc
               rcases hc with hc | hc
               · exact (hbad hc).mono (by intro z; simp; tauto)
-              · have := hb_sound hnc (fun y hy => by have := hl y hy; omega) hc
+              · have := hb_sound hnc (fun y hy => by have := hl y hy; omega) (hb_of_mask (by omega) hd hc)
                 simpa using this
             simp only [Bool.cond_true]
             cases hx : (Nat.ble 4 cur.length || !(Nat.beq rem (k+1))) with
@@ -1109,7 +1171,7 @@ theorem D_upper (n : ℕ) : (Dset n).ncard ≤ 1 + T3 n + (QS n).card := by
   omega
 
 open Classical in
-theorem QS_dfs (n : ℕ) : (QS n).card ≤ dfs n n [] false := by
+theorem QS_dfs (n : ℕ) : (QS n).card ≤ dfs n n [] 0 false := by
   have := dfs_spec n n [] false (by simp) (by simp) (by simp)
   refine le_trans (card_le_card ?_) this
   intro A hA
@@ -1303,8 +1365,8 @@ theorem O_low (n : ℕ) (hn : 0 < n) : 1 + low n ≤ (Oset n).ncard := by
   unfold low
   omega
 
-def chkA (n : ℕ) : Bool := Nat.ble (T3 n + dfs n n [] false) (low n)
-def chkB (n : ℕ) : Bool := Nat.ble (T3 n + dfs n n [] false) (t0.getD (n-2) 0)
+def chkA (n : ℕ) : Bool := Nat.ble (T3 n + dfs n n [] 0 false) (low n)
+def chkB (n : ℕ) : Bool := Nat.ble (T3 n + dfs n n [] 0 false) (t0.getD (n-2) 0)
 def allF (f : ℕ → Bool) (a : ℕ) : ℕ → Bool
   | 0 => true
   | d+1 => f (a+d) && allF f a d
