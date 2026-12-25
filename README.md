@@ -11,6 +11,7 @@
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
+| **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
 | Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **已有先例**:[KitaKen1/erdos1039-lean](https://github.com/KitaKen1/erdos1039-lean) 2026-05-15 已证明同一上界(`Rn_upper_bound_pi_div_two_mul`,陈述形式不同) |
