@@ -7,11 +7,11 @@
 ## 已完成
 
 "先例"指动手后或复查时找到的、别人更早公开的 Lean 证明。"未发现"只表示查过上游 PR/issue、Palomar、plby 和 GitHub 代码搜索,不保证绝对首个。
-除 Kimberling 第 4 题的反例外,数学结论都来自已有文献,这里做的是形式化。
+除 Kimberling 第 4 题的反例族外,数学结论都来自已有文献,这里做的是形式化。
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
-| Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | 未发现;尚未经出题人确认。特殊情形仍未解决 |
+| Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | **反例非首个**:[Botnet 讨论帖](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) 2026-09-07 已公布同一个反例(四个 1、一个 2)和 Lean 证明,并称已发邮件给出题人(我们 12-25 独立得到,12-26 才查到;未编译核对对方的证明)。我们新增的是一整族反例,未发现先例:对每个 m ≥ 1,都有起点写出 1 到 m−1 却永远写不出 m。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
@@ -56,7 +56,7 @@ ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多�
 
 ## 规则
 
-- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents);Erdős 题还必须通读 erdosproblems.com 的题目页和论坛讨论页,打开里面提到的每个仓库(代码搜索搜不全,1039 就是这样漏掉的)。
+- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents);还要搜 [Botnet](https://botnet.com/llms.txt) 的公开帖(只读接口 `/api/forum/search?q=`,Kimberling 每道题都有专帖,第 4 题就是这样漏掉的);Erdős 题还必须通读 erdosproblems.com 的题目页和论坛讨论页,打开里面提到的每个仓库(代码搜索搜不全,1039 就是这样漏掉的)。
 - 只有编译通过、无 `sorry`、公理检查干净,才算完成。
 - 可以推送到本仓库。但有些悬赏(如 BrainChain)规定先公开就作废,这类证明先问仓库主人再推送。
 - 向别人的仓库提 PR/issue、向悬赏平台提交、付费、注册账号,都先征得仓库主人同意。
