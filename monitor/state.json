@@ -291,7 +291,7 @@
 "tags": "number theory, diophantine approximation"
 },
 "1002": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "analysis, diophantine approximation"
 },
 "1003": {
@@ -959,7 +959,7 @@
 "tags": "analysis, polynomials"
 },
 "1153": {
-"state": "proved",
+"state": "proved (Lean)",
 "tags": "analysis, polynomials"
 },
 "1154": {
@@ -1059,7 +1059,7 @@
 "tags": "set theory, chromatic number"
 },
 "1176": {
-"state": "not disprovable",
+"state": "not disprovable (Lean)",
 "tags": "set theory, ramsey theory"
 },
 "1177": {
@@ -1159,7 +1159,7 @@
 "tags": "additive combinatorics, ramsey theory"
 },
 "1199": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "additive combinatorics, ramsey theory"
 },
 "12": {
@@ -3267,7 +3267,7 @@
 "tags": "graph theory, turan number"
 },
 "574": {
-"state": "disproved",
+"state": "disproved (Lean)",
 "tags": "graph theory, turan number"
 },
 "575": {
@@ -3863,7 +3863,7 @@
 "tags": "additive combinatorics, sidon sets"
 },
 "708": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory"
 },
 "709": {
@@ -4647,7 +4647,7 @@
 "tags": "number theory, divisors"
 },
 "885": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory, divisors"
 },
 "886": {
@@ -4963,7 +4963,7 @@
 "tags": "number theory"
 },
 "956": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "geometry, distances, convex"
 },
 "957": {

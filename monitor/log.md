@@ -12,3 +12,16 @@
 - Erdős #903: proved → proved (Lean)
 - 抓取失败 search 304: <HTTPError 403: 'rate limit exceeded'>
 - 抓取失败 search 504: <HTTPError 403: 'rate limit exceeded'>
+
+## 2026-12-27
+
+- Erdős #574: disproved → disproved (Lean)
+- Erdős #708: open → open (Lean)
+- Erdős #885: open → open (Lean)
+- Erdős #956: open → open (Lean)
+- Erdős #1002: open → open (Lean)
+- Erdős #1153: proved → proved (Lean)
+- Erdős #1176: not disprovable → not disprovable (Lean)
+- Erdős #1199: open → open (Lean)
+- 抓取失败 search 81: <HTTPError 403: 'rate limit exceeded'>
+- 抓取失败 search 985: <HTTPError 403: 'rate limit exceeded'>

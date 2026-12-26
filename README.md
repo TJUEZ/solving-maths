@@ -13,6 +13,7 @@
 |---|---|---|
 | Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | **反例非首个**:[Botnet 讨论帖](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) 2026-09-07 已公布同一个反例(四个 1、一个 2)和 Lean 证明,并称已发邮件给出题人(我们 12-25 独立得到,12-26 才查到;未编译核对对方的证明)。我们新增的是一整族反例,未发现先例:对每个 m ≥ 1,都有起点写出 1 到 m−1 却永远写不出 m。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明 |
+| 完美 1-因子分解(Kotzig 猜想的两个已知无穷族):p 为奇素数时 K_{2p} 和 K_{p+1} 都有完美 1-因子分解 | [PerfectOneFactorization](lean436/PerfectOneFactorization.lean) | **K_{2p}:未发现先例**(2026-12-27 查)。**K_{p+1}:非首个**,[trureturing](https://github.com/the-omega-institute/trureturing/blob/main/D5/S3/ConceptDynamics/GraphColoring/OddPrimePerfectOneFactorization.lean)(2026-09-06)和 [unsolved-science #1324](https://github.com/Okidoki9903/unsolved-science/pull/1324)(2026-11-30)更早,陈述形式不同,我们没有编译核对。猜想本身仍未解决 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
 | Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **已有先例**:[KitaKen1/erdos1039-lean](https://github.com/KitaKen1/erdos1039-lean) 2026-05-15 已证明同一上界(`Rn_upper_bound_pi_div_two_mul`,陈述形式不同) |
@@ -37,7 +38,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT3.md](mined/other/REPORT3.md) 是最新一轮,含自动查重脚本
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT4.md](mined/other/REPORT4.md) 是最新一轮,含自动查重脚本
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
