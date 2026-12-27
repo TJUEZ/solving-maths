@@ -15,6 +15,7 @@
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明 |
 | 完美 1-因子分解(Kotzig 猜想的两个已知无穷族):p 为奇素数时 K_{2p} 和 K_{p+1} 都有完美 1-因子分解 | [PerfectOneFactorization](lean436/PerfectOneFactorization.lean) | **K_{2p}:未发现先例**(2026-12-27 查)。**K_{p+1}:非首个**,[trureturing](https://github.com/the-omega-institute/trureturing/blob/main/D5/S3/ConceptDynamics/GraphColoring/OddPrimePerfectOneFactorization.lean)(2026-09-06)和 [unsolved-science #1324](https://github.com/Okidoki9903/unsolved-science/pull/1324)(2026-11-30)更早,陈述形式不同,我们没有编译核对。猜想本身仍未解决 |
 | Parsons 定理(1975,Erdős #552 的已知情形):q = 1 或素数幂时,四边形对星图的 Ramsey 数 R(C₄, K_{1,q²+1}) = q²+q+2 | [ParsonsC4Star](lean436/ParsonsC4Star.lean) | **未发现先例**(2026-12-27 查)。最接近的是 [tunaovul](https://github.com/tunaovul/erdos552-parsons-palomar) 的 q² 情形,它写明不含 q²+1。#552 本身仍未解决 |
+| Green 第 89 题的一个已知下界(Iyer–Whitmeyer):对"多数集",要让密度稳定,子空间的余维数至少是 c/ε | [Green89Majority](lean436/Green89Majority.lean) | **数学内容已有先例**:[formal-papers-2023](https://github.com/google-deepmind/formal-papers-2023) 的 `lemma32_majority_lower`(2026-12-05)证明了同一结论的傅里叶写法(我们没有编译核对);针对上游这条语句的直接证明未发现(2026-12-27 查)。第 89 题本身仍未解决 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
 | Erdős #1039:zⁿ−1 的特例,内切圆盘半径 ≤ π/(2n) | [Erdos1039RootsOfUnity](lean436/Erdos1039RootsOfUnity.lean) | **已有先例**:[KitaKen1/erdos1039-lean](https://github.com/KitaKen1/erdos1039-lean) 2026-05-15 已证明同一上界(`Rn_upper_bound_pi_div_two_mul`,陈述形式不同) |
@@ -39,7 +40,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT5.md](mined/other/REPORT5.md) 是最新一轮,含自动查重脚本
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT6.md](mined/other/REPORT6.md) 是最新一轮,自动查重脚本在 `mined/other/scripts/`
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
@@ -53,12 +54,14 @@ scp X.lean 186:/data/workspace/wzx/math436/work/
 ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多数约 10 秒,Erdos834ii 约 3 分钟
 ```
 
+原题比快照新时(ParsonsC4Star、Green89Majority)改用 [check_overlay.sh](lean436/check_overlay.sh)。
+
 `lean436/` 是正式版本:直接 import 上游原题,用 `example : type_of% …` 让 Lean 核对语句一致。
 `mined/` 里的同名文件是最初在 Lean 4.33.1 下写的版本,由 `lean436/port.py` 转换而来。
 
 ## 规则
 
-- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents);还要搜 [Botnet](https://botnet.com/llms.txt) 的公开帖(只读接口 `/api/forum/search?q=`,Kimberling 每道题都有专帖,第 4 题就是这样漏掉的);Erdős 题还必须通读 erdosproblems.com 的题目页和论坛讨论页,打开里面提到的每个仓库(代码搜索搜不全,1039 就是这样漏掉的)。
+- 动手前先查重:candidates.md、plby/lean-proofs、Palomar、formal-conjectures 的 issue/PR,以及 GitHub **代码搜索**(文件名、定理名,以及文献作者名和关键词,因为别人可能换了名字;必查 lefttosolve2/open-math-agents、tomato414941/truth-mines 和 google-deepmind/formal-papers-*;还要用原论文的 arXiv 编号搜代码和全站 issue/PR);还要搜 [Botnet](https://botnet.com/llms.txt) 的公开帖(只读接口 `/api/forum/search?q=`,Kimberling 每道题都有专帖,第 4 题就是这样漏掉的);Erdős 题还必须通读 erdosproblems.com 的题目页和论坛讨论页,打开里面提到的每个仓库(代码搜索搜不全,1039 就是这样漏掉的)。
 - 只有编译通过、无 `sorry`、公理检查干净,才算完成。
 - 可以推送到本仓库。但有些悬赏(如 BrainChain)规定先公开就作废,这类证明先问仓库主人再推送。
 - 向别人的仓库提 PR/issue、向悬赏平台提交、付费、注册账号,都先征得仓库主人同意。
