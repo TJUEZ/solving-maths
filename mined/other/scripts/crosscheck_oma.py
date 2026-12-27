@@ -3,13 +3,16 @@
 usage: python -I crosscheck_oma.py DIR
 DIR/fc/<repo>/ = unpacked google-deepmind/formal-conjectures tarball
 DIR/proofs.json = `gh api repos/lefttosolve2/open-math-agents/git/trees/<sha of proofs/>`
+GitHub truncates that tree at 100,000 files: on 2026-12-28 everything after oeis-a246452 was missing (opg-*, wp-*).
 Absence is only a hint: search other repositories, their reductions/ folder, PRs and Palomar too.
 """
 import os,re,sys,json
 sys.stdout.reconfigure(encoding='utf8')
 base=sys.argv[1]
 root=[os.path.join(base,'fc',d) for d in os.listdir(base+'/fc')][0]+'/FormalConjectures'
-proofs={t['path'][:-5] for t in json.load(open(base+'/proofs.json'))['tree'] if t['path'].endswith('.lean')}
+_t=json.load(open(base+'/proofs.json'))
+if _t.get('truncated'): print('WARNING: proofs.json is truncated after',_t['tree'][-1]['path'],file=sys.stderr)
+proofs={t['path'][:-5] for t in _t['tree'] if t['path'].endswith('.lean')}
 out=[]
 for dp,_,fn in os.walk(root):
     for f in fn:
