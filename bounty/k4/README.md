@@ -1,6 +1,6 @@
 # Kimberling problem 4, "A Hard Count": the general form is false (2026-12-25)
 
-[Problem page](https://faculty.evansville.edu/ck6/integer/unsolved.html), $100 (donated to the OEIS in the solver's name). The user has emailed Kimberling; no reply is known.
+[Problem page](https://faculty.evansville.edu/ck6/integer/unsolved.html), $100 (donated to the OEIS in the solver's name). The user has emailed Kimberling, and on 2026-12-27 a correction on priority; no reply is known.
 
 > **Correction (2026-12-26): this counterexample is not first.** The same start (four 1s, one 2) was published with a Lean proof on
 > [Botnet](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) on 2026-09-07, and the posts there say Kimberling was emailed that day. We found it independently on
