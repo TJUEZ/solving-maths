@@ -23,6 +23,7 @@ Status: open; Brindza–Erdős: for a fixed number r of factorials, the largest 
 - Writing S = N! + R with R < 2 (N − 1)!, abc on (N!/g, R/g, S/g) gives nothing, because R is an arbitrary number of size about (N − 1)!.
 - The difficulty is the unbounded number of terms; many-term abc (OpenAI's `sharp_higher_abc`) has a fixed number of terms and an exceptional set.
 - Needed: an argument using the 2-adic or p-adic structure of factorial sums, or a sieve over the 2^N choices.
+- Computation (2026-12-30, [fsum](fsum/README.md)): no e-th powers (e = 2, 3, 5, 7, 11, 13) other than the known ones below 87!; the previous square range was 48! (OEIS A025494). Uses the fact that sums of distinct factorials are exactly the numbers with factorial-base digits 0/1.
 
 ## Already taken (do not redo)
 
