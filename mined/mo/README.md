@@ -18,3 +18,22 @@ a special case of the Aharoni–Berger conjecture; a small counterexample is unl
 
 Prior work: no GitHub issue or repository mentions these questions apart from the upstream PRs that added them.
 MathOverflow (read through the public API on 2026-12-29): 480370, 514705, 516513, 518350 and 518397 have no answers; 507351 and 519996 have one partial answer each.
+
+## Follow-up on 480370 (second run on 2026-12-29)
+
+**Exhaustive check on 6 points.** `uc480370.c` enumerates every union-closed family on a ground set of at most 6 points, each exactly once
+(through its join-irreducible sets), with and without the empty set. Counts agree with OEIS A102896: 4,943 families with at least two sets
+on 4 points, 2,771,071 on 5 points and 151,947,502,883 on 6 points (= 2·(75,973,751,474 − 1) − 63). **No counterexample.** The bound is tight: on 6 points 16,860 families have no difference above exactly half, and in 14,219 families
+only a difference of two or more points works (no singleton difference reaches half).
+Run: `gcc -O3 -o uc uc480370.c; ./uc 6 64 w` for w = 0..63 (64 cores, the slowest worker took about 51 minutes; the work split was uneven).
+
+**This conjecture is equivalent to Frankl's union-closed sets conjecture, so the check above adds little.**
+lefttosolve2/open-math-agents already has the reduction (`reductions/mo-480370.R1.lean`, step H1 proved in Lean there; idea credited to
+@alecsadl3r-eng; the singleton-difference families are the "reduced" families of Marigo and Schipani). Sketch: take the inclusion-minimal
+nonempty differences A \ B. Every member of the family either contains such a difference or misses it, and two different minimal differences
+are disjoint. Replacing each member by the set of minimal differences it contains gives a union-closed family with the same number of sets,
+on at most as many points, in which every point is a singleton difference and has the frequency of the corresponding difference. Frankl's
+conjecture for that family gives the strengthened statement. Consequently the strengthened statement already follows from the known cases of
+Frankl's conjecture: ground sets of at most 12 points (Vučković–Živković, IPSI BgD Trans. 13 (2017)) and families of at most 50 sets, and
+Gilmer-type constant-fraction bounds transfer to it. The MathOverflow question has no answer that says this; we did not post one
+(posting needs the user's approval).
