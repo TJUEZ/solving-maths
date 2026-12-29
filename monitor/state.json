@@ -103,7 +103,6 @@
 "erdos-572": false,
 "erdos-583": false,
 "erdos-598": false,
-"erdos-61": false,
 "erdos-64": false,
 "erdos-647": false,
 "erdos-660": false,
@@ -149,7 +148,6 @@
 "green-12": false,
 "green-16": false,
 "green-18": false,
-"green-2": false,
 "green-28": false,
 "green-29": false,
 "green-32": false,
@@ -164,7 +162,6 @@
 "green-62": false,
 "green-66": false,
 "green-68": false,
-"green-69": false,
 "green-72": false,
 "green-75": false,
 "green-76": false,
@@ -232,7 +229,6 @@
 "nonexistence-of-2-5-perfect-numbers-iterated": false,
 "odd-perfect-numbers": false,
 "one-third-two-thirds": false,
-"only-finitely-many-elliptic-curves-of-rank": false,
 "p-adic-littlewood-conjecture-de-mathan": false,
 "perfect-cuboid-problem-perfect-euler-brick": false,
 "polignac-conjecture-generalized-twin-primes": false,
@@ -2441,7 +2437,7 @@
 "tags": "number theory"
 },
 "389": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory"
 },
 "39": {
@@ -2473,7 +2469,7 @@
 "tags": "analysis"
 },
 "396": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory, binomial coefficients"
 },
 "397": {
@@ -3945,7 +3941,7 @@
 "tags": "number theory"
 },
 "727": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory, factorials"
 },
 "728": {
@@ -3993,7 +3989,7 @@
 "tags": "graph theory, chromatic number"
 },
 "738": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "graph theory, chromatic number"
 },
 "739": {
@@ -6196,8 +6192,7 @@
 7059
 ],
 "293": [
-476,
-11030
+7522
 ],
 "294": [
 10460

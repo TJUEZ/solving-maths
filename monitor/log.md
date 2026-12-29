@@ -25,3 +25,10 @@
 - Erdős #1199: open → open (Lean)
 - 抓取失败 search 81: <HTTPError 403: 'rate limit exceeded'>
 - 抓取失败 search 985: <HTTPError 403: 'rate limit exceeded'>
+
+## 2026-12-29
+
+- Erdős #389: open → open (Lean)
+- Erdős #396: open → open (Lean)
+- Erdős #727: open → open (Lean)
+- Erdős #738: open → open (Lean)
