@@ -38,3 +38,9 @@
 - Erdős #389: open (Lean) → open
 - Erdős #396: open (Lean) → open
 - Erdős #727: open (Lean) → open
+
+## 2026-12-30
+
+- Erdős #389: open → open (Lean)
+- Erdős #396: open → open (Lean)
+- Erdős #727: open → open (Lean)
