@@ -1,0 +1,10 @@
+
+real	22m2.217s
+user	331m44.983s
+sys	0m3.260s
+cex 0
+tests 985391691
+primes 11462950844
+kept 245848754
+ph2 317971
+counterexample lines: 0

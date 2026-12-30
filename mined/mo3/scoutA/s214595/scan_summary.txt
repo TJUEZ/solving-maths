@@ -1,0 +1,24 @@
+
+real	1m15.966s
+user	19m14.715s
+sys	0m0.956s
+#done primes=295943 passL=85661
+#done primes=268216 passL=55835
+#done primes=100416 passL=19112
+#done primes=0 passL=0
+#done primes=3217558 passL=272733
+#done primes=3176799 passL=247312
+#done primes=3175782 passL=245715
+#done primes=2975760 passL=232363
+#done primes=2966747 passL=230747
+#done primes=2964141 passL=229737
+#done primes=2962494 passL=228534
+#done primes=3210473 passL=268507
+#done primes=3205240 passL=264268
+#done primes=3200268 passL=260864
+#done primes=3196767 passL=258888
+#done primes=3191664 passL=256614
+#done primes=3190423 passL=254970
+#done primes=3186307 passL=252076
+#done primes=3183092 passL=250769
+#done primes=3179440 passL=248984

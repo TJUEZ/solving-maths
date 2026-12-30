@@ -1,0 +1,4 @@
+X=100000000000000 LAM=1 X13=46415 W=2154434691 np1=2386 npp=2415
+phase A done: fast=33508 exact=4311 hits=0
+phase B done: primes=52706623 exact=6364 hits=0
+DONE X=100000000000000 LAM=1 hits=0 fast=33508 exact=6364

@@ -1,0 +1,40 @@
+170350 PRS: #12524 [merged] feat(Mathoverflow/170350): formalize the question on sums of consecutive primes equaling endpoint products;
+170350 ISSUES: 
+214595 PRS: #12530 [merged] feat(Mathoverflow/214595): formalize the question on prime quadruples near powers of ten;
+214595 ISSUES: 
+220902 PRS: #12518 [merged] feat(Mathoverflow/220902): Formalize the infinitude question for primes of the form an odd square minus an odd power of two;
+220902 ISSUES: 
+229878 PRS: #12537 [merged] feat(Mathoverflow/229878): Primes one more than an integer with prime factors in a fixed finite set;
+229878 ISSUES: 
+250504 PRS: #12564 [merged] feat(Mathoverflow/250504): Is every integer greater than 1 the sum of a palindrome and a prime?;
+250504 ISSUES: 
+301624 PRS: #12413 [merged] feat(Mathoverflow/301624): formalize a question on Mersenne numbers as quadratic nonresidues;
+301624 ISSUES: 
+302465 PRS: #12402 [merged] feat(Mathoverflow/302465): formalize representations as $w^2+x^2(1+2y^2+2z^2)$;
+302465 ISSUES: 
+316298 PRS: #12420 [merged] feat(Mathoverflow/316298): formalize a question on sums of two squares and the totient of a square;
+316298 ISSUES: 
+321823 PRS: #12455 [merged] feat(Mathoverflow/321823): formalize the universality conjecture for ten ternary quadratic sums;
+321823 ISSUES: 
+322271 PRS: #12461 [merged] feat(Mathoverflow/322271): formalize Sun's parity conjecture for ordered sums of three squares;
+322271 ISSUES: 
+326123 PRS: #12519 [merged] feat(Mathoverflow/326123): Formalize the square-freeness question for integers dividing 2^n + 2;
+326123 ISSUES: 
+331984 PRS: #12403 [merged] feat(Mathoverflow/331984): formalize bounded integers divisible by a shifted Euler totient;
+331984 ISSUES: 
+332255 PRS: #12419 [merged] feat(Mathoverflow/332255): formalize a conjecture on primes whose modular inverses are squares;
+332255 ISSUES: 
+356789 PRS: #12410 [merged] feat(Mathoverflow/356789): formalize a question on writing squares of primes as x^2 + 2y^2 + 3 * 2^z;
+356789 ISSUES: 
+360182 PRS: #12412 [merged] feat(Mathoverflow/360182): formalize a question on primes of the form x^2 + (x + y)y^2;
+360182 ISSUES: 
+389960 PRS: #12384 [merged] feat(Mathoverflow/389960): formalize representations of natural numbers by floors of weighted sums of four cubes;
+389960 ISSUES: 
+418927 PRS: #12528 [merged] feat(Mathoverflow/418927): formalize the question on totients dividing sums of divisors;
+418927 ISSUES: 
+441440 PRS: #12515 [merged] feat(Mathoverflow/441440): Formalize questions on twin primes in residue classes;
+441440 ISSUES: 
+446580 PRS: #12377 [merged] feat(Mathoverflow/446580): formalize representations of even numbers by two squares and two fourth powers;#12506 [merged] feat(Mathoverflow/446469): Formalize questions on odd integers as two squares and two fourth powers;
+446580 ISSUES: 
+461569 PRS: #12382 [merged] feat(Mathoverflow/461569): formalize the existence of further squares with decimal digit sum nine;
+461569 ISSUES: 

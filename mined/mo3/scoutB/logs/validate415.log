@@ -1,0 +1,12 @@
+X=1000000 LAM=1 brute=0 cube415=0 diff_lines=0
+X=1000000 LAM=2 brute=1 cube415=1 diff_lines=0
+X=1000000 LAM=5 brute=3 cube415=3 diff_lines=0
+X=1000000 LAM=30 brute=12 cube415=12 diff_lines=0
+X=1000000 LAM=1000 brute=86 cube415=86 diff_lines=0
+X=1000000 LAM=20000 brute=435 cube415=435 diff_lines=0
+X=2600000 LAM=1 brute=0 cube415=0 diff_lines=0
+X=2600000 LAM=2 brute=1 cube415=1 diff_lines=0
+X=2600000 LAM=5 brute=3 cube415=3 diff_lines=0
+X=2600000 LAM=30 brute=12 cube415=12 diff_lines=0
+X=2600000 LAM=1000 brute=86 cube415=86 diff_lines=0
+X=2600000 LAM=20000 brute=441 cube415=441 diff_lines=0

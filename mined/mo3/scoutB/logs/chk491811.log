@@ -1,0 +1,2 @@
+part1 PMAX=500 checks=655 fails=0
+part2 P2=47 NMAX=10 checks=310 fails=0

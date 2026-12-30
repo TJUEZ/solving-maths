@@ -1,0 +1,71 @@
+170350 | 0 | False | 10 | On the sum of consecutive primes and product of first and last
+173442 | 0 | False | 9 | Base change for $\sqrt{2}.$
+214595 | 0 | False | 6 | Between Fermat's primes and the twin primes
+220902 | 0 | False | 6 | Primes of the form $(2m+1)^2-2^{2s+1}$
+229878 | 0 | False | 3 | Primes of the form $2^{m_0}p_1^{m_1}\ldots p_r^{m_r}+1$
+250504 | 0 | False | 13 | Is every integer greater than 1 the sum of a palindrome and a prime?
+301624 | 0 | False | 0 | Does each prime $p>3$ have a quadratic nonresidue which is a Mersenne number?
+302465 | 0 | False | 0 | Can we write each positive integer as $w^2+x^2(1+2y^2+2z^2)$ with $w,x,y,z\in\ma
+315341 | 0 | False | 9 | Primes arising from permutations (II)
+316298 | 0 | False | 1 | Can we write each positive integer as $x^2+y^2+\varphi(z^2)$?
+316456 | 0 | False | 2 | On segments of the series $\sum_p\frac1{p-1}$
+321823 | 0 | False | 0 | On universal sums $x(ax+b)/2+y(cy+d)/2+z(ez+f)/2$ over $\mathbb N$
+322271 | 0 | False | 1 | On sums of three squares
+326123 | 0 | False | 5 | A006517: Integers with $n\mid 2^n+2$
+331984 | 0 | False | 0 | $\varphi(m+n)\mid n$ for some positive integer $n$
+332255 | 0 | False | 4 | Is there a prime $q$ smaller than a given prime $p>5$ such that the inverse of $
+334687 | 0 | False | 27 | Number $f(x)$ whose representation in base 3 is the binary representation of $x$
+336569 | 0 | False | 1 | Are there infinitely many zeroes of $\sum_{r = 1}^{n-1} \mu(r)\gcd(n,r) $?
+343847 | 0 | False | 0 | Two conjectural congruences for Franel numbers
+350784 | 0 | False | 2 | Is it true that $|\{k^{k+1}+(k+1)^k\pmod p:\ k=0,\ldots,p-1\}|=(1-e^{-1})p+O(\sq
+352195 | 0 | False | 3 | On the set $\{n>0:\ n\ \text{is a quadratic nonresidue modulo the}\ n\text{th pr
+356789 | 0 | False | 6 | Write $p^2$ as $x^2+2y^2+3\times 2^z$ with $x,y,z$ nonnegative integers
+357133 | 0 | False | 13 | A generalization of Feit–Thompson conjecture, for square-free integers
+360182 | 0 | False | 4 | Are there infinitely many primes of the form $x^2+(x+y)y^2$?
+363834 | 0 | False | 6 | A conjecture on circular permutations of n elements in an abelian group of odd o
+376777 | 0 | False | 3 | Are the numbers $\varphi(n^2)\sigma(n^2)\ (n=1,2,3,\ldots)$ pairwise distinct?
+376778 | 0 | False | 2 | Consecutive integers which are products of Fibonacci numbers
+378147 | 0 | False | 0 | Restricted divisor summatory function
+383481 | 0 | False | 2 | Small multiplicative order modulo infinitely many primes
+388795 | 0 | False | 0 | Primes of the form $\frac{n^2-n+4}{2}$ satisfy Hardy-Littlewood analogue?
+389960 | 0 | False | 5 | Natural numbers in the form $\lfloor\frac{a^3+b^3}2+\frac{c^3+d^3}6\rfloor$
+390459 | 0 | False | 10 | Is there an integer-valued quadratic polynomial $P(x,y)$ such that $\{P(x,y)+2^k
+415350 | 0 | False | 4 | Simple Diophantine equation
+418927 | 0 | False | 3 | Are there infinitely many positive integers $\ n\ $ satisfying $\ \varphi(n)\mid
+423652 | 0 | False | 2 | Two conjectures for primes $p\equiv 1\pmod 8$
+439985 | 0 | False | 3 | Elliptic analogue of primes of the form $x^2 + 1$
+441440 | 0 | False | 2 | Are there infinitely many twin primes p and p+2 with p+1 divisible by 4?
+444761 | 0 | False | 4 | A representation problem involving strict partition numbers
+446580 | 0 | False | 2 | Is every even number greater than $44$ not divisible by $8$ of the form $x^2+y^2
+450161 | 0 | False | 1 | Semiprimes of the form n!+1
+461569 | 0 | False | 7 | Question on digital sum of the square of $n$
+475415 | 0 | False | 2 | Can P-recursive functions assume only prime values?
+477262 | 0 | False | 0 | On generators of the multiplicative semigroup $\{r\in\mathbb Q:\ r>1\}$
+479710 | 0 | False | 5 | $\liminf$ and $\limsup$ for partial sums of the Ehrenfeucht-Mycielski sequence
+484381 | 0 | False | 7 | On Ramanujan's tau function
+484936 | 0 | False | 4 | Pythagorean triples and Ramanujan's tau function
+491655 | 0 | False | 6 | On $a_n(x)=\sum_{i,j=0}^n\binom ni^2\binom nj^2\binom{i+j}ix^{i+j}$ (I)
+491811 | 0 | False | 0 | On $a_n(x)=\sum_{i,j=0}^n \binom ni^2\binom nj^2\binom{i+j}ix^{i+j}$ (III)
+495096 | 0 | False | 2 | New irrational series for $1/\pi$ involving Apéry numbers
+499750 | 0 | False | 12 | Existence of an odd prime $p$ such that the sum of last two base-$p$ digits is a
+501409 | 0 | False | 2 | On the set $\{\sum_{k=1}^n p_k:\ n = 1,2,3,\ldots\}$
+503916 | 0 | False | 0 | Dynamics of the arithmetic–derivative family $f_k(n)=n+k(D(n)-1)$
+503999 | 0 | False | 7 | Is 1001 the only palindrome which is a product of three consecutive primes?
+505893 | 0 | False | 2 | Prove that the number of sign changes $\sim x^{3/4}$ (square-free integers)
+508114 | 0 | False | 5 | Sum of two prime powers equals a third
+508562 | 0 | False | 4 | On parity of Euler quotients of factors of Wagstaff numbers
+509304 | 0 | False | 2 | Is the Hausdorff dimension of the Apollonian gasket irrational?
+509408 | 0 | False | 7 | A 2D lattice generalization related to prime gaps and Cramér's conjecture
+511491 | 0 | False | 0 | A sharp uniform lower bound for the asymptotic expansion of the nth composite nu
+511759 | 0 | False | 2 | A Hardy–Ramanujan-type conjecture for prime factors of linear recurrence sequenc
+513363 | 0 | False | 1 | When is Conway's nim-multiplication table singular
+514174 | 0 | False | 3 | Density of n such that all prime factors of 3·2^n − 1 are ≡ ±1 (mod 8)
+515124 | 0 | False | 0 | Are always these variations of the Alaoglu--Erdős exponent formula for colossall
+515697 | 0 | False | 1 | If a polynomial divides its convolution square, must it be a monomial?
+515701 | 0 | False | 1 | Does dyadic averaging recover the full-period variance of rough integers?
+515771 | 0 | False | 2 | Do the values $k^k \pmod p$ for $2 \le k \le 2.2p\dfrac{p-1}{\varphi(p-1)}\ln(p)
+516368 | 0 | False | 1 | Has a digit-sum strengthening of the upper Oppermann inequality been studied?
+516850 | 0 | False | 0 | Can arbitrarily large graphs have exactly half their spanning subgraphs connecte
+518076 | 0 | False | 0 | A Bombieri–Vinogradov Theorem for $x^2+y^4$ primes？
+518167 | 0 | False | 0 | On cutting a cube into mutually congruent solids - other than by parallel planes
+519670 | 0 | False | 1 | Known results on Chen-type representations of primorials with large semiprime fa

@@ -1,0 +1,5 @@
+K=125493 S[K]=99999320780
+bitset built
+DONE LO=10000000000 N=100000000000 bad=0 maxk=416
+2139.85user 63.56system 4:58.00elapsed 739%CPU (0avgtext+0avgdata 12176384maxresident)k
+0inputs+24outputs (0major+9180949minor)pagefaults 0swaps

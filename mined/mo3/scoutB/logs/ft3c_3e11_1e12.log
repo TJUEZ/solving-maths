@@ -1,0 +1,3 @@
+DONE lo=300000000000 hi=1000000000000 tested=8312969813 hits=0
+11437.38user 1.23system 13:38.36elapsed 1397%CPU (0avgtext+0avgdata 3072maxresident)k
+0inputs+8outputs (0major+110415minor)pagefaults 0swaps

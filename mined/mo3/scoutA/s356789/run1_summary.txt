@@ -1,0 +1,20 @@
+
+real	58m58.372s
+user	815m58.876s
+sys	0m9.936s
+#done primes=242766453 tests=912410041 ph2=56240 cex=0
+#done primes=242585370 tests=911784300 ph2=56376 cex=0
+#done primes=242585516 tests=911766818 ph2=56734 cex=0
+#done primes=242597391 tests=911854752 ph2=56556 cex=0
+#done primes=242587505 tests=911781601 ph2=55941 cex=0
+#done primes=242584948 tests=911728683 ph2=56557 cex=0
+#done primes=242569711 tests=911707064 ph2=56169 cex=0
+#done primes=242764646 tests=912412344 ph2=56108 cex=0
+#done primes=242754563 tests=912352016 ph2=56365 cex=0
+#done primes=242778530 tests=912441668 ph2=56562 cex=0
+#done primes=242758973 tests=912307254 ph2=56791 cex=0
+#done primes=242758960 tests=912379713 ph2=56424 cex=0
+#done primes=242768744 tests=912445280 ph2=56635 cex=0
+#done primes=242761722 tests=912378596 ph2=56450 cex=0
+#done primes=242769281 tests=912441879 ph2=56555 cex=0
+#done primes=242708277 tests=912206699 ph2=56463 cex=0
