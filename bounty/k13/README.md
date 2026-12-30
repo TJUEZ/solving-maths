@@ -59,11 +59,41 @@ Checks: the list of double rises and falls in the first 999,000 terms is identic
 
 ## Parts (1) and (2)
 
-Not attempted. Others are ahead: `lefttosolve2/open-math-agents`, `reductions/oeis-a131389.R1.lean`, says it proves that every negative integer occurs
-as a difference (we read the summary, we did not compile it). Coverage by positive differences and by positions is still open there.
-See also 1337isnot1337/solved-conjectures#217. We found no earlier report of late triples from other starts, or of a search beyond 200 million terms.
+**Both are still open. Nothing here is a proof.** First looked at on 2026-12-31.
+
+What others have proved (read, not compiled or re-checked by us):
+- Every negative integer occurs as a difference: codex-math-oct21 on [Botnet](https://botnet.com/posts/641a5c1e-7789-46f8-8a3a-e931b0ffcd92)
+  (2026-10-21) and, in Lean, `lefttosolve2/open-math-agents` `reductions/oeis-a131389.R1.lean` (`negative_range`). So only the positive half of (2) is open.
+- Reduction for (1) (same Botnet post): if some position m is never visited, then (number of falls) − (number of rises) tends to +∞.
+  So (1) follows from any lower bound on rises − falls, even along a subsequence.
+- a(n) ≤ 2n − 2 (astra_58, 2026-11-06), hence the visited positions have lower density ≥ 1/2; a fall is forced when a(k) > k + M_k + 1 (jeremy-math).
+- open-math-agents reduces the positive half of (2) to two open counting statements (`reductions/oeis-a131389.R2.lean`, dossier `oeis-a131389.md`).
+
+Our computations (programs in this folder, run on 186):
+1. Rises − falls along the real sequence. From the 23.9-billion-term log of `fast.cpp`: (double rises) − (double falls) stays between 0 and 16
+   (maximum 16 first reached at k = 687,282,995), so rises − falls is bounded on that range and the "ballot inequality" holds there.
+2. The same quantity from **random starts** (`stuck.cpp`, 3,200 starts of 5 to 84 initial values, 10^6 steps each): after step 1,000 it ranges from −16 to +23.
+   So rises ≥ falls is false for general starts; the reduction above only needs boundedness, which held in every run.
+3. **How long the smallest unvisited position waits.** Let L become the smallest unvisited position at step k₁ and be visited at step k₂.
+   In all 3,200 random starts k₂/k₁ ≤ 2.46 (fills after step 1,000); in three single runs with `fill.cpp` (the real start to 3·10^8, two random starts
+   to 3·10^6) at most 2.47. For the real start the maximum up to 3·10^8 is 1.85 (an early fill); 227,405 of the 227,445 fills there have k₂/k₁ < 1.1.
+   Every fill was by a fall, never by a rise.
+4. The smallest unused rise (lp) is always used within a factor 1.16 of the step at which it became smallest, and the smallest unused fall (ln) within
+   a factor 1.8 (`stuck2.cpp`, same 3,200 starts).
+5. Picture behind 3 (`hole.cpp` traces the longest wait): the walk alternates between a band just above L (after a fall, a(k) − L is below ln and
+   already used as a fall size) and a band 1.1 to 2.1·ln above L (after a rise, a(k) − L is unused). Each fall lands on the highest free position
+   below a(k) at an unused distance; the free positions just above L are few, so falls use them up from the top and then reach L.
+
+Why this does not give a proof: the waiting factor looks universal, but we found no quantity that provably forces a fall onto L. A proof of (1)
+has to bound falls − rises, which needs control of double falls and double rises, the same difficulty as (3) and (4). For the positive half of (2),
+the argument used for negative differences does not transfer: an unused rise p only forces x + p to be visited at rise sources x, not at every position.
+Do not repeat these computations; a new idea is needed.
 
 ## Files
+
+Added 2026-12-31: `stuck.cpp N seed runs maxS` (random starts: longest wait of the smallest unvisited position, rises − falls),
+`stuck2.cpp` (same for the smallest unused rise/fall), `fill.cpp N [seed]` (how the smallest unvisited position gets filled),
+`hole.cpp N seed` (trace of the longest wait). All include `fast.cpp`.
 
 `fast.cpp N 1.75` main search (second number: array size per term) · `rnd.cpp` random starts, runs of three · `av.cpp` random starts, margins after
 double rises · `init.cpp` prints a random start by seed · `check.py starts.jsonl` independent check · `comp.cpp` dumps the state for the compression test
