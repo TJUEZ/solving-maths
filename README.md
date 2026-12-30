@@ -17,6 +17,7 @@
 | Parsons 定理(1975,Erdős #552 的已知情形):q = 1 或素数幂时,四边形对星图的 Ramsey 数 R(C₄, K_{1,q²+1}) = q²+q+2 | [ParsonsC4Star](lean436/ParsonsC4Star.lean) | **未发现先例**(2026-12-27 查)。最接近的是 [tunaovul](https://github.com/tunaovul/erdos552-parsons-palomar) 的 q² 情形,它写明不含 q²+1。#552 本身仍未解决 |
 | Green 第 89 题的一个已知下界(Iyer–Whitmeyer):对"多数集",要让密度稳定,子空间的余维数至少是 c/ε | [Green89Majority](lean436/Green89Majority.lean) | **数学内容已有先例**:[formal-papers-2023](https://github.com/google-deepmind/formal-papers-2023) 的 `lemma32_majority_lower`(2026-12-05)证明了同一结论的傅里叶写法(我们没有编译核对);针对上游这条语句的直接证明未发现(2026-12-27 查)。第 89 题本身仍未解决 |
 | Erdős #256 的两个已知上界:Atkinson(1961)log f(n) ≪ √n·log n,以及 Erdős–Szekeres(1959)f(n)^(1/n) → 1 | [Erdos256Atkinson](lean436/Erdos256Atkinson.lean) | **更强的结论已有先例**:[lean-aportes](https://github.com/GurdjieffTrader/lean-aportes)(PALOMAR-2026-12-21-000013)已证 Belov–Konyagin 的 (log n)⁴ 上界,这两条都可由它推出(我们没有编译核对)。直接针对这两条语句的证明未发现(2026-12-28 查) |
+| Erdős #1134 的 Klarner 原始版本:从 1 出发、反复做 x→2x、3x+2、6x+3 得到的数集,自然密度为 0(上游 12-29 新增的语句 `klarner_seed_one`) | [Erdos1134SeedOne](lean436/Erdos1134SeedOne.lean) | **未发现先例**(2026-12-30 查)。数学来自 Kalmynin 的论文;Lean 证明改编自 [KitaKen1](https://github.com/KitaKen1/erdos-1134-lean) 对从 0 出发版本的证明(Apache-2.0),新增的是处理起点 1 这个多出来的点 |
 | Erdős #457 的已知上界:q(n, log n) ≤ (1+o(1))(log n)²(q 是不整除 (n+1)⋯(n+log n) 的最小素数;上游 12-29 新增的语句) | [Erdos457Upper](lean436/Erdos457Upper.lean) | **未发现先例**(2026-12-30 查)。数学是一行的已知论证,用到 Mathlib 已有的素数定理 |
 | 无圈边染色猜想:最大度 ≤ 3 的情形(Δ+2 种颜色够用) | [AcyclicEdgeDeg3](lean436/AcyclicEdgeDeg3.lean) | **数学内容已有先例**:lefttosolve2/open-math-agents 的 `reductions/opg-acyclic-edge-coloring.R1.lean` 自称已证 Δ ≤ 3(另一种陈述形式,我们没有编译核对);针对上游这条语句的直接证明未发现 |
 | Sands–Sauer–Woodrow:三色竞赛图中每点至多两色时的情形 | [SSW3](lean436/SSW3.lean) | **非首个**,lefttosolve2/open-math-agents 里 gdyan2022 的证明在先(方法不同);Palomar 和上游尚无登记 |
@@ -48,7 +49,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT8.md](mined/other/REPORT8.md) 是最新一轮,自动查重脚本在 `mined/other/scripts/`
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT9.md](mined/other/REPORT9.md) 是最新一轮,自动查重脚本在 `mined/other/scripts/`
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
@@ -62,7 +63,7 @@ scp X.lean 186:/data/workspace/wzx/math436/work/
 ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多数约 10 秒,Erdos834ii 约 3 分钟
 ```
 
-原题比快照新时(ParsonsC4Star、Green89Majority、Erdos256Atkinson、Erdos457Upper)改用 [check_overlay.sh](lean436/check_overlay.sh)。
+原题比快照新时(ParsonsC4Star、Green89Majority、Erdos256Atkinson、Erdos457Upper、Erdos1134SeedOne)改用 [check_overlay.sh](lean436/check_overlay.sh)。
 
 `lean436/` 是正式版本:直接 import 上游原题,用 `example : type_of% …` 让 Lean 核对语句一致。
 `mined/` 里的同名文件是最初在 Lean 4.33.1 下写的版本,由 `lean436/port.py` 转换而来。
