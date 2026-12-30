@@ -1,0 +1,5 @@
+DONE n in [2,100000]: primes p <= 1661000 (125402 primes), (n,p) pairs=6256689424, survivors=0, max q-index needed=26 (q=103 at n=32759 p=2), time=346.3s threads=3
+
+real	5m46.313s
+user	17m18.841s
+sys	0m0.025s

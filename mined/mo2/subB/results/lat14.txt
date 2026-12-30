@@ -1,0 +1,25 @@
+m=2 lattices=1 (OEIS 1) candidates=1  min Phi=1.000000000000 (|M|=1,|P|=1)  min non-Boolean Phi=1000000000000000052504760255204420248704468581108159154915854115511802457988908195786371375080447864043704443832883878176942523235360430575644792184786706982848387200926575803737830233794788090059368953234970799945081119038967640880074652742780142494579258788820056842838115669472196386865459400540160.000000000000 (|M|=0,|P|=0)  #Phi<1: 0  #Phi<1.07: 1  #<1.1: 1  #<1.2: 1  time=0.0s
+m=3 lattices=1 (OEIS 1) candidates=2  min Phi=1.060660171780 (|M|=2,|P|=2)  min non-Boolean Phi=1.060660171780 (|M|=2,|P|=2)  #Phi<1: 0  #Phi<1.07: 1  #<1.1: 1  #<1.2: 1  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0,1}]
+m=4 lattices=2 (OEIS 2) candidates=4  min Phi=1.000000000000 (|M|=2,|P|=2)  min non-Boolean Phi=1.166666666667 (|M|=3,|P|=3)  #Phi<1: 0  #Phi<1.07: 1  #<1.1: 1  #<1.2: 2  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0,1} 3:{0,1,2}]
+m=5 lattices=5 (OEIS 5) candidates=14  min Phi=1.060660171780 (|M|=3,|P|=3)  min non-Boolean Phi=1.060660171780 (|M|=3,|P|=3)  #Phi<1: 0  #Phi<1.07: 1  #<1.1: 1  #<1.2: 2  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0,1,2} 4:{0,1,2,3}]
+m=6 lattices=15 (OEIS 15) candidates=56  min Phi=1.166666666667 (|M|=3,|P|=3)  min non-Boolean Phi=1.166666666667 (|M|=3,|P|=3)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 2  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0,2} 4:{0,1,2} 5:{0,1,2,3,4}]
+m=7 lattices=53 (OEIS 53) candidates=249  min Phi=1.178511301978 (|M|=3,|P|=3)  min non-Boolean Phi=1.178511301978 (|M|=3,|P|=3)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 1  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0,1} 4:{0,2} 5:{0,1,2} 6:{0,1,2,3,4,5}]
+m=8 lattices=222 (OEIS 222) candidates=1222  min Phi=1.000000000000 (|M|=3,|P|=3)  min non-Boolean Phi=1.281250000000 (|M|=4,|P|=4)  #Phi<1: 0  #Phi<1.07: 1  #<1.1: 1  #<1.2: 1  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0,1} 4:{0,2} 5:{0,1,2} 6:{0,1,2,3,4,5} 7:{0,1,2,3,4,5,6}]
+m=9 lattices=1078 (OEIS 1078) candidates=6758  min Phi=1.082757258692 (|M|=4,|P|=4)  min non-Boolean Phi=1.082757258692 (|M|=4,|P|=4)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 1  #<1.2: 1  time=0.0s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,1,2} 5:{0,1,3} 6:{0,2,3} 7:{0,1,2,3,4,5,6} 8:{0,1,2,3,4,5,6,7}]
+m=10 lattices=5994 (OEIS 5994) candidates=41587  min Phi=1.237500000000 (|M|=5,|P|=5)  min non-Boolean Phi=1.237500000000 (|M|=5,|P|=5)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 0  time=0.3s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,1,2} 5:{0,1,3} 6:{0,2,3} 7:{0,1,2,3,4,5,6} 8:{0,1,2,3,4,5,6,7} 9:{0,1,2,3,4,5,6,7,8}]
+m=11 lattices=37622 (OEIS 37622) candidates=284278  min Phi=1.458407736197 (|M|=5,|P|=5)  min non-Boolean Phi=1.458407736197 (|M|=5,|P|=5)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 0  time=2.4s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,1,2} 5:{0,1,3} 6:{0,2,3} 7:{0,2,3,6} 8:{0,1,2,3,4,5,6} 9:{0,1,2,3,4,5,6,7,8} 10:{0,1,2,3,4,5,6,7,8,9}]
+m=12 lattices=262776 (OEIS 262776) candidates=2141371  min Phi=1.500000000000 (|M|=4,|P|=4)  min non-Boolean Phi=1.500000000000 (|M|=4,|P|=4)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 0  time=20.2s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,2} 5:{0,3} 6:{0,2,3} 7:{0,1,2,4} 8:{0,1,3,5} 9:{0,2,3,4,6} 10:{0,2,3,5,6} 11:{0,1,2,3,4,5,6,7,8,9,10}]
+m=13 lattices=2018305 (OEIS 2018305) candidates=17615663  min Phi=1.502601910021 (|M|=4,|P|=4)  min non-Boolean Phi=1.502601910021 (|M|=4,|P|=4)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 0  time=186.4s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,3} 5:{0,1,2} 6:{0,1,3} 7:{0,2,3} 8:{0,1,2,5} 9:{0,1,3,4,6} 10:{0,2,3,4,7} 11:{0,1,2,3,5,6,7} 12:{0,1,2,3,4,5,6,7,8,9,10,11}]
+m=14 lattices=16873364 (OEIS 16873364) candidates=156942694  min Phi=1.375000000000 (|M|=4,|P|=4)  min non-Boolean Phi=1.375000000000 (|M|=4,|P|=4)  #Phi<1: 0  #Phi<1.07: 0  #<1.1: 0  #<1.2: 0  time=1852.6s
+   best non-Boolean lattice (element: elements below it): [0:{} 1:{0} 2:{0} 3:{0} 4:{0,2} 5:{0,3} 6:{0,1,2} 7:{0,1,3} 8:{0,2,3} 9:{0,1,2,4,6} 10:{0,1,3,5,7} 11:{0,2,3,4,5,8} 12:{0,1,2,3,6,7,8} 13:{0,1,2,3,4,5,6,7,8,9,10,11,12}]

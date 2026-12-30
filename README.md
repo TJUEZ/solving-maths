@@ -14,8 +14,10 @@
 | Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | **反例非首个**:[Botnet 讨论帖](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) 2026-09-07 已公布同一个反例(四个 1、一个 2)和 Lean 证明,并称已发邮件给出题人(我们 12-25 独立得到,12-26 才查到;未编译核对对方的证明)。我们新增的是一整族反例,未发现先例:对每个 m ≥ 1,都有起点写出 1 到 m−1 却永远写不出 m。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明(我们 2026-12-25 12:07 UTC 公开)。之后又有两个完整 Lean 证明:n1ghtr1der365 自己的(提交时间 2026-12-25 23:11 UTC)和 [raidwaleed](https://github.com/raidwaleed/ballantine-beck-merca-conj1)(2026-12-28),我们都没有编译核对 |
 | 完美 1-因子分解(Kotzig 猜想的两个已知无穷族):p 为奇素数时 K_{2p} 和 K_{p+1} 都有完美 1-因子分解 | [PerfectOneFactorization](lean436/PerfectOneFactorization.lean) | **K_{2p}:未发现先例**(2026-12-27 查)。2026-12-30 经用户同意向上游提交了压缩版证明 [PR #13034](https://github.com/google-deepmind/formal-conjectures/pull/13034)。**K_{p+1}:非首个**,[trureturing](https://github.com/the-omega-institute/trureturing/blob/main/D5/S3/ConceptDynamics/GraphColoring/OddPrimePerfectOneFactorization.lean)(2026-09-06)和 [unsolved-science #1324](https://github.com/Okidoki9903/unsolved-science/pull/1324)(2026-11-30)更早,陈述形式不同,我们没有编译核对。猜想本身仍未解决 |
+| **Erdős #644 的 r = 6 情形**(Erdős–Fon-Der-Flaass–Kostochka–Tuza 1992):若一族 k 元集合中任意 6 个都能被 2 个点同时碰到,则整族能被 k 个点碰到,且 k 不能再小(上游语句 `r_eq_six`,对所有 k ≥ 2) | [Erdos644R6](lean436/Erdos644R6.lean) | **未发现先例**(2026-12-30 查)。定理属于 1992 年的论文,但原文证明我们查不到;k 为奇数的论证是我们自己重建的,见 [REPORT10](mined/other/REPORT10.md)。下界和 k 为偶数的情形改编自 open-math-agents(Apache-2.0,文件头已注明),它只证明了 k ≤ f(k,6) ≤ 2⌈k/2⌉。lean-genius 有同一陈述但留着 sorry。除 186 外,还用 GitHub Actions 独立编译核对 |
 | Parsons 定理(1975,Erdős #552 的已知情形):q = 1 或素数幂时,四边形对星图的 Ramsey 数 R(C₄, K_{1,q²+1}) = q²+q+2 | [ParsonsC4Star](lean436/ParsonsC4Star.lean) | **未发现先例**(2026-12-27 查)。最接近的是 [tunaovul](https://github.com/tunaovul/erdos552-parsons-palomar) 的 q² 情形,它写明不含 q²+1。#552 本身仍未解决 |
 | Green 第 89 题的一个已知下界(Iyer–Whitmeyer):对"多数集",要让密度稳定,子空间的余维数至少是 c/ε | [Green89Majority](lean436/Green89Majority.lean) | **数学内容已有先例**:[formal-papers-2023](https://github.com/google-deepmind/formal-papers-2023) 的 `lemma32_majority_lower`(2026-12-05)证明了同一结论的傅里叶写法(我们没有编译核对);针对上游这条语句的直接证明未发现(2026-12-27 查)。第 89 题本身仍未解决 |
+| Green 第 8 题的定性版本(Green 2005 推论 1.6):x+y=z 的解很少的集合,删去很少的元素就能变成无和集 | [Green8Qualitative](lean436/Green8Qualitative.lean) | 针对上游这条语句的证明**未发现先例**(2026-12-30 查);**数学内容已有 Lean 先例**:ChironTheCentaur/formal-conjectures-proofs 和 open-math-agents 各有一个 `schur_removal` 引理(在证明别的问题时用到)。我们的论证不同,没有用它们的代码 |
 | Erdős #256 的两个已知上界:Atkinson(1961)log f(n) ≪ √n·log n,以及 Erdős–Szekeres(1959)f(n)^(1/n) → 1 | [Erdos256Atkinson](lean436/Erdos256Atkinson.lean) | **更强的结论已有先例**:[lean-aportes](https://github.com/GurdjieffTrader/lean-aportes)(PALOMAR-2026-12-21-000013)已证 Belov–Konyagin 的 (log n)⁴ 上界,这两条都可由它推出(我们没有编译核对)。直接针对这两条语句的证明未发现(2026-12-28 查) |
 | Erdős #1134 的 Klarner 原始版本:从 1 出发、反复做 x→2x、3x+2、6x+3 得到的数集,自然密度为 0(上游 12-29 新增的语句 `klarner_seed_one`) | [Erdos1134SeedOne](lean436/Erdos1134SeedOne.lean) | **未发现先例**(2026-12-30 查)。数学来自 Kalmynin 的论文;Lean 证明改编自 [KitaKen1](https://github.com/KitaKen1/erdos-1134-lean) 对从 0 出发版本的证明(Apache-2.0),新增的是处理起点 1 这个多出来的点 |
 | Erdős #457 的已知上界:q(n, log n) ≤ (1+o(1))(log n)²(q 是不整除 (n+1)⋯(n+log n) 的最小素数;上游 12-29 新增的语句) | [Erdos457Upper](lean436/Erdos457Upper.lean) | **未发现先例**(2026-12-30 查)。数学是一行的已知论证,用到 Mathlib 已有的素数定理 |
@@ -30,11 +32,12 @@
 未解决题的尝试:OEIS A001146 Hasler 猜想,[部分结果](oeis1146/A1146Partial.lean)(解必为偶数、4∣k 或 5∣k,把猜想等价化为"解都是 2 的幂",
 并计算验证到 10¹⁰),见 [notes](oeis1146/notes.md)。猜想本身仍未解决。
 
-深挖未解决的悬赏题(Erdős 930、1108),思路和卡点见 [mined/deep](mined/deep/README.md),尚无结果。1108 另做了电脑搜索:阶乘之和里的平方数,搜索范围从 2006 年的 48! 推到 87!(立方、5/7/11/13 次方同样到 87!),没有找到新的,见 [mined/deep/fsum](mined/deep/fsum/README.md)。这只是证据,不是证明。
+深挖未解决的悬赏题(Erdős 930、1108),思路和卡点见 [mined/deep](mined/deep/README.md),尚无结果。1108 另做了电脑搜索:阶乘之和里的平方数,搜索范围从 2006 年的 48! 推到 87!(立方、5/7/11/13 次方同样到 87!),没有找到新的;另把 17 到 337 的所有素数次方查到 71!,也没有新的,所以 71! 以下能写成不同阶乘之和的完全幂(任意次方)全是已知的那几个。见 [mined/deep/fsum](mined/deep/fsum/README.md)。这只是证据,不是证明。
 
 2026-12-29 对上游新收录的 7 道 MathOverflow 未解题做了反例搜索,[都没有找到反例](mined/mo/README.md)(只是证据,题目仍未解决)。
 其中 480370 后来穷举了 6 个元素以内的全部 1519 亿个集族,仍无反例;但查到别人已证明这题与著名的 Frankl 并封闭集猜想等价,
 所以它和 Frankl 猜想一样难,已知结果(12 个元素以内成立)已经覆盖了我们的穷举。
+2026-12-30 又把上游新收录的 124 道 MathOverflow 题分了类,对其中 12 道做了计算搜索(搜索范围都比 MathOverflow 上报告的大),没有找到反例或例子,见 [mined/mo2](mined/mo2/README.md)。
 
 Kimberling 悬赏第 13 题 (3)、(4),[结果](bounty/k13/README.md):前 238 亿 项无反例;换成别的起点,两条都会在很靠后的位置被违反,
 所以不存在对所有起点都成立的证明。两条本身仍未解决。

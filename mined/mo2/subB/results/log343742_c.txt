@@ -1,0 +1,9 @@
+n=49 partitions=173525 non_separable=0 separable_by_exactly_one_class=0 min_separating_classes=3204 universal_classes=0 orthogonality_failures=0 false_collisions=0 threads=2 wall=699.2s
+  best single class separates 173422 of 173525: (4,3,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)   (transition entries 25636820)
+  hardest lambda=(11,10,7,6,5,4,3,2,1) separating_classes=3204, e.g. (19,13,9,5,2,1)
+  hardest lambda=(9,8,7,6,5,4,3,2,2,2,1) separating_classes=3204, e.g. (19,13,9,5,2,1)
+n=50 partitions=204226 non_separable=0 separable_by_exactly_one_class=0 min_separating_classes=7777 universal_classes=0 orthogonality_failures=0 false_collisions=0 threads=2 wall=961.7s
+  best single class separates 204104 of 204226: (3,3,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)   (transition entries 31009544)
+  hardest lambda=(14,11,8,5,4,3,2,1,1,1) separating_classes=7777, e.g. (23,15,7,3,2)
+  hardest lambda=(10,7,6,5,4,3,3,3,2,2,2,1,1,1) separating_classes=7777, e.g. (23,15,7,3,2)
+DONE

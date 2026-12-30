@@ -36,4 +36,8 @@ goes from 48! (2006) to 87!.
 This only adds evidence for the conjecture. It proves nothing about larger numbers.
 
 Since any y^k with k ≥ 2 is a p-th power for each prime p dividing k, this covers every exponent k that has a prime factor ≤ 13.
+
+All other exponents (2026-12-30): `./fsum 1 70 p…` for every prime 17 ≤ p ≤ 337 (four batches, log `allp.err` on 186). Since log₂ 71! < 340,
+this covers every exponent for sums with largest element ≤ 70, i.e. below 71!. Only the trivial 1 = 1! appeared. So every perfect power below 71!
+that is a sum of distinct factorials is one of the known ones (OEIS A051761).
 Powerful numbers are not covered: they are too dense for this window method.

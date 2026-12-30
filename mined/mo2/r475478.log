@@ -1,0 +1,6 @@
+n=14 p=135 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 2.3s total 3.2s
+n=15 p=176 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 4.8s total 7.3s
+n=16 p=231 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 10.0s total 17.5s
+n=17 p=297 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 20.2s total 40.9s
+n=18 p=385 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 41.1s total 102.8s
+n=19 p=490 min coeff over all f(m_lam) = 0; lambdas with a negative coeff: 0; setup 80.1s total 250.5s

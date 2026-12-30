@@ -1,0 +1,16 @@
+n=3: X <= 100 (X^n <= 1000000): 4851 terms with bottom >= 2^n
+  TT/pT/Tp over all pairs: exact TT matches 0, residue-filter survivors pT 0, Tp 0
+  pp/pTp exact for all 50 terms <= 10^36: divisor candidates pp 42516, pTp 506929
+  n=3: SOLUTIONS: []
+n=4: X <= 31 (X^n <= 1000000): 435 terms with bottom >= 2^n
+  TT/pT/Tp over all pairs: exact TT matches 0, residue-filter survivors pT 0, Tp 0
+  pp/pTp exact for all 3 terms <= 10^36: divisor candidates pp 0, pTp 16835
+  n=4: SOLUTIONS: []
+n=5: X <= 19 (X^n <= 2500000): 153 terms with bottom >= 2^n
+  TT/pT/Tp over all pairs: exact TT matches 0, residue-filter survivors pT 0, Tp 0
+  pp/pTp exact for all 0 terms <= 10^36: divisor candidates pp 0, pTp 0
+  n=5: SOLUTIONS: []
+n=7: X <= 8 (X^n <= 2100000): 21 terms with bottom >= 2^n
+  TT/pT/Tp over all pairs: exact TT matches 0, residue-filter survivors pT 0, Tp 0
+  pp/pTp exact for all 0 terms <= 10^36: divisor candidates pp 0, pTp 0
+  n=7: SOLUTIONS: []

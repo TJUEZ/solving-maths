@@ -1,0 +1,1 @@
+DONE n in [1000000000,3000000000) (N=12n+5 up to 35999999993): checked=2000000000 counterexamples=0 max trials=75837677 at N=33533448965 sum trials=327521732438523 direct-finished=3824 time=380.6s threads=1

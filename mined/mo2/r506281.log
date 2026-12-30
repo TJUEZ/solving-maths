@@ -1,0 +1,15 @@
+sanity 2^6*137^2*1931: (True, True)  70: (True, True)  2^10*2081^2*129083: (True, True)  12: (False, False)
+{'k': 13, 'A_pa': 4, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 1641}
+{'k': 14, 'A_pa': 235, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 3070}
+{'k': 15, 'A_pa': 3379, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 5750}
+{'k': 16, 'A_pa': 24, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 10807}
+{'k': 17, 'A_pa': 1644, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 20465}
+{'k': 18, 'A_pa': 112, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 38747}
+{'k': 19, 'A_pa': 1306, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 73726}
+{'k': 20, 'A_pa': 382, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 140531}
+{'k': 21, 'A_pa': 1241, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 268479}
+{'k': 22, 'A_pa': 7852, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 514060}
+{'k': 23, 'A_pa': 845, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 986324}
+{'k': 24, 'A_pa': 3039, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 1894734}
+{'k': 25, 'A_pa': 12294, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 3646665}
+{'k': 26, 'A_pa': 14001, 'A_weird': [], 'B_pa': 0, 'B_weird': [], 'p_count': 7028500}

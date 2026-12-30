@@ -1,0 +1,53 @@
+# Independent check (off our build server) of new proofs against a pinned upstream commit.
+name: verify-new-proofs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'lean436/Erdos644R6.lean'
+      - 'lean436/Green8Qualitative.lean'
+      - '.github/workflows/verify.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Fetch formal-conjectures at commit 9e65053d (2026-12-29)
+        shell: bash
+        run: |
+          git init fc
+          cd fc
+          git remote add origin https://github.com/google-deepmind/formal-conjectures
+          git fetch --depth 1 origin 9e65053d426dfe6967822a57e05a82ccb234c328
+          git checkout FETCH_HEAD
+      - name: Install elan
+        shell: bash
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Get the Mathlib cache
+        working-directory: fc
+        shell: bash
+        run: lake exe cache get
+      - name: Build the upstream statement files
+        working-directory: fc
+        shell: bash
+        run: lake build "FormalConjectures.ErdosProblems.«644»" "FormalConjectures.GreensOpenProblems.«8»"
+      - name: Check the proofs
+        working-directory: fc
+        shell: bash
+        run: |
+          for f in Erdos644R6 Green8Qualitative; do
+            echo "== $f"
+            lake env lean "../repo/lean436/$f.lean" 2>&1 | tee "../$f.log"
+            if grep -q "error" "../$f.log"; then echo "errors in $f"; exit 1; fi
+            if grep -qi "sorry" "../$f.log"; then echo "sorry in $f"; exit 1; fi
+            tr '\n' ' ' < "../$f.log" | grep -Eq "depends on axioms: \[propext, +Classical.choice, +Quot.sound\]" || { echo "unexpected axioms in $f"; exit 1; }
+          done
+          echo "all checks passed"

@@ -1,0 +1,3 @@
+ACCEPT n=18 S(n)=7683
+ACCEPT n=19 S(n)=7683
+DONE n in [1,10000000]: S|P for 2 values of n, undecided=0; reject reasons: small non-diagonal prime=7182487, square factor=860539, cofactor test=1956972; checksum=13647431321487440393; time=164.4s threads=1

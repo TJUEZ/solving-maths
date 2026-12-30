@@ -1,0 +1,13 @@
+n=46 partitions=105558 non_separable=0 separable_by_exactly_one_class=0 min_separating_classes=3944 universal_classes=0 orthogonality_failures=0 false_collisions=0 threads=3 wall=148.2s
+  best single class separates 105428 of 105558: (3,3,3,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)   (transition entries 14313327)
+  hardest lambda=(12,10,8,6,4,2,2,1,1) separating_classes=3944, e.g. (20,14,8,2,2)
+  hardest lambda=(9,7,5,5,4,4,3,3,2,2,1,1) separating_classes=3944, e.g. (20,14,8,2,2)
+n=47 partitions=124754 non_separable=0 separable_by_exactly_one_class=0 min_separating_classes=1364 universal_classes=0 orthogonality_failures=0 false_collisions=0 threads=3 wall=213.3s
+  best single class separates 124662 of 124754: (3,3,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)   (transition entries 17418296)
+  hardest lambda=(11,8,7,6,5,4,3,2,1) separating_classes=1364, e.g. (17,13,9,5,2,1)
+  hardest lambda=(9,8,7,6,5,4,3,2,1,1,1) separating_classes=1364, e.g. (17,13,9,5,2,1)
+n=48 partitions=147273 non_separable=0 separable_by_exactly_one_class=0 min_separating_classes=5192 universal_classes=0 orthogonality_failures=0 false_collisions=0 threads=3 wall=342.8s
+  best single class separates 147158 of 147273: (4,3,3,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)   (transition entries 21155880)
+  hardest lambda=(14,9,8,5,4,3,2,1,1,1) separating_classes=5192, e.g. (23,13,7,3,2)
+  hardest lambda=(10,7,6,5,4,3,3,3,2,1,1,1,1,1) separating_classes=5192, e.g. (23,13,7,3,2)
+DONE

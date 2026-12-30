@@ -1,0 +1,9 @@
+X=1000000000000000 B=1000002 primes(1 mod 6)=39231
+SOLUTION z=0 (t=1, e=0)
+SOLUTION z=2 (t=3, e=1)
+SOLUTION z=23 (t=24, e=1)
+done X=1000000000000000 candidates t=90718286 solutions printed=3
+
+real	2m37.043s
+user	41m51.583s
+sys	0m0.084s
