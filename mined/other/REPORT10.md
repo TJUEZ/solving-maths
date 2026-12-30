@@ -102,5 +102,11 @@ FormalConjecturesForMathlib files go into a private overlay, never into `work/ov
 ## Next
 
 - Upstream: scan commits after 9e65053d.
-- Erdős 644 odd-k write-up could go to Palomar or an upstream PR (872 lines, so Palomar route); needs the user's decision.
+- Erdős 644: with the user's approval, submitted to Palomar on 2026-12-30 (submission `6ausxvs0x9eg`). The package is the orphan branch
+  [palomar-erdos644-r6](https://github.com/TJUEZ/solving-maths/tree/palomar-erdos644-r6), commit 42fd894b: `Erdos644Challenge.lean` (definitions and
+  statement copied verbatim from upstream, imports only Mathlib), `Erdos644Solution.lean` (the proof as a Lean module), `formalization.yaml`, `comparator.json`.
+  Before intake: compiled on 186 (identical `pp.all` statement output from Challenge, Solution and upstream 9e65053d), and Palomar's reusable preflight workflow
+  passed ([run 52762555244](https://github.com/TJUEZ/solving-maths/actions/runs/52762555244), status pass, no warnings). Palomar's own verification passed
+  13:57 UTC. Registration needs the user's decision after reading the review. Palomar has registered no entry since 2026-12-25, so this may wait.
+  An upstream PR can only link the proof once a registry entry exists.
 - Remaining feasible-but-precedented items: Erdős 169 Gerver lower bound.
