@@ -1,0 +1,134 @@
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 644 for six members: f(k, 6) = k for every k ≥ 2"
+  description: >-
+    Let f(k, r) be the largest transversal number of a k-uniform family of sets in which every subfamily of at
+    most r members can be met by two points (Erdős Problem 644). Erdős, Fon-Der-Flaass, Kostochka and Tuza (1992)
+    proved f(k, 6) = k for every k ≥ 2. This is a complete Lean proof of that theorem, for families of any size
+    on any type. The lower bound (all k-subsets of a (2k - 1)-set) and the upper bound for even k are taken from
+    an earlier Lean proof of k ≤ f(k, 6) ≤ 2⌈k/2⌉ in open-math-agents. The upper bound for odd k is new in Lean,
+    and its argument was found without access to the 1992 paper. In a counterexample, every k-subset of the union
+    of two disjoint members must itself be a member. An explicit design of six such k-sets with no two-point
+    transversal then gives a contradiction. The statement and definitions are copied from
+    google-deepmind/formal-conjectures. The audience is researchers in extremal set theory working on transversals
+    of hypergraphs with local covering conditions, where the case r = 7 of the same problem is open and actively
+    studied.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05D15"]
+
+sources:
+  - title: "Small transversals in uniform hypergraphs"
+    authors:
+      - "P. Erdős"
+      - "D. Fon-Der-Flaass"
+      - "A. V. Kostochka"
+      - "Zs. Tuza"
+    type: "paper"
+    location: "Siberian Adv. Math. (1992), 82-88"
+    relationship: "independently-proves"
+    note: >-
+      Source of the theorem f(k, 6) = k for k ≥ 2, as reported by erdosproblems.com, formal-conjectures and the
+      2026 preprint of Hashimoto listed below. We could not obtain this paper, so the proof here does not follow
+      it. The argument for odd k was found without it. The lower bound and the even case are taken from
+      open-math-agents (see related_formalizations), whose relation to this paper we do not know.
+    author_endorsement: "not-contacted"
+  - title: "Erdős Problem #644"
+    authors:
+      - "T. F. Bloom"
+    id: "https://www.erdosproblems.com/644"
+    type: "other"
+    location: "Problem page, accessed 30 December 2026"
+    relationship: "background"
+    note: >-
+      Page of the Erdős problems database. It states the problem and attributes f(k, 6) = k, together with the
+      values for r = 3, 4 and 5, to Erdős, Fon-Der-Flaass, Kostochka and Tuza.
+    author_endorsement: "not-contacted"
+  - title: "Bounds and exact values for 2-transversals in uniform hypergraphs with property (7, 2)"
+    authors:
+      - "Katsutoshi Hashimoto"
+    id: "https://doi.org/10.5281/zenodo.25223344"
+    type: "paper"
+    location: "Section 1, display (1); preprint dated 15 December 2026"
+    relationship: "background"
+    note: >-
+      Restates the values found by Erdős, Fon-Der-Flaass, Kostochka and Tuza, including f(k, 6) = k for k ≥ 2.
+      It uses the convention of this formalization: property (r, 2) is required of every finite subfamily with at
+      most r members.
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/blob/34a5a2858e1cd84c9f91fce6a0b99f997261deb9/proofs/Erdos644.erdos_644.parts.ii.R1.H1.R2.H3.lean"
+    relationship: "builds-on"
+    note: >-
+      Left to Solve, proof contributed by xor2k (Apache-2.0). Proves k ≤ f(k, 6) ≤ 2⌈k/2⌉, hence f(k, 6) ~ k and
+      the exact value for even k. The lemmas six_small, six_lower and six_cover are copied from it (private lemma
+      changed to theorem, one line rewrapped). The odd case and the exact statement are new here.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/9e65053d426dfe6967822a57e05a82ccb234c328/FormalConjectures/ErdosProblems/644.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the statement erdos_644.variants.r_eq_six and, through FormalConjecturesForMathlib, of the
+      definitions Set.HasFiniteTransversal and Hypergraph.subfamilyTransversalBound. All three are copied verbatim.
+      Only the docstrings are expanded and the attributes are dropped. The proof there is sorry.
+  - id: "https://github.com/rjwalters/lean-genius/blob/98630041efbcca1a31cee1c2aca8c035c2e9af57/proofs/Proofs/Erdos644Problem.lean"
+    relationship: "other"
+    note: "States f(k, 6) = k (theorem f_k_6, with its own definitions) and leaves it as sorry. Nothing was used."
+  - id: "https://github.com/ramuza0113-sketch/erdos-644-transversals-lean4/tree/0c4bdc74609a1fd316e5f970015c21396bfc2919"
+    relationship: "independent"
+    note: >-
+      Hashimoto's Lean development for property (7, 2). Its theorem f_le_self_of_seven_le gives f(k, r) ≤ k for
+      r ≥ 7 and k ≥ 2. That also follows from the present theorem, because f(k, r) is nonincreasing in r. No code
+      was used.
+
+status:
+  scope: >-
+    The exact value f(k, 6) = k for every k ≥ 2, that is, the case r = 6 of Erdős Problem 644. The cases r = 3, 4
+    and 5, the bounds for r = 7 and the open questions of the problem are not treated.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        A coordinating agent ran parallel sub-agents. Scout agents screened unproved statements of formal-conjectures
+        and found that only the odd case of this one was missing in Lean. A prover sub-agent found the odd-case
+        argument and wrote the Lean proof. The coordinator recompiled it, checked the axioms, compared the statement
+        with formal-conjectures, and wrote this package. The maintainer chose the project and decided to submit it,
+        and did not write Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    None known. The definitions and the statement are those of formal-conjectures at commit 9e65053d, copied
+    verbatim. As there and in the recent literature, property (6, 2) is required of every finite subfamily with at
+    most six members, families may be infinite, and members are finite subsets of an arbitrary type V : Type.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: >-
+    No human mathematical review. Correctness rests on the Lean kernel. The two definitions and the statement were
+    printed with pp.all from this Challenge and from formal-conjectures at commit 9e65053d, and the outputs agree.
+
+alignment:
+  namespace: "Erdos644"
+  statements:
+    - source: "f(k, 6) = k for k ≥ 2 (Erdős, Fon-Der-Flaass, Kostochka and Tuza 1992); Erdős Problem 644"
+      lean: "Erdos644.erdos_644.variants.r_eq_six"
+      module: "Erdos644Solution"
+      status: "proved"
+
+acknowledgements: >-
+  xor2k and the Left to Solve contributors for the lower bound and the even case; the Formal Conjectures authors
+  for the statement and the definitions; Mathlib.

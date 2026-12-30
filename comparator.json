@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Erdos644Challenge",
+  "solution_module": "Erdos644Solution",
+  "theorem_names": [
+    "Erdos644.erdos_644.variants.r_eq_six"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

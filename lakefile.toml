@@ -1,0 +1,19 @@
+name = "erdos644_r6"
+version = "0.1.0"
+defaultTargets = ["Erdos644Challenge", "Erdos644Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Erdos644Challenge"
+
+[[lean_lib]]
+name = "Erdos644Solution"
