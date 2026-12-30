@@ -54,7 +54,8 @@ Checks:
   (`Finite.lean`, `Basic.lean`, `Uniform.lean`) are identical to upstream. Recompiled by the coordinator: exit 0, 9 s.
 - `#print axioms Erdos644R6.r_eq_six`: propext, Classical.choice, Quot.sound. No sorry, native_decide or axioms in the file.
 - `example : type_of% @Erdos644.erdos_644.variants.r_eq_six := Erdos644R6.r_eq_six` compiles.
-- Independent compile on GitHub Actions against upstream 9e65053d: `.github/workflows/verify.yml` in this repo.
+- Independent compile on GitHub Actions against upstream 9e65053d (`.github/workflows/verify.yml`): passed, with the same axioms output for both
+  files ([run 52750762635](https://github.com/TJUEZ/solving-maths/actions/runs/52750762635)).
 
 Prior work (2026-12-30): none found. Upstream PRs and issues (only #10604 adding the statements, issues #10602 and #849); Palomar search
 (644, Erdos644, transversal; no entry); code search for `erdos_644.variants.r_eq_six`, `r_eq_six` and `subfamilyTransversalBound` (only upstream and
