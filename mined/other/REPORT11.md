@@ -44,6 +44,16 @@ transversal. That is the same overall plan as ours (REPORT10, steps 3-4); the in
 probably the only design of that shape). They cite open-math-agents, f3rnandomoreno, Ovidio1988 and ramuza0113-sketch, not us. We cannot tell
 whether they saw our repository. No action was taken (contacting them or Palomar needs the owner's decision).
 
+**Update (2026-12-31 13:41 UTC).** With the owner's approval we opened upstream issue
+[google-deepmind/formal-conjectures#13304](https://github.com/google-deepmind/formal-conjectures/issues/13304),
+as CONTRIBUTING asks while a Palomar entry is pending. It links the first public commit (df94c0d, pushed
+2026-12-30 12:33 UTC), the Palomar package (42fd894b) and the Palomar verification run, credits open-math-agents,
+and lists the barislabs repository with its creation time. Before posting we checked that the three upstream files
+behind the statement (`644.lean`, `Hypergraph/Extremal.lean`, `Hypergraph/Finite.lean`) are unchanged from 9e65053d
+to main 384a0d0e, and that nobody had reported an `r_eq_six` proof upstream. At that time the Palomar submission
+was still awaiting review, and the registry had added nothing since PALOMAR-2026-12-25-000244. The PR that adds the
+`formal_proof` link waits for an entry id and a new yes from the owner. Nobody else was contacted.
+
 ## Kourovka 18.1 (main work of this run)
 
 Upstream: `Kourovka.«18.1».kourovka_18_1` (added 2026-12-24, PR #11797), tagged `research solved` on the strength of M. Amiri,
