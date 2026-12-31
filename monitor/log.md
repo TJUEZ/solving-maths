@@ -44,3 +44,13 @@
 - Erdős #389: open → open (Lean)
 - Erdős #396: open → open (Lean)
 - Erdős #727: open → open (Lean)
+
+## 2027-01-01
+
+- Erdős #98: open → open (Lean)
+- Erdős #212: disproved → disproved (Lean)
+- Erdős #373: open → open (Lean)
+- Erdős #439: proved → proved (Lean)
+- Erdős #654: open → open (Lean)
+- Erdős #657: open → open (Lean)
+- Erdős #1081: disproved → disproved (Lean)

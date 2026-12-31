@@ -632,7 +632,7 @@
 "tags": "graph theory"
 },
 "1081": {
-"state": "disproved",
+"state": "disproved (Lean)",
 "tags": "number theory, powerful"
 },
 "1082": {
@@ -1656,7 +1656,7 @@
 "tags": "geometry"
 },
 "212": {
-"state": "disproved",
+"state": "disproved (Lean)",
 "tags": "geometry, distances"
 },
 "213": {
@@ -2368,7 +2368,7 @@
 "tags": "number theory"
 },
 "373": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "number theory, factorials"
 },
 "374": {
@@ -2660,7 +2660,7 @@
 "tags": "number theory"
 },
 "439": {
-"state": "proved",
+"state": "proved (Lean)",
 "tags": "number theory, ramsey theory"
 },
 "44": {
@@ -3616,7 +3616,7 @@
 "tags": "geometry, distances"
 },
 "654": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "geometry, distances"
 },
 "655": {
@@ -3628,7 +3628,7 @@
 "tags": "number theory, additive combinatorics"
 },
 "657": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "geometry, distances"
 },
 "658": {
@@ -5060,7 +5060,7 @@
 "tags": "number theory"
 },
 "98": {
-"state": "open",
+"state": "open (Lean)",
 "tags": "geometry, distances"
 },
 "980": {

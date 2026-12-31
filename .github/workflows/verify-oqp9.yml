@@ -1,0 +1,53 @@
+# Independent check (off our build server) of the Open Quantum Problem 9 proof against the real upstream
+# statement file at a pinned formal-conjectures commit. On 186 the statement had to be compiled from a
+# private overlay (its two new FormalConjecturesForMathlib files are not in the 186 snapshot).
+name: verify-oqp9
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'lean436/OQP9Hiroshima.lean'
+      - '.github/workflows/verify-oqp9.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Fetch formal-conjectures at commit c793c995 (2026-12-31)
+        shell: bash
+        run: |
+          git init fc
+          cd fc
+          git remote add origin https://github.com/google-deepmind/formal-conjectures
+          git fetch --depth 1 origin c793c995a18628dd21dbba6695b32039dde8bf33
+          git checkout FETCH_HEAD
+      - name: Install elan
+        shell: bash
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Get the Mathlib cache
+        working-directory: fc
+        shell: bash
+        run: lake exe cache get
+      - name: Build the upstream statement file
+        working-directory: fc
+        shell: bash
+        run: lake build "FormalConjectures.OpenQuantumProblems.«9»"
+      - name: Check the proof
+        working-directory: fc
+        shell: bash
+        run: |
+          f=OQP9Hiroshima
+          echo "== $f"
+          lake env lean "../repo/lean436/$f.lean" 2>&1 | tee "../$f.log"
+          if grep -q "error" "../$f.log"; then echo "errors in $f"; exit 1; fi
+          if grep -qi "sorry" "../$f.log"; then echo "sorry in $f"; exit 1; fi
+          tr '\n' ' ' < "../$f.log" | grep -Eq "depends on axioms: \[propext, +Classical.choice, +Quot.sound\]" || { echo "unexpected axioms in $f"; exit 1; }
+          echo "all checks passed"
