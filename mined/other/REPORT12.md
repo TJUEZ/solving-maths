@@ -56,7 +56,8 @@ Who wrote what: Part 1 (`key`, `aux_ds`, `core`, pure finite sums) was written b
   in a private overlay (`work/ovq9`, see [lean436/check_ovq9.sh](../../lean436/check_ovq9.sh)): the two library files verbatim under
   module paths `OvQ9.*`, and `9.lean` verbatim plus two import lines.
 - Independent check: GitHub Actions workflow [verify-oqp9.yml](../../.github/workflows/verify-oqp9.yml) compiles the proof against the
-  unmodified upstream files at c793c995.
+  unmodified upstream files at c793c995. Run [53041372432](https://github.com/TJUEZ/solving-maths/actions/runs/53041372432)
+  (2026-12-31 21:30 UTC, commit 7638cc4): success, `'OQP9.main' depends on axioms: [propext, Classical.choice, Quot.sound]`.
 
 ### Prior work (checked 2027-01-01, about 05:00-06:30 UTC)
 
