@@ -14,7 +14,7 @@
 | Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | **反例非首个**:[Botnet 讨论帖](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) 2026-09-07 已公布同一个反例(四个 1、一个 2)和 Lean 证明,并称已发邮件给出题人(我们 12-25 独立得到,12-26 才查到;未编译核对对方的证明)。我们新增的是一整族反例,未发现先例:对每个 m ≥ 1,都有起点写出 1 到 m−1 却永远写不出 m。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明(我们 2026-12-25 12:07 UTC 公开)。之后又有两个完整 Lean 证明:n1ghtr1der365 自己的(提交时间 2026-12-25 23:11 UTC)和 [raidwaleed](https://github.com/raidwaleed/ballantine-beck-merca-conj1)(2026-12-28),我们都没有编译核对 |
 | 完美 1-因子分解(Kotzig 猜想的两个已知无穷族):p 为奇素数时 K_{2p} 和 K_{p+1} 都有完美 1-因子分解 | [PerfectOneFactorization](lean436/PerfectOneFactorization.lean) | **K_{2p}:未发现先例**(2026-12-27 查)。2026-12-30 经用户同意向上游提交了压缩版证明 [PR #13034](https://github.com/google-deepmind/formal-conjectures/pull/13034)。**K_{p+1}:非首个**,[trureturing](https://github.com/the-omega-institute/trureturing/blob/main/D5/S3/ConceptDynamics/GraphColoring/OddPrimePerfectOneFactorization.lean)(2026-09-06)和 [unsolved-science #1324](https://github.com/Okidoki9903/unsolved-science/pull/1324)(2026-11-30)更早,陈述形式不同,我们没有编译核对。猜想本身仍未解决 |
-| **Erdős #644 的 r = 6 情形**(Erdős–Fon-Der-Flaass–Kostochka–Tuza 1992):若一族 k 元集合中任意 6 个都能被 2 个点同时碰到,则整族能被 k 个点碰到,且 k 不能再小(上游语句 `r_eq_six`,对所有 k ≥ 2) | [Erdos644R6](lean436/Erdos644R6.lean) | **未发现先例**(2026-12-30 查)。定理属于 1992 年的论文,但原文证明我们查不到;k 为奇数的论证是我们自己重建的,见 [REPORT10](mined/other/REPORT10.md)。下界和 k 为偶数的情形改编自 open-math-agents(Apache-2.0,文件头已注明),它只证明了 k ≤ f(k,6) ≤ 2⌈k/2⌉。lean-genius 有同一陈述但留着 sorry。除 186 外,还用 GitHub Actions 独立编译核对。2026-12-30 经用户同意投到 Palomar(投稿 `6ausxvs0x9eg`,投稿包在分支 [palomar-erdos644-r6](https://github.com/TJUEZ/solving-maths/tree/palomar-erdos644-r6),提交 42fd894b;Palomar 的机器检查已通过,等审查;登记前还要用户再确认) |
+| **Erdős #644 的 r = 6 情形**(Erdős–Fon-Der-Flaass–Kostochka–Tuza 1992):若一族 k 元集合中任意 6 个都能被 2 个点同时碰到,则整族能被 k 个点碰到,且 k 不能再小(上游语句 `r_eq_six`,对所有 k ≥ 2) | [Erdos644R6](lean436/Erdos644R6.lean) | **未发现先例**(2026-12-30 查)。定理属于 1992 年的论文,但原文证明我们查不到;k 为奇数的论证是我们自己重建的,见 [REPORT10](mined/other/REPORT10.md)。下界和 k 为偶数的情形改编自 open-math-agents(Apache-2.0,文件头已注明),它只证明了 k ≤ f(k,6) ≤ 2⌈k/2⌉。lean-genius 有同一陈述但留着 sorry。除 186 外,还用 GitHub Actions 独立编译核对。2026-12-30 经用户同意投到 Palomar(投稿 `6ausxvs0x9eg`,投稿包在分支 [palomar-erdos644-r6](https://github.com/TJUEZ/solving-maths/tree/palomar-erdos644-r6),提交 42fd894b;Palomar 的机器检查已通过,等审查;登记前还要用户再确认)。**之后**:[barislabs](https://github.com/barislabs/erdos-644-transversals) 在我们公开约 8 小时后(12-30 20:30 UTC)发布了同一陈述的 Lean 证明,总体思路相同、所用区组设计同构,没有引用我们,也备好了 Palomar 投稿材料,见 [REPORT11](mined/other/REPORT11.md) |
 | Parsons 定理(1975,Erdős #552 的已知情形):q = 1 或素数幂时,四边形对星图的 Ramsey 数 R(C₄, K_{1,q²+1}) = q²+q+2 | [ParsonsC4Star](lean436/ParsonsC4Star.lean) | **未发现先例**(2026-12-27 查)。最接近的是 [tunaovul](https://github.com/tunaovul/erdos552-parsons-palomar) 的 q² 情形,它写明不含 q²+1。#552 本身仍未解决 |
 | Green 第 89 题的一个已知下界(Iyer–Whitmeyer):对"多数集",要让密度稳定,子空间的余维数至少是 c/ε | [Green89Majority](lean436/Green89Majority.lean) | **数学内容已有先例**:[formal-papers-2023](https://github.com/google-deepmind/formal-papers-2023) 的 `lemma32_majority_lower`(2026-12-05)证明了同一结论的傅里叶写法(我们没有编译核对);针对上游这条语句的直接证明未发现(2026-12-27 查)。第 89 题本身仍未解决 |
 | Green 第 8 题的定性版本(Green 2005 推论 1.6):x+y=z 的解很少的集合,删去很少的元素就能变成无和集 | [Green8Qualitative](lean436/Green8Qualitative.lean) | 针对上游这条语句的证明**未发现先例**(2026-12-30 查);**数学内容已有 Lean 先例**:ChironTheCentaur/formal-conjectures-proofs 和 open-math-agents 各有一个 `schur_removal` 引理(在证明别的问题时用到)。我们的论证不同,没有用它们的代码 |
@@ -28,6 +28,12 @@
 | Sands–Sauer–Woodrow:两色情形 | [SSW2](lean436/SSW2.lean) | 可由已登记的 Shen 定理(PR #11361)直接推出 |
 | WOWII 图论猜想 28、128、326 | [28](lean436/WOWII28.lean) [128](lean436/WOWII128.lean) [326](lean436/WOWII326.lean) | **非首个**,GurdjieffTrader/lean-aportes 更早 |
 | Erdős #834 (i)、(ii) | [i](erdos834/Erdos834i.lean) [ii](erdos834/Erdos834ii.lean) | **非首个** |
+
+**Kourovka 18.1**(任何 n 阶有限群能否一一对应到 n 阶循环群,使每个元素的阶整除对应元素的阶;上游标为"已解决"),[详情](kourovka181/README.md):
+2026-12-31 发现被引为解答的论文(Amiri,J. Pure Appl. Algebra 2024)**证明有错**:按 arXiv 最新版,两个核心中间定理本身不成立,反例分别是 SL(2,3) 和 A₄(脚本可复查,未发现先例)。
+命题很可能仍然成立(电脑在 141 个群上验证),但一般情形现在没有有效证明。我们用 Lean 证明了能证的部分:
+原题等价于一个计数不等式(Hall 婚配定理),以及**所有元素的阶都是素数幂的群**满足该命题(含 A₅、A₆ 等非可解群,未发现先例;其中用到的 Frobenius 定理改编自 open-math-agents)。
+是否通知上游或原作者,需要仓库主人决定。
 
 未解决题的尝试:OEIS A001146 Hasler 猜想,[部分结果](oeis1146/A1146Partial.lean)(解必为偶数、4∣k 或 5∣k,把猜想等价化为"解都是 2 的幂",
 并计算验证到 10¹⁰),见 [notes](oeis1146/notes.md)。猜想本身仍未解决。
@@ -54,7 +60,8 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `erdos834/`:证明;`gen.py` 生成第 (ii) 部分的文件
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT10.md](mined/other/REPORT10.md) 是最新一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
+- `kourovka181/`:Kourovka 18.1 的审查报告、反例脚本和 Lean 部分结果
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT11.md](mined/other/REPORT11.md) 是最新一轮报告,[REPORT10.md](mined/other/REPORT10.md) 是上一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研

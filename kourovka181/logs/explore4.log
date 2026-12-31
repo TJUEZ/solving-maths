@@ -1,0 +1,72 @@
+S3                     n=    6  Y_p: {2: True, 3: False}
+S4                     n=   24  Y_p: {2: False, 3: False}
+A4                     n=   12  Y_p: {2: False, 3: True}
+Dic8                   n=    8  Y_p: {2: True}
+Dic12                  n=   12  Y_p: {2: True, 3: False}
+Dic20                  n=   20  Y_p: {2: True, 5: False}
+Dic24                  n=   24  Y_p: {2: True, 3: False}
+D12                    n=   12  Y_p: {2: True, 3: False}
+D30                    n=   30  Y_p: {2: True, 3: False, 5: False}
+SL(2,3)                n=   24  Y_p: {2: False, 3: True}
+GL(2,3)                n=   48  Y_p: {2: False, 3: False}
+Dic8 x C3              n=   24  Y_p: {2: True, 3: True}
+Dic8 x C5              n=   40  Y_p: {2: True, 5: True}
+Dic8 x C15             n=  120  Y_p: {2: True, 3: True, 5: True}
+SL(2,3) x C5           n=  120  Y_p: {2: False, 3: True, 5: True}
+C2 x C2 x C3           n=   12  Y_p: {2: True, 3: True}
+AGL1(7)_3              n=   21  Y_p: {3: True, 7: False}
+AGL1(7)_6              n=   42  Y_p: {2: True, 3: True, 7: False}
+AGL1(11)_5             n=   55  Y_p: {5: True, 11: False}
+AGL1(11)_10            n=  110  Y_p: {2: True, 5: True, 11: False}
+AGL1(13)_3             n=   39  Y_p: {3: True, 13: False}
+AGL1(13)_12            n=  156  Y_p: {2: True, 3: True, 13: False}
+AGL1(8)_7              n=   56  Y_p: {2: False, 7: True}
+AGL1(9)_8              n=   72  Y_p: {2: True, 3: False}
+AGL1(16)_15            n=  240  Y_p: {2: False, 3: True, 5: True}
+AGL1(31)_15            n=  465  Y_p: {3: True, 5: True, 31: False}
+AGL1(7)_3 x C2         n=   42  Y_p: {2: True, 3: True, 7: False}
+AGL1(7)_3 x C5         n=  105  Y_p: {3: True, 5: True, 7: False}
+AGL1(5)_4 x C3         n=   60  Y_p: {2: True, 3: True, 5: False}
+C9:C3(r=4)             n=   27  Y_p: {3: True}
+C9:C6(r=2)             n=   54  Y_p: {2: True, 3: False}
+C16:C2(r=7)            n=   32  Y_p: {2: True}
+C16:C2(r=9)            n=   32  Y_p: {2: True}
+C21:C3(r=4)            n=   63  Y_p: {3: True, 7: False}
+C63:C3(r=4)            n=  189  Y_p: {3: True, 7: False}
+S3 x S3                n=   36  Y_p: {2: True, 3: False}
+S3 x C5                n=   30  Y_p: {2: True, 3: False, 5: True}
+S4 x C5                n=  120  Y_p: {2: False, 3: False, 5: True}
+A4 x C5                n=   60  Y_p: {2: False, 3: True, 5: True}
+A4 x C7                n=   84  Y_p: {2: False, 3: True, 7: True}
+Dic12 x C5             n=   60  Y_p: {2: True, 3: False, 5: True}
+A5                     n=   60  Y_p: {2: False, 3: False, 5: False}
+S5                     n=  120  Y_p: {2: False, 3: False, 5: False}
+SL(2,5)                n=  120  Y_p: {2: False, 3: False, 5: False}
+A5 x C2                n=  120  Y_p: {2: False, 3: False, 5: False}
+A5 x C3                n=  180  Y_p: {2: False, 3: False, 5: False}
+A5 x C4                n=  240  Y_p: {2: False, 3: False, 5: False}
+A5 x C5                n=  300  Y_p: {2: False, 3: False, 5: False}
+A5 x C6                n=  360  Y_p: {2: False, 3: False, 5: False}
+A5 x C7                n=  420  Y_p: {2: False, 3: False, 5: False, 7: True}
+A5 x C2 x C2           n=  240  Y_p: {2: False, 3: False, 5: False}
+A5 x S3                n=  360  Y_p: {2: False, 3: False, 5: False}
+SL(2,5) x C3           n=  360  Y_p: {2: False, 3: False, 5: False}
+SL(2,5) x C7           n=  840  Y_p: {2: False, 3: False, 5: False, 7: True}
+S5 x C3                n=  360  Y_p: {2: False, 3: False, 5: False}
+PSL(2,7)               n=  168  Y_p: {2: False, 3: False, 7: False}
+PGL(2,7)               n=  336  Y_p: {2: False, 3: False, 7: False}
+SL(2,7)                n=  336  Y_p: {2: False, 3: False, 7: False}
+PSL(2,7) x C2          n=  336  Y_p: {2: False, 3: False, 7: False}
+PSL(2,7) x C3          n=  504  Y_p: {2: False, 3: False, 7: False}
+PSL(2,7) x C5          n=  840  Y_p: {2: False, 3: False, 5: True, 7: False}
+PSL(2,8)               n=  504  Y_p: {2: False, 3: False, 7: False}
+PSL(2,9)               n=  360  Y_p: {2: False, 3: False, 5: False}
+PGL(2,9)               n=  720  Y_p: {2: False, 3: False, 5: False}
+PSL(2,11)              n=  660  Y_p: {2: False, 3: False, 5: False, 11: False}
+PGL(2,11)              n= 1320  Y_p: {2: False, 3: False, 5: False, 11: False}
+PSL(2,13)              n= 1092  Y_p: {2: False, 3: False, 7: False, 13: False}
+PSL(2,17)              n= 2448  Y_p: {2: False, 3: False, 17: False}
+SL(2,9)                n=  720  Y_p: {2: False, 3: False, 5: False}
+A6                     n=  360  Y_p: {2: False, 3: False, 5: False}
+S6                     n=  720  Y_p: {2: False, 3: False, 5: False}
+A7                     n= 2520  Y_p: {2: False, 3: False, 5: False, 7: False}
