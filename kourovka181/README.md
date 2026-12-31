@@ -16,7 +16,7 @@
    arXiv v17 和 v1 也被同样的例子否定。**我们拿不到期刊版原文**,只能以 arXiv 版为准。
    查重(2026-12-31):Kourovka 问题集(arXiv:1401.0300v52,2026-12-14)仍写"已解决";引用 Amiri 的论文(Cameron–Dey 2025 等)都直接引用结论;
    MathOverflow 原帖(问题 104183)无人质疑。**未发现先例**指出这些错误。
-2. **命题本身很可能是对的,但一般情形现在没有有效证明。** 电脑在 141 个群上验证成立(最大到 A₁₀、M₁₂、A₅≀C₃;2012 年有人用 GAP 验证过 511 阶以内的全部群)。
+2. **命题本身很可能是对的,但一般情形现在没有有效证明。** 电脑在 141 个群上验证成立(最大到 A₁₀、M₁₂、A₅≀C₃;2012 年有人用 GAP 验证过 511 阶以内的全部群,见 MathOverflow 问题 104183 下 2012-08-29 的评论)。
    能证明的只有特殊情形:可解群(Ladisch 2012)、所有元素的阶都是素数幂的群(见下),以及几条归约(正规 Hall 子群、直积)。
    缺口在:Fitting 子群平凡、且有"阶含两个不同素因子"的元素的非可解群(如 PSL(2,11)、A₇)。详细分析见 [PROOF.md](PROOF.md)(英文)。
 3. **Lean 部分**([K181Partial.lean](K181Partial.lean),671 行,186 上编译通过,无 `sorry`,公理只有 propext、Classical.choice、Quot.sound):
@@ -38,7 +38,12 @@
   PROOF.md 里提到的脚本都在 `scripts/`,日志在 `logs/`。
 - `NOTES_coordinator.md`:协调者最初的思路记录(含一个在 A₅ 上失败的归纳)。
 
-## 需要仓库主人决定的事
+## 对外报告
 
-是否把"证明有错"告诉上游(formal-conjectures 开 issue,建议把状态从 solved 改为 open 或注明只有可解情形)、Amiri 本人、或 Kourovka 问题集编者。
-按规则我们不能自己联系,草稿放在仓库外的 `D:/mathwork/r1231b/drafts/`。
+2026-12-31(UTC 20:46)经用户同意,在上游开了 issue
+[google-deepmind/formal-conjectures#13336](https://github.com/google-deepmind/formal-conjectures/issues/13336):
+列出三个反例(定理 2.7、定理 2.8、引理 2.6(ii)),链接本目录的 `certificates.py` 和 `PROOF.md`,
+说明只看过 arXiv 版,建议把状态改为 open 或注明只有可解等特殊情形。issue 里没有写草稿中"2012 年 GAP 验证到 511 阶"
+一句,因为发 issue 时一时没找到出处;事后查到出处是 MathOverflow 问题 104183 下的评论。
+用户决定不给 Amiri 写信;邮件草稿留在仓库外的 `D:/mathwork/r1231b/drafts/email_amiri_final.md`。
+没有联系 Kourovka 问题集编者。
