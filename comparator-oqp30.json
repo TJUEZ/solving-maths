@@ -1,0 +1,15 @@
+{
+  "challenge_module": "OQP30Challenge",
+  "solution_module": "OQP30Solution",
+  "theorem_names": [
+    "OpenQuantumProblem30.oqp_30.variants.qubit_exact",
+    "OpenQuantumProblem30.oqp_30.variants.exact_fails_dim_three"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

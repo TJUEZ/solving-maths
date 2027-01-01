@@ -1,0 +1,125 @@
+version: "v0.4"
+
+project:
+  name: "Open Quantum Problem 30, single-copy cases: the quantum Birkhoff theorem holds for qubits and fails for qutrits"
+  description: >-
+    Birkhoff's theorem says that every doubly stochastic matrix is a convex combination of permutation matrices.
+    Its quantum analogue asks whether every doubly stochastic quantum channel on d × d complex matrices (completely
+    positive, trace-preserving and unital) is mixed-unitary, that is, a convex combination of unitary conjugations
+    X ↦ U X U†. Landau and Streater (1993) showed that the answer is yes for d = 2 and no for d = 3. This is a
+    complete Lean proof of both statements as formalized in google-deepmind/formal-conjectures (Open Quantum
+    Problem 30, variants qubit_exact and exact_fails_dim_three). For d = 3 the example is the Werner–Holevo channel
+    X ↦ (tr X · 1 − Xᵀ)/2. An explicit linear functional vanishes on it, while its real part on a unitary
+    conjugation X ↦ U X U† is a sum of squares that vanishes only if U is antisymmetric, and antisymmetric 3 × 3
+    matrices are singular. For d = 2 the proof writes the Choi matrix in the magic (quaternion) basis, where the
+    trace-preserving and unital conditions make it a real positive semidefinite matrix, and diagonalizes it with
+    the real spectral theorem. The statement and definitions are copied from formal-conjectures. The audience is
+    researchers in quantum information theory and operator algebras who study unital quantum channels.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["quant-ph", "math.OA"]
+  msc2020: ["81P47", "15B51", "46L07"]
+
+sources:
+  - title: "On Birkhoff's theorem for doubly stochastic completely positive maps of matrix algebras"
+    authors:
+      - "L. J. Landau"
+      - "R. F. Streater"
+    id: "https://doi.org/10.1016/0024-3795(93)90274-R"
+    type: "paper"
+    location: "Linear Algebra Appl. 193 (1993), 107-127"
+    relationship: "independently-proves"
+    note: >-
+      Source of both statements, as attributed by formal-conjectures and by the Open Quantum Problems list. We did
+      not read this paper, and the proofs here were written without it. We do not know whether it uses the same
+      example in dimension 3 or the same argument in dimension 2.
+    author_endorsement: "not-contacted"
+  - title: "Open Quantum Problem 30: Asymptotic version of Birkhoff's theorem"
+    id: "https://oqp.iqoqi.oeaw.ac.at/asymptotic-version-of-birkhoffs-theorem"
+    type: "other"
+    location: "Open Quantum Problems list, IQOQI Vienna; accessed 1 January 2027"
+    relationship: "background"
+    note: >-
+      The problem page. The asymptotic question there was answered negatively by Haagerup and Musat (2011) and is
+      not treated here; the two single-copy statements are the ones formal-conjectures records as its variants.
+    author_endorsement: "not-contacted"
+  - title: "Counterexample to an additivity conjecture for output purity of quantum channels"
+    authors:
+      - "R. F. Werner"
+      - "A. S. Holevo"
+    id: "https://arxiv.org/abs/quant-ph/0203003"
+    type: "paper"
+    location: "arXiv:quant-ph/0203003"
+    relationship: "background"
+    note: "The channel used in dimension 3 is named after this paper. Nothing else was taken from it."
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/374e25f372e307c1ba4b994f8cceec6167619b39/FormalConjectures/OpenQuantumProblems/30.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the statements oqp_30.variants.qubit_exact and oqp_30.variants.exact_fails_dim_three and of the
+      eight definitions they use (Channel, choiMatrix, IsCompletelyPositive, IsTracePreserving, IsUnital,
+      IsDoublyStochastic, unitaryChannel, IsMixedUnitary). All are copied verbatim; only the attributes are
+      dropped. The proofs there are sorry.
+  - id: "https://github.com/LeanPool/lean-pool/blob/037410200b103f0cba9f4f5388c6d128d7317f07/LeanPool/AxQM/Postulates/API/RandomUnitaryChannel.lean"
+    relationship: "other"
+    note: >-
+      Defines random-unitary (mixed-unitary) channels in a different framework and proves that they are unital.
+      Its documentation states that the two Landau–Streater claims are not proved there. Nothing was used.
+
+status:
+  scope: >-
+    The two single-copy statements of Open Quantum Problem 30 as formalized in formal-conjectures: every doubly
+    stochastic channel on M_2(ℂ) is mixed-unitary, and some doubly stochastic channel on M_3(ℂ) is not. The
+    asymptotic question and the variant dim_ge_three (Haagerup and Musat 2011) are not treated.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        A coordinating agent screened statements newly added to formal-conjectures and found no earlier Lean proof
+        of these two. It wrote the dimension-3 proof itself. For dimension 2 it wrote an outline, checked it
+        numerically, and a sub-agent turned the outline into Lean. The coordinator read and recompiled the proof,
+        checked the axioms, compared the statements with formal-conjectures, and wrote this package. The
+        maintainer decided to submit it and did not write Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    None known. The eight definitions and the two statements are those of formal-conjectures at commit 374e25f3,
+    copied verbatim. As there, a channel is any ℂ-linear map on matrices, complete positivity means that the Choi
+    matrix is positive semidefinite, and mixed-unitary means equality, as linear maps, with a finite convex
+    combination of unitary conjugations.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: >-
+    No human mathematical review. Correctness rests on the Lean kernel. The definitions and both statements were
+    printed with pp.all from this Challenge, from the Solution and from formal-conjectures at commit 374e25f3, and
+    the three outputs agree.
+
+alignment:
+  namespace: "OpenQuantumProblem30"
+  statements:
+    - source: "Every doubly stochastic completely positive map of M_2(ℂ) is a convex combination of unitary conjugations (Landau and Streater 1993)"
+      lean: "OpenQuantumProblem30.oqp_30.variants.qubit_exact"
+      module: "OQP30Solution"
+      status: "proved"
+    - source: "Some doubly stochastic completely positive map of M_3(ℂ) is not a convex combination of unitary conjugations (Landau and Streater 1993)"
+      lean: "OpenQuantumProblem30.oqp_30.variants.exact_fails_dim_three"
+      module: "OQP30Solution"
+      status: "proved"
+
+acknowledgements: "The Formal Conjectures authors for the statements and the definitions; Mathlib."
