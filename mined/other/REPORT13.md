@@ -78,7 +78,9 @@ Written by a sub-agent from this outline in about 25 minutes; the coordinator re
   all three exit 0 (5 s, 8 s, 12 s), no errors, no warnings, `#print axioms` gives `[propext, Classical.choice, Quot.sound]`, and
   `example : type_of% @<upstream theorem> := @<our theorem>` checks each statement. No `sorry`, `native_decide`, `axiom`, `set_option`.
 - Independent check: GitHub Actions workflow [verify-0101.yml](../../.github/workflows/verify-0101.yml) compiles the proofs against the
-  unmodified upstream files at 374e25f3.
+  unmodified upstream files at 374e25f3. Run [53113784325](https://github.com/TJUEZ/solving-maths/actions/runs/53113784325) (commit ca81831):
+  success for SoltesDense and OQP30Dim3; run [53115044257](https://github.com/TJUEZ/solving-maths/actions/runs/53115044257)
+  (commit 5a384d8, 2027-01-01 08:46 UTC): success for all three, each `depends on axioms: [propext, Classical.choice, Quot.sound]`.
 
 ## Prior work (checked 2027-01-01, twice: before starting and just before publishing)
 
