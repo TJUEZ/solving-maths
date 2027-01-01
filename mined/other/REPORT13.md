@@ -30,7 +30,7 @@ upstream in the 21 new commits were triaged first, as in REPORT12.
 | `OpenQuantumProblem30.oqp_30`, `oqp_30.variants.dim_ge_three` (Haagerup–Musat 2011) | deep (factorizable maps, von Neumann algebras), out of reach |
 | **`OpenQuantumProblem30.oqp_30.variants.exact_fails_dim_three`** (Landau–Streater 1993) | **proved here** |
 | **`SoltesProblem.soltes_problem.variants.dense`** (Knor–Majstorović–Škrekovski 2018) | **proved here** (by a sub-agent from our outline, checked by us) |
-| `OpenQuantumProblem30.oqp_30.variants.qubit_exact` (Landau–Streater 1993) | being worked on by a sub-agent (see below) |
+| **`OpenQuantumProblem30.oqp_30.variants.qubit_exact`** (Landau–Streater 1993) | **proved here** (by a sub-agent from our outline, checked by us) |
 
 ## Open Quantum Problem 30, d = 3: a doubly stochastic channel that is not mixed-unitary
 
@@ -43,7 +43,22 @@ File: [lean436/OQP30Dim3.lean](../../lean436/OQP30Dim3.lean) (236 lines). The ex
 3. Not mixed-unitary. Let L(Ψ) = Σ_{i,a} (Ψ(E_ii)_{aa} + Ψ(E_ia)_{ai}) (the trace of the Choi matrix against 1 + F; L is ℂ-linear).
    Then L(Φ) = 3 − 3 = 0, while Re L(Ad_U) = ½ Σ_{i,a} |U_ai + U_ia|² ≥ 0. If Φ = Σ_j p_j Ad_{U_j}, some p_j > 0, so U_j + U_jᵀ = 0.
    A 3 × 3 antisymmetric matrix has det U = det Uᵀ = det(−U) = −det U = 0, so U_j is not unitary. Contradiction.
-   This argument is ours; it does not use extreme points of the set of unital channels.
+   This is the usual reason the example works (the Choi matrix lives on the antisymmetric subspace, so every Kraus operator is
+   antisymmetric, hence singular in odd dimension), written with an explicit linear functional; no extreme-point theory is used.
+
+## Open Quantum Problem 30, d = 2: every doubly stochastic qubit channel is mixed-unitary
+
+File: [lean436/OQP30Qubit.lean](../../lean436/OQP30Qubit.lean) (277 lines). Magic-basis proof (outline by the coordinator, checked
+numerically first; Lean by a sub-agent in about an hour; read and recompiled by the coordinator):
+1. J = Choi(T) is PSD; trace preservation and unitality say both partial traces of J are the identity.
+2. Q₀..Q₃ = 1, iσ_x, iσ_y, iσ_z (as 2 × 2 matrices [[0,i],[i,0]], [[0,1],[−1,0]], [[i,0],[0,−i]]); M has columns vec(Q_k), and M Mᴴ = 2·1.
+   For real r, (Σ r_k Q_k)(Σ r_k Q_k)ᴴ = (Σ r_k²)·1, so a real unit vector r gives a unitary Σ r_k Q_k.
+3. G = Mᴴ J M is real (`G_im`, a 16-entry computation using the Hermitian relations and the six partial-trace equations) and PSD,
+   and M G Mᴴ = 4 J, tr G = 2 tr J = 4.
+4. The real spectral theorem gives Re G = R diag(λ) Rᵀ, λ ≥ 0, Σ λ = 4; so J = Σ_s (λ_s/4) vec(U_s) vec(U_s)ᴴ with
+   U_s = Σ_k R_ks Q_k unitary, and T = Σ_s (λ_s/4) Ad_{U_s} because a linear map is determined by its Choi matrix.
+Step 3 is the standard fact that a two-qubit operator whose marginals are both multiples of the identity is real in the magic basis.
+We did not compare the argument with Landau and Streater's paper.
 
 ## Šoltés's problem: dense graphs have no Šoltés vertex
 
@@ -59,8 +74,8 @@ Written by a sub-agent from this outline in about 25 minutes; the coordinator re
 ## Checks
 
 - 186 (Lean 4.36.0): the two upstream statement files (verbatim, from upstream 374e25f3) were compiled into the overlay `work/ov`
-  (`FormalConjectures/Paper/SoltesProblem`, `FormalConjectures/OpenQuantumProblems/30`); then `check_overlay.sh SoltesDense OQP30Dim3`:
-  both exit 0, no errors, no warnings, `#print axioms` gives `[propext, Classical.choice, Quot.sound]`, and
+  (`FormalConjectures/Paper/SoltesProblem`, `FormalConjectures/OpenQuantumProblems/30`); then `check_overlay.sh SoltesDense OQP30Dim3 OQP30Qubit`:
+  all three exit 0 (5 s, 8 s, 12 s), no errors, no warnings, `#print axioms` gives `[propext, Classical.choice, Quot.sound]`, and
   `example : type_of% @<upstream theorem> := @<our theorem>` checks each statement. No `sorry`, `native_decide`, `axiom`, `set_option`.
 - Independent check: GitHub Actions workflow [verify-0101.yml](../../.github/workflows/verify-0101.yml) compiles the proofs against the
   unmodified upstream files at 374e25f3.
