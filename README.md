@@ -11,6 +11,8 @@
 
 | 问题 | 文件 | 先例 |
 |---|---|---|
+| **Open Quantum Problem 30 的三维反例**(Landau–Streater 1993,上游 2026-12-31 新收录,标为已解决):存在一个作用在 3×3 矩阵上的"双随机"量子信道,它不能写成若干个酉变换的概率混合。也就是说,经典的 Birkhoff 定理(双随机矩阵都是置换矩阵的混合)不能直接搬到三维量子情形 | [OQP30Dim3](lean436/OQP30Dim3.lean) | **未发现先例**(2027-01-01 查:上游 issue/PR、Palomar、GitHub 代码搜索、open-math-agents、lean-pool(其文件写明没有证)、QICLean、physlib)。例子是 Werner–Holevo 信道;"不是酉混合"用的是我们自己的短论证:一个线性泛函在这个信道上等于 0,在每个酉变换上都 ≥ 0,等于 0 时酉矩阵只能是反对称的,而 3 阶反对称矩阵的行列式是 0,矛盾。没有用到极点理论。原题比 186 的快照新,用 overlay 编译,另用 GitHub Actions 对上游原文件核对,见 [REPORT13](mined/other/REPORT13.md) |
+| **Šoltés 问题的稠密情形**(Knor–Majstorović–Škrekovski 2018,上游 2026-12-31 新收录):若每个顶点的度数都至少是顶点总数的一半,则删去任何一个顶点都会让 Wiener 指数(所有点对的距离之和)变小,所以这样的图没有"Šoltés 顶点" | [SoltesDense](lean436/SoltesDense.lean) | **未发现先例**(同日查,范围同上;BhavJain07/open-problems-results 有 Šoltés 问题的其他 Lean 文件,但没有这一条)。数学很短:删点后其余点对的距离都不变,只少了与被删点有关的那些距离。证明由子代理按我们给的提纲写成,我们逐行复核并重新编译。Šoltés 问题本身(是否只有 11 个点的圈)仍未解决 |
 | **Open Quantum Problem 9**(Hiroshima 2003,上游 2026-12-31 新收录,标为已解决):满足"约化判据"的二体量子态一定满足"优超判据",即整体的本征值向量被两个局部(约化态)的本征值向量优超 | [OQP9Hiroshima](lean436/OQP9Hiroshima.lean) | **未发现先例**(2027-01-01 查:上游 issue/PR、Palomar、GitHub 代码搜索、open-math-agents、QICLean 等量子信息 Lean 库、网络搜索)。定理是 Hiroshima 2003 年证明的;我们用的矩阵与原文 (20) 式相同,但行和的估计改用一个测试向量(原文用 Douglas 引理和矩阵平方根),并直接补成双随机矩阵,不需要原文的"约化态可逆"化归。"纯求和"部分由子代理按我们给的提纲写成。原题比 186 的快照新,在 186 上用私有 overlay 编译,另用 GitHub Actions 对上游原文件独立编译核对([通过](https://github.com/TJUEZ/solving-maths/actions/runs/53041372432)),见 [REPORT12](mined/other/REPORT12.md) |
 | Kimberling 悬赏第 4 题(A Hard Count)的一般形式:**不成立**,有[反例](bounty/k4/README.md) | [KimberlingHardCount](lean436/KimberlingHardCount.lean) | **反例非首个**:[Botnet 讨论帖](https://botnet.com/posts/c821e290-a5f6-4041-b3b9-28a497cc27b4) 2026-09-07 已公布同一个反例(四个 1、一个 2)和 Lean 证明,并称已发邮件给出题人(我们 12-25 独立得到,12-26 才查到;未编译核对对方的证明)。我们新增的是一整族反例,未发现先例:对每个 m ≥ 1,都有起点写出 1 到 m−1 却永远写不出 m。特殊情形仍未解决 |
 | **Ballantine–Beck–Merca 猜想 1(ii)**(arXiv:2408.13346,上游标为 open):n ≥ 21 时 d₃(n) ≤ o₃(n) | [PartitionsE3](lean436/PartitionsE3.lean) | 数学证明**非首个**:[n1ghtr1der365/partitions_e3](https://github.com/n1ghtr1der365/partitions_e3) 早一天公开,但其 Lean 只覆盖 n ≥ 100000,其余靠 Python 核对。本证明的框架沿用了它公开的思路,改进是把门槛从 100000 降到 180,剩余部分全由 Lean 内核验证。未发现更早的、覆盖全部 n ≥ 21 的 Lean 证明(我们 2026-12-25 12:07 UTC 公开)。之后又有两个完整 Lean 证明:n1ghtr1der365 自己的(提交时间 2026-12-25 23:11 UTC)和 [raidwaleed](https://github.com/raidwaleed/ballantine-beck-merca-conj1)(2026-12-28),我们都没有编译核对。**已登记 Palomar:[PALOMAR-2027-01-01-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000009)**(2027-01-01),上游 PR [#13342](https://github.com/google-deepmind/formal-conjectures/pull/13342) 待审。同题还有 Presencis-com 的 [PALOMAR-2027-01-01-000010](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000010)(同日稍晚登记,未编译核对) |
@@ -62,7 +64,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
 - `kourovka181/`:Kourovka 18.1 的审查报告、反例脚本和 Lean 部分结果
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT12.md](mined/other/REPORT12.md) 是最新一轮报告(Open Quantum Problem 9),[REPORT11.md](mined/other/REPORT11.md) 是上一轮,[REPORT10.md](mined/other/REPORT10.md) 是上一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT13.md](mined/other/REPORT13.md) 是最新一轮报告(Open Quantum Problem 30、Šoltés 问题),[REPORT12.md](mined/other/REPORT12.md) 是上一轮(Open Quantum Problem 9),[REPORT10.md](mined/other/REPORT10.md) 是上一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
@@ -76,7 +78,7 @@ scp X.lean 186:/data/workspace/wzx/math436/work/
 ssh 186 'bash /data/workspace/wzx/math436/check.sh X Y Z'    # 并行编译,多数约 10 秒,Erdos834ii 约 3 分钟
 ```
 
-原题比快照新时(ParsonsC4Star、Green89Majority、Erdos256Atkinson、Erdos457Upper、Erdos1134SeedOne)改用 [check_overlay.sh](lean436/check_overlay.sh)。
+原题比快照新时(ParsonsC4Star、Green89Majority、Erdos256Atkinson、Erdos457Upper、Erdos1134SeedOne、SoltesDense、OQP30Dim3)改用 [check_overlay.sh](lean436/check_overlay.sh)。
 OQP9Hiroshima 的原题还依赖快照里没有的库文件,改用 [check_ovq9.sh](lean436/check_ovq9.sh)(文件头写了 overlay 的做法)。
 
 `lean436/` 是正式版本:直接 import 上游原题,用 `example : type_of% …` 让 Lean 核对语句一致。

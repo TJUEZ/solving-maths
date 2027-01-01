@@ -1,0 +1,57 @@
+# Independent check (off our build server) of the 2027-01-01 proofs against the real upstream statement
+# files at a pinned formal-conjectures commit. The statements were added upstream on 2026-12-31 and are
+# newer than the 186 snapshot, where they were compiled from an overlay.
+name: verify-0101
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'lean436/SoltesDense.lean'
+      - 'lean436/OQP30Dim3.lean'
+      - 'lean436/OQP30Qubit.lean'
+      - '.github/workflows/verify-0101.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Fetch formal-conjectures at commit 374e25f3 (2026-12-31)
+        shell: bash
+        run: |
+          git init fc
+          cd fc
+          git remote add origin https://github.com/google-deepmind/formal-conjectures
+          git fetch --depth 1 origin 374e25f372e307c1ba4b994f8cceec6167619b39
+          git checkout FETCH_HEAD
+      - name: Install elan
+        shell: bash
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Get the Mathlib cache
+        working-directory: fc
+        shell: bash
+        run: lake exe cache get
+      - name: Build the upstream statement files
+        working-directory: fc
+        shell: bash
+        run: lake build FormalConjectures.Paper.SoltesProblem "FormalConjectures.OpenQuantumProblems.«30»"
+      - name: Check the proofs
+        working-directory: fc
+        shell: bash
+        run: |
+          for f in SoltesDense OQP30Dim3 OQP30Qubit; do
+            if [ ! -f "../repo/lean436/$f.lean" ]; then echo "skip $f (not present)"; continue; fi
+            echo "== $f"
+            lake env lean "../repo/lean436/$f.lean" 2>&1 | tee "../$f.log"
+            if grep -q "error" "../$f.log"; then echo "errors in $f"; exit 1; fi
+            if grep -qi "sorry" "../$f.log"; then echo "sorry in $f"; exit 1; fi
+            tr '\n' ' ' < "../$f.log" | grep -Eq "depends on axioms: \[propext, +Classical.choice, +Quot.sound\]" || { echo "unexpected axioms in $f"; exit 1; }
+          done
+          echo "all checks passed"
