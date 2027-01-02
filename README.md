@@ -24,7 +24,7 @@ in `ℕ∞`, so the equation includes the statement that k points always suffice
   explains the conventions.
 - `Erdos644Solution.lean`: the same definitions and statement, with the proof. Its module documentation outlines
   the proof lemma by lemma.
-- `comparator.json`: Comparator compares the theorem `Erdos644.erdos_644.variants.r_eq_six` in the two files,
+- `comparator-erdos644.json`: Comparator compares the theorem `Erdos644.erdos_644.variants.r_eq_six` in the two files,
   allowing only the axioms `propext`, `Quot.sound` and `Classical.choice`.
 
 The project uses Lean v4.36.0 and Mathlib v4.36.0, and `lake build` builds both files.
