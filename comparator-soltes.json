@@ -1,0 +1,14 @@
+{
+  "challenge_module": "SoltesDenseChallenge",
+  "solution_module": "SoltesDenseSolution",
+  "theorem_names": [
+    "SoltesProblem.soltes_problem.variants.dense"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

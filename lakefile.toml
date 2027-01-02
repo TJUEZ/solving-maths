@@ -1,0 +1,19 @@
+name = "soltes_dense"
+version = "0.1.0"
+defaultTargets = ["SoltesDenseChallenge", "SoltesDenseSolution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "SoltesDenseChallenge"
+
+[[lean_lib]]
+name = "SoltesDenseSolution"

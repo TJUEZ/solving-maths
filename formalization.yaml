@@ -1,0 +1,136 @@
+version: "v0.4"
+
+project:
+  name: "Šoltés's problem: a graph on n vertices with minimum degree at least n/2 has no Šoltés vertex"
+  description: >-
+    The Wiener index W(G) of a connected graph G is the sum of the distances between all unordered pairs of
+    vertices. A vertex v of G is a Šoltés vertex if G and G - v are connected and W(G - v) = W(G). Šoltés (1991)
+    asked for all graphs in which every vertex is a Šoltés vertex. The cycle C11 is the only known example, and
+    the problem is open. Knor, Majstorović and Škrekovski (2018) proved that a graph on n vertices with minimum
+    degree at least n/2 has no Šoltés vertex. This is a complete Lean proof of that theorem, for every finite
+    simple graph. The argument was not taken from their paper. Under the degree condition, two distinct
+    non-adjacent vertices have at least two common neighbours. So deleting a vertex v changes no distance between
+    the other vertices, and W(G - v) < W(G) because the pairs containing v are lost. The definitions and the
+    statement are copied from google-deepmind/formal-conjectures. The audience is graph theorists working on the
+    Wiener index and on Šoltés's problem.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C09", "05C12"]
+
+sources:
+  - title: "Graphs preserving Wiener index upon vertex removal"
+    authors:
+      - "M. Knor"
+      - "S. Majstorović"
+      - "R. Škrekovski"
+    id: "https://doi.org/10.1016/j.amc.2018.05.047"
+    type: "paper"
+    location: "Appl. Math. Comput. 338 (2018), 25-32"
+    relationship: "independently-proves"
+    note: >-
+      Source of the theorem, as attributed by formal-conjectures and by Theorem 41 of the survey below. The Lean
+      proof does not follow this paper: it was written from our own two-step outline (common neighbours, then the
+      comparison of Wiener indices). We have not compared it with the paper's proof.
+    author_endorsement: "not-contacted"
+  - title: "Selected topics on Wiener index"
+    authors:
+      - "M. Knor"
+      - "R. Škrekovski"
+      - "A. Tepeh"
+    id: "https://arxiv.org/abs/2303.11405"
+    type: "paper"
+    location: "Theorem 41 and Conjecture 51 in the arXiv version; published in Ars Math. Contemp. 24 (2024), #P4.07"
+    relationship: "background"
+    note: >-
+      Survey. Theorem 41 states that W(G) ≠ W(G - v) for every vertex v of an n-vertex graph G with minimum degree
+      at least n/2, and attributes it to the paper above. The survey gives no proof. Conjecture 51 says that C11 is
+      the only graph in which every vertex is a Šoltés vertex.
+    author_endorsement: "not-contacted"
+  - title: "Transmission in graphs: a bound and vertex removing"
+    authors:
+      - "Ľ. Šoltés"
+    id: "https://dml.cz/handle/10338.dmlcz/132387"
+    type: "paper"
+    location: "Math. Slovaca 41 (1991), 11-16"
+    relationship: "background"
+    note: >-
+      Origin of Šoltés's problem: find all graphs G with W(G - v) = W(G) for every vertex v (as recorded in the
+      survey above and in formal-conjectures).
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/374e25f372e307c1ba4b994f8cceec6167619b39/FormalConjectures/Paper/SoltesProblem.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the statement soltes_problem.variants.dense and of the definition SoltesProblem.IsSoltesVertex. The
+      definition SimpleGraph.wienerIndex comes from the file
+      FormalConjecturesForMathlib/Combinatorics/SimpleGraph/WienerIndex.lean at the same commit. All three are
+      copied verbatim. Only the @[category] and @[AMS] attributes of the statement are dropped. The proof there is
+      sorry.
+  - id: "https://github.com/BhavJain07/open-problems-results/tree/f43c20a22a654d3e85a3ccdf5ce332f817278532/lean/Formal/Soltes"
+    relationship: "other"
+    note: >-
+      Lean files on Šoltés vertices, with their own definitions of the Wiener index and of Šoltés vertices,
+      distance-certificate lemmas, and a proof that every vertex of C11 is a Šoltés vertex. They do not contain
+      the theorem proved here. Nothing was used.
+
+status:
+  scope: >-
+    The theorem of Knor, Majstorović and Škrekovski: no vertex of a finite simple graph on n vertices with minimum
+    degree at least n/2 is a Šoltés vertex. Šoltés's problem itself, the other results of the 2018 paper and the
+    conjectures of the survey are not treated.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        A coordinating agent screened the statements added to formal-conjectures on 31 December 2026, chose this
+        one and wrote a two-step proof outline. A prover sub-agent wrote the Lean proof from that outline. The
+        coordinator read the proof line by line, recompiled it against the unmodified formal-conjectures file and
+        checked the axioms. A packaging sub-agent wrote this package, recompiled it, checked the axioms again and
+        compared the definitions and the statement with formal-conjectures. The maintainer set up the project in
+        which the agents work and is responsible for this submission, and did not write Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    None known. The definitions and the statement are those of formal-conjectures at commit 374e25f3, copied
+    verbatim. As there, G is a simple graph on a finite type V, the condition "minimum degree at least n/2" is
+    written Fintype.card V ≤ 2 * G.minDegree, G - v is the subgraph induced on the other vertices, and the Wiener
+    index is the sum of SimpleGraph.dist over unordered pairs of vertices. Because SimpleGraph.dist is 0 between
+    different components, IsSoltesVertex requires G and G - v to be connected, so the Lean statement says that G
+    and G - v are not both connected with equal Wiener indices. Under the degree condition both graphs are
+    connected anyway, so this is the statement W(G - v) ≠ W(G) of Theorem 41 of the survey. This last remark is not
+    formalized. For an empty vertex type the statement is vacuous, and a one-vertex graph does not satisfy the
+    degree condition.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: >-
+    No human mathematical review. Correctness rests on the Lean kernel. The two definitions, the statement and the
+    auxiliary proof SimpleGraph.wienerIndex._proof_1 used by the definition of the Wiener index were printed with
+    pp.all from this Challenge, from this Solution and from formal-conjectures at commit 374e25f3, and the outputs
+    agree.
+
+alignment:
+  namespace: "SoltesProblem"
+  statements:
+    - source: "A graph on n vertices with minimum degree at least n/2 has no Šoltés vertex (Knor, Majstorović and Škrekovski 2018; Theorem 41 of the survey of Knor, Škrekovski and Tepeh)"
+      lean: "SoltesProblem.soltes_problem.variants.dense"
+      module: "SoltesDenseSolution"
+      status: "proved"
+
+acknowledgements: >-
+  The Formal Conjectures authors for the statement and the definitions; Mathlib.
