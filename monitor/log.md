@@ -54,3 +54,7 @@
 - Erdős #654: open → open (Lean)
 - Erdős #657: open → open (Lean)
 - Erdős #1081: disproved → disproved (Lean)
+
+## 2027-01-02
+
+- Erdős #324: open → open (Lean)

@@ -48,6 +48,7 @@
 其中 480370 后来穷举了 6 个元素以内的全部 1519 亿个集族,仍无反例;但查到别人已证明这题与著名的 Frankl 并封闭集猜想等价,
 所以它和 Frankl 猜想一样难,已知结果(12 个元素以内成立)已经覆盖了我们的穷举。
 2026-12-30 又把上游新收录的 124 道 MathOverflow 题分了类,对其中 12 道做了计算搜索(搜索范围都比 MathOverflow 上报告的大),没有找到反例或例子,见 [mined/mo2](mined/mo2/README.md)。
+2027-01-02 筛查上游 2027-01-01 新收录的 29 个文件(全是未解决题):电脑搜索找到 MathOverflow 393461 的反例(第 278 个高合成数的真因子和比一个更小的数小,即答案是"否"),但**不是我们先发现的**:OEIS A181309(2010)早已列出这个数,dsouvage/aliquot-record-lean 当天早 7 小时已有完整 Lean 证明和上游 issue #13421。见 [REPORT14](mined/other/REPORT14.md)。
 2026-12-31 再把上游 12-29/30 新收录的 71 道 MathOverflow 未解题分给三个子代理筛查:**没有一道被我们解决**,几项搜索都超过了已发表的范围(例如 415350 查到 x < 10¹⁷,356789 查到 10¹¹),都没有找到反例。附带结果:516850(能否有任意多个顶点的图恰好一半生成子图连通)在 7 到 15 个顶点时每种都找到了例子(以前只知道到 10),但没证明无穷多;508562 得到一个部分判据。另外核对出 open-math-agents 已经解决了其中 9 题的 13 条上游陈述(上游仍标未解决,这是他们的成果),见 [mined/mo3](mined/mo3/README.md)。
 
 Kimberling 悬赏第 13 题 (3)、(4),[结果](bounty/k13/README.md):前 238 亿 项无反例;换成别的起点,两条都会在很靠后的位置被违反,
@@ -65,7 +66,7 @@ formal-conjectures PR #8130(第 ii 部分)。仓库里的证明都由 AI(Claude)
 - `oeis1146/`:未解决题的尝试:部分证明、搜索脚本、思路笔记
 - `lean436/`:证明的正式版本(Lean 4.36)
 - `kourovka181/`:Kourovka 18.1 的审查报告、反例脚本和 Lean 部分结果
-- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT13.md](mined/other/REPORT13.md) 是最新一轮报告(Open Quantum Problem 30 的两个情形、Šoltés 问题),[REPORT12.md](mined/other/REPORT12.md) 是上一轮(Open Quantum Problem 9),[REPORT10.md](mined/other/REPORT10.md) 是上一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
+- `mined/`:从上游题库挖题的筛选报告和原始数据;[REPORT14.md](mined/other/REPORT14.md) 是最新一轮报告(上游 01-01 新题筛查,393461 已被别人解决),[REPORT13.md](mined/other/REPORT13.md) 是上一轮(Open Quantum Problem 30 的两个情形、Šoltés 问题),[REPORT12.md](mined/other/REPORT12.md) 是上一轮(Open Quantum Problem 9),[REPORT10.md](mined/other/REPORT10.md) 是上一轮证明,[mo3](mined/mo3/README.md) 是最新一轮 MathOverflow 筛查,自动查重脚本在 `mined/other/scripts/`
 - `bounty/`:悬赏规则核实报告;[KIMBERLING.md](bounty/KIMBERLING.md) 是当前主攻的小额悬赏清单和进展
 - `monitor/`:`python monitor/monitor.py` 同步题目状态并查重。`candidates.md` 是待做候选,`log.md` 是变化记录
 - `research/bounty-sites.md`:悬赏网站调研
