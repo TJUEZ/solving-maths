@@ -1,0 +1,14 @@
+{
+  "challenge_module": "OQP9Challenge",
+  "solution_module": "OQP9Solution",
+  "theorem_names": [
+    "OpenQuantumProblem9.reduction_criterion_implies_majorization"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

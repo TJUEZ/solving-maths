@@ -1,0 +1,153 @@
+version: "v0.4"
+
+project:
+  name: "Open Quantum Problem 9: the reduction criterion implies the majorization criterion (Hiroshima 2003)"
+  description: >-
+    Let ρ be a bipartite density matrix on C^dA ⊗ C^dB with reduced states ρ_A and ρ_B. The reduction criterion,
+    ρ_A ⊗ I − ρ ⪰ 0 and I ⊗ ρ_B − ρ ⪰ 0, holds for every state that cannot be distilled. The majorization
+    criterion says that the eigenvalue vector of ρ is majorized by those of ρ_A and of ρ_B, padded with zeros;
+    Nielsen and Kempe proved it for separable states. Open Quantum Problem 9 asks whether the reduction criterion
+    implies the majorization criterion, and Hiroshima (2003) proved that it does. This is a complete Lean proof of
+    Hiroshima's theorem in all dimensions. The statement and the definitions are copied verbatim from
+    google-deepmind/formal-conjectures, where majorization is expressed by a doubly stochastic matrix. The proof
+    uses the matrix of Hiroshima's Eq. (20) but proves its properties by more elementary arguments: its row sums
+    are bounded with a test vector instead of Douglas' theorem and matrix square roots, and it is completed directly
+    to a doubly stochastic matrix, without a reduction to invertible reduced states. The audience is researchers in
+    quantum information theory who work on separability and distillability criteria, and matrix analysts who work
+    on majorization.
+  authors:
+    - "TJUEZ"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TJUEZ"
+
+classification:
+  arxiv: ["quant-ph", "math-ph"]
+  msc2020: ["81P42", "15A42", "15B51"]
+
+sources:
+  - title: "Majorization criterion for distillability of a bipartite quantum state"
+    authors:
+      - "Tohya Hiroshima"
+    id: "https://doi.org/10.1103/PhysRevLett.91.057902"
+    type: "paper"
+    location: "Phys. Rev. Lett. 91, 057902 (2003), Theorems 1 and 2; arXiv:quant-ph/0303057"
+    relationship: "formalizes"
+    note: >-
+      Source of the theorem. Theorem 1 of the paper is the half λ(ρ) ≺ λ(ρ_A); the half for ρ_B follows by
+      exchanging the subsystems, and Theorem 2 of the paper states both. The Lean proof uses the paper's matrix S of
+      Eq. (20), with a row for every eigenvalue of ρ, but it does not follow the paper step by step. It bounds the
+      row sums of S with a test vector instead of Lemma 1 (Douglas' theorem and matrix square roots). It does not
+      use Lemma 2 (the reduction to invertible ρ_A). It completes S directly to a doubly stochastic matrix, instead
+      of proving weak majorization for the d_A largest eigenvalues of ρ and then using their order and the trace.
+    author_endorsement: "not-contacted"
+  - title: "Reduction criterion implies majorization? (Open Quantum Problems, Problem 9)"
+    id: "https://oqp.iqoqi.oeaw.ac.at/reduction-criterion-implies-majorization"
+    type: "other"
+    location: "Problem page of the Open Quantum Problems list (IQOQI Vienna), accessed 2 January 2027"
+    relationship: "background"
+    note: >-
+      States the problem and records Hiroshima's paper as its solution. The formal-conjectures statement formalizes
+      this problem. The page names no author.
+    author_endorsement: "n/a"
+  - title: "Reduction criterion of separability and limits for a class of distillation protocols"
+    authors:
+      - "Michał Horodecki"
+      - "Paweł Horodecki"
+    id: "https://arxiv.org/abs/quant-ph/9708015"
+    type: "paper"
+    location: "Phys. Rev. A 59, 4206 (1999)"
+    relationship: "background"
+    note: >-
+      Introduces the reduction criterion and shows that every state violating it can be distilled, so every state
+      that cannot be distilled satisfies it. Not used in the proof.
+    author_endorsement: "not-contacted"
+  - title: "Separable states are more disordered globally than locally"
+    authors:
+      - "M. A. Nielsen"
+      - "J. Kempe"
+    id: "https://doi.org/10.1103/PhysRevLett.86.5184"
+    type: "paper"
+    location: "Phys. Rev. Lett. 86, 5184 (2001); arXiv:quant-ph/0011117"
+    relationship: "background"
+    note: "Introduces the majorization criterion and proves that every separable state satisfies it. Not used in the proof."
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/374e25f372e307c1ba4b994f8cceec6167619b39/FormalConjectures/OpenQuantumProblems/9.lean"
+    relationship: "builds-on"
+    note: >-
+      Source of the statement reduction_criterion_implies_majorization, of the definitions partialTraceB,
+      partialTraceA, SatisfiesReductionCriterion, padLeft, padRight and SatisfiesMajorizationCriterion, and of the
+      theorems isHermitian_partialTraceB and isHermitian_partialTraceA with their proofs. All are copied verbatim;
+      only the attributes are dropped. The proof of the statement there is sorry.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/374e25f372e307c1ba4b994f8cceec6167619b39/FormalConjecturesForMathlib/Analysis/Convex/Majorization.lean"
+    relationship: "builds-on"
+    note: "Source of the definition Majorization.Majorized, copied verbatim. The lemmas of that file are not used."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/374e25f372e307c1ba4b994f8cceec6167619b39/FormalConjecturesForMathlib/Analysis/Matrix/DensityMatrix.lean"
+    relationship: "builds-on"
+    note: "Source of the definition Matrix.IsDensityMatrix, copied verbatim. The lemmas of that file are not used."
+  - id: "https://github.com/LionSR/QICLean/tree/6b586d4f67e091752984b6167cd1fb2753dd56f5"
+    relationship: "other"
+    note: >-
+      Lean library of quantum information theory following M. M. Wolf's lecture notes. It formalizes the reduction
+      criterion for states of Schmidt number at most n (QICLean/Channel/Positive/ReductionCriterion.lean) and
+      majorization of Hermitian matrices (QICLean/Analysis/Majorization), but we found no statement of Hiroshima's
+      theorem in it. Nothing was used.
+
+status:
+  scope: >-
+    Both halves of Hiroshima's theorem, λ(ρ) ≺ λ(ρ_A) and λ(ρ) ≺ λ(ρ_B), for every density matrix ρ on
+    C^dA ⊗ C^dB with dA, dB ≥ 1 that satisfies the reduction criterion, exactly as stated in formal-conjectures.
+    Hiroshima's consequence for states that cannot be distilled (his Theorem 2), which also needs the theorem of
+    M. and P. Horodecki, is not formalized.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        A coordinating agent screened statements added to formal-conjectures on 31 December 2026 and chose this one.
+        It wrote a proof outline, gave the finite-sum part (key, aux_ds, core) to a sub-agent, which wrote it from the
+        outline, and wrote the matrix part itself (spectral theorem, unitary conjugation, partial traces). The
+        coordinator compiled the proof against the formal-conjectures statement on a build server and in GitHub
+        Actions, checked the axioms, and searched for earlier Lean proofs. Another sub-agent assembled this package,
+        recompiled it, and compared the definitions and the statement with formal-conjectures. The maintainer started
+        these agent runs and did not write Lean code.
+  notes: "The maintainer is not a mathematician and has not checked the mathematics independently."
+
+fidelity:
+  divergences: >-
+    None known. The definitions and the statement are those of formal-conjectures at commit 374e25f3, copied
+    verbatim. As there, majorization p ≺ q means p = D q for a doubly stochastic matrix D, which by the
+    Hardy–Littlewood–Pólya theorem is equivalent to the definition by partial sums of sorted entries and does not
+    depend on the order of the eigenvalues; the dimensions are at least 1; and the reduced spectra are padded with
+    zeros at the indices (j, 0) and (0, j). The hypothesis that ρ has trace 1 is part of the statement, as in the
+    paper, but the proof does not use it.
+
+review:
+  status: "unchecked"
+  reviewers: []
+  notes: >-
+    No human mathematical review. Correctness rests on the Lean kernel. The definitions, the two theorems on partial
+    traces and the statement were printed with pp.all from this Challenge, from this Solution and from the
+    formal-conjectures files at commit 374e25f3, compiled on our build server with Lean and Mathlib v4.36.0, and the
+    three outputs agree.
+
+alignment:
+  namespace: "OpenQuantumProblem9"
+  statements:
+    - source: >-
+        Hiroshima (2003), Theorem 1 and its counterpart for ρ_B: every density matrix satisfying the reduction
+        criterion satisfies the majorization criterion (Open Quantum Problem 9)
+      lean: "OpenQuantumProblem9.reduction_criterion_implies_majorization"
+      module: "OQP9Solution"
+      status: "proved"
+
+acknowledgements: >-
+  The Formal Conjectures authors for the statement and the definitions; the Open Quantum Problems list of IQOQI Vienna;
+  Mathlib.
